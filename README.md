@@ -4,27 +4,6 @@ A human genome explorer with linked chromosome and body maps, searchable gene re
 
 The [atlas reading guide](Gene-Atlas-README.md) explains what each color, number and clinical label means, with source versions and verification scope. It is also available under **Sources** in the atlas.
 
-## Publish on GitHub Pages
-
-The repository has one branch, `main`. Every push to it runs the tests and builds the site from the data in `records/`. GitHub Pages serves the result.
-
-1. In GitHub Desktop, choose **File → Add Local Repository**, select the extracted `gene-atlas` folder and click **Publish repository**. Use `gene-atlas` as the name and uncheck **Keep this code private** to publish publicly. The folder already contains the commits.
-2. On GitHub, open the repository’s **Settings → Pages** and choose **GitHub Actions** as the source.
-3. For the first deployment, go to **Actions → Publish Gene Atlas → Run workflow** and choose `main`. When it finishes, **Settings → Pages → Visit site** opens the atlas. Future pushes publish automatically.
-
-## Run the project
-
-The offline build uses Python 3.8 or later and the standard library. Use Python 3.11 or later to refresh the optional data imports.
-
-```sh
-python3 build.py
-python3 -m http.server 8000 --directory dist
-```
-
-Visit `http://localhost:8000` or open `dist/index.html` directly in a browser. The maps, charts, searches, and gene records run offline. Study links open their original sources online. “Find more DNA sites online” runs an optional Ensembl lookup when you choose it. With JavaScript disabled, the page includes chromosome totals, the grouped evolutionary evidence, a complete source directory, and the GAD1 tissue and population tables.
-
-To rebuild a custom application filename, run `python3 build.py records/GAD1.json Gene-Atlas-GAD1.html`. To check clinical records, the map, the selection model and pinned tissue counts, run `node --test tests/*.test.cjs` with Node.js 18 or later.
-
 ## Explore
 
 - **Choose a chromosome.** Read its size, protein-coding count, total number of annotated gene locations, and a source-linked overview. The tissue map shows the fraction of measured genes on this chromosome that reach each tissue’s RNA cutoff.
