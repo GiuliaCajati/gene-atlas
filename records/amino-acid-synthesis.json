@@ -1,0 +1,136 @@
+{
+  "A": {
+    "note": "The GPT2 enzyme uses pyruvate and glutamate to make alanine.",
+    "genes": [
+      "ENSG00000166123"
+    ],
+    "url": "https://reactome.org/content/detail/R-HSA-507749"
+  },
+  "C": {
+    "note": "The CTH enzyme breaks down a molecule called cystathionine to release cysteine.",
+    "genes": [
+      "ENSG00000116761"
+    ],
+    "url": "https://reactome.org/content/detail/R-HSA-1614583"
+  },
+  "D": {
+    "note": "The GOT1 enzyme moves nitrogen from glutamate onto another molecule to make aspartate.",
+    "genes": [
+      "ENSG00000120053"
+    ],
+    "url": "https://reactome.org/content/detail/R-HSA-70581"
+  },
+  "E": {
+    "note": "The GLUD1 enzyme can add nitrogen from ammonia to a molecule called alpha-ketoglutarate to make glutamate.",
+    "genes": [
+      "ENSG00000148672"
+    ],
+    "url": "https://reactome.org/content/detail/R-HSA-70589"
+  },
+  "F": {
+    "note": "People need phenylalanine from food because human cells cannot make it from scratch.",
+    "genes": [],
+    "url": "https://medlineplus.gov/ency/article/002222.htm"
+  },
+  "G": {
+    "note": "The SHMT1 enzyme can turn serine into glycine.",
+    "genes": [
+      "ENSG00000176974"
+    ],
+    "url": "https://reactome.org/content/detail/R-HSA-200735"
+  },
+  "H": {
+    "note": "People need histidine from food because human cells cannot make it from scratch.",
+    "genes": [],
+    "url": "https://medlineplus.gov/ency/article/002222.htm"
+  },
+  "I": {
+    "note": "People need isoleucine from food because human cells cannot make it from scratch.",
+    "genes": [],
+    "url": "https://medlineplus.gov/ency/article/002222.htm"
+  },
+  "K": {
+    "note": "People need lysine from food because human cells cannot make it from scratch.",
+    "genes": [],
+    "url": "https://medlineplus.gov/ency/article/002222.htm"
+  },
+  "L": {
+    "note": "People need leucine from food because human cells cannot make it from scratch.",
+    "genes": [],
+    "url": "https://medlineplus.gov/ency/article/002222.htm"
+  },
+  "M": {
+    "note": "Human cells can recycle methionine from homocysteine, but people still need methionine from food.",
+    "genes": [],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4863267/"
+  },
+  "N": {
+    "note": "The ASNS enzyme uses nitrogen from glutamine to turn aspartate into asparagine.",
+    "genes": [
+      "ENSG00000070669"
+    ],
+    "url": "https://medlineplus.gov/genetics/gene/asns/"
+  },
+  "P": {
+    "note": "The PYCR1 enzyme carries out the last step in one route that makes proline.",
+    "genes": [
+      "ENSG00000183010"
+    ],
+    "url": "https://reactome.org/content/detail/R-HSA-70664"
+  },
+  "Q": {
+    "note": "The GLUL enzyme uses energy to add nitrogen from ammonia to glutamate, making glutamine.",
+    "genes": [
+      "ENSG00000135821"
+    ],
+    "url": "https://reactome.org/content/detail/R-HSA-70606"
+  },
+  "R": {
+    "note": "The ASL enzyme splits a molecule called argininosuccinate to release arginine.",
+    "genes": [
+      "ENSG00000126522"
+    ],
+    "url": "https://medlineplus.gov/genetics/gene/asl/"
+  },
+  "S": {
+    "note": "The PSPH enzyme removes a phosphate group from phosphoserine to make serine.",
+    "genes": [
+      "ENSG00000146733"
+    ],
+    "url": "https://reactome.org/content/detail/R-HSA-977324"
+  },
+  "T": {
+    "note": "People need threonine from food because human cells cannot make it from scratch.",
+    "genes": [],
+    "url": "https://medlineplus.gov/ency/article/002222.htm"
+  },
+  "V": {
+    "note": "People need valine from food because human cells cannot make it from scratch.",
+    "genes": [],
+    "url": "https://medlineplus.gov/ency/article/002222.htm"
+  },
+  "W": {
+    "note": "People need tryptophan from food because human cells cannot make it from scratch.",
+    "genes": [],
+    "url": "https://medlineplus.gov/ency/article/002222.htm"
+  },
+  "Y": {
+    "note": "The PAH enzyme turns phenylalanine into tyrosine.",
+    "genes": [
+      "ENSG00000171759"
+    ],
+    "url": "https://medlineplus.gov/genetics/gene/pah/"
+  },
+  "U": {
+    "note": "The SEPSECS enzyme makes selenocysteine while it is attached to a special carrier RNA.",
+    "genes": [
+      "ENSG00000109618"
+    ],
+    "url": "https://reactome.org/content/detail/R-HSA-2408555"
+  },
+  "O": {
+    "note": "Only certain microbes naturally make pyrrolysine for their proteins.",
+    "genes": [],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11107668/"
+  }
+}

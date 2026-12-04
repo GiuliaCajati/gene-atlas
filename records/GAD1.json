@@ -1,0 +1,987 @@
+{
+  "schemaVersion": "1.4",
+  "reviewed": "2026-12-03",
+  "species": "Homo sapiens",
+  "gene": {
+    "symbol": "GAD1",
+    "name": "Glutamate decarboxylase 1",
+    "product": "GAD67",
+    "geneId": "2571",
+    "ensembl": "ENSG00000128683",
+    "uniprot": "Q99259",
+    "chromosome": "2",
+    "band": "2q31.1",
+    "start": 170813210,
+    "end": 170861151,
+    "chrLength": 242193529,
+    "strand": "+",
+    "assembly": "GRCh38.p14",
+    "refseqChromosome": "NC_000002.12",
+    "refseqTranscript": "NM_000817.3",
+    "refseqProtein": "NP_000808.2",
+    "coordinates": "NCBI RefSeq, 1-based inclusive",
+    "summary": "GAD1 gives cells the instructions for GAD67, an enzyme that turns glutamate into GABA. In the mature brain, GABA usually makes nearby neurons less likely to fire.",
+    "annotationSource": "NCBI RefSeq",
+    "hgnc": "HGNC:4092"
+  },
+  "locusRefs": [
+    "ncbi",
+    "assembly"
+  ],
+  "functionRefs": [
+    "reaction",
+    "biochemistry"
+  ],
+  "functionEvidence": "Established in human enzyme studies and curated in Reactome.",
+  "cells": [
+    {
+      "name": "Brain",
+      "status": "RNA enriched",
+      "measurement": "Human single-nucleus RNA sequencing",
+      "detail": "GAD1 RNA is enriched in several groups of inhibitory neurons, including cortical interneurons. A brain region contains many cell types with different expression levels.",
+      "refs": [
+        "brain",
+        "brainAtlas"
+      ],
+      "anatomy": "brain",
+      "cellType": "cortical interneurons",
+      "molecule": "RNA",
+      "result": "detected_enriched"
+    },
+    {
+      "name": "Cervical vagus nerve",
+      "status": "Median RNA reading of zero",
+      "measurement": "Human postmortem bulk RNA sequencing",
+      "detail": "Four of five nerve samples had a reading of zero. One had a trace of GAD1 RNA (0.02154 TPM). Each sample included several kinds of cells.",
+      "refs": [
+        "cervicalVagus"
+      ],
+      "anatomy": "cervical vagus nerve",
+      "cellType": "mixed tissue",
+      "molecule": "RNA",
+      "result": "median_zero_trace_in_one_sample"
+    },
+    {
+      "name": "Nodose ganglion",
+      "status": "Unverified here",
+      "measurement": "Human nodose ganglion",
+      "detail": "The nodose ganglion contains cell bodies of vagal sensory neurons. Human spatial RNA data are available. A GAD1 result for a specific human vagal cell type has yet to be verified for this card.",
+      "refs": [
+        "vagus",
+        "sparc"
+      ],
+      "anatomy": "nodose ganglion",
+      "cellType": "unresolved",
+      "molecule": "unverified",
+      "result": "not_reviewed"
+    },
+    {
+      "name": "Pancreas",
+      "status": "Low RNA in islets",
+      "measurement": "Human islets · RNA and protein assays",
+      "detail": "A human islet study detected a small amount of GAD1 RNA. GAD2 RNA was about 200 times more abundant, and GAD67 protein was below detection in that study. This is an islet-level measurement.",
+      "refs": [
+        "islets"
+      ],
+      "anatomy": "pancreatic islets",
+      "cellType": "mixed islet cells",
+      "molecule": "RNA and protein",
+      "result": "low_RNA_protein_below_detection"
+    },
+    {
+      "name": "Heart",
+      "status": "Protein below detection",
+      "measurement": "Human cardiomyocytes · antibody staining",
+      "detail": "Human Protein Atlas staining found no detectable GAD1 protein in the sampled heart muscle cells. Other heart cell types, conditions and assays could give different results.",
+      "refs": [
+        "heart"
+      ],
+      "anatomy": "heart muscle",
+      "cellType": "cardiomyocytes",
+      "molecule": "protein",
+      "result": "below_detection"
+    }
+  ],
+  "variant": {
+    "id": "rs3749034",
+    "alleles": "Reference G · Reported alternatives A, C, T",
+    "description": "At chromosome 2 position 170,816,965, the original 1000 Genomes Phase 3 panel observed G and A. dbSNP also lists C and T. The map follows A at this site.",
+    "cohort": "1000 Genomes Project · original Phase 3 panel",
+    "allele": "A",
+    "ref": "G",
+    "alts": [
+      "A",
+      "C",
+      "T"
+    ],
+    "position": 170816965,
+    "orientation": "GRCh38.p14 reference-forward",
+    "ac": 879,
+    "an": 5008,
+    "groups": [
+      {
+        "name": "East Asian",
+        "ac": 274,
+        "an": 1008,
+        "code": "EAS"
+      },
+      {
+        "name": "South Asian",
+        "ac": 239,
+        "an": 978,
+        "code": "SAS"
+      },
+      {
+        "name": "European",
+        "ac": 211,
+        "an": 1006,
+        "code": "EUR"
+      },
+      {
+        "name": "Admixed American",
+        "ac": 142,
+        "an": 694,
+        "code": "AMR"
+      },
+      {
+        "name": "African",
+        "ac": 13,
+        "an": 1322,
+        "code": "AFR"
+      }
+    ],
+    "note": "The East Asian sample had the highest observed A frequency among these five groups. Each percentage counts copies of A among all chromosome copies measured at this position. These frequencies alone do not predict an individual’s ancestry, GABA levels or disease risk.",
+    "refs": [
+      "dbsnp",
+      "igsr"
+    ],
+    "countMethod": "Counts for named samples and broad groups use Ensembl 1000GENOMES phase_3 on the reference-forward strand. The total includes all called alleles. In ESN and YRI every observed allele was G, so the A count was zero.",
+    "dbSnpBuild": 157,
+    "mapSamples": [
+      {
+        "code": "ACB",
+        "group": "AFR",
+        "label": "Barbados",
+        "country": "Barbados",
+        "populationName": "African Caribbean in Barbados",
+        "description": "African Caribbean participants living in Barbados",
+        "locationType": "island",
+        "locationNote": "The dot represents the island as a whole.",
+        "lat": 13.17,
+        "lon": -59.55,
+        "ac": 5,
+        "an": 192,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/African-Caribbean-in-Barbados-ACB"
+      },
+      {
+        "code": "ASW",
+        "group": "AFR",
+        "label": "Southwestern US",
+        "country": "United States",
+        "populationName": "African Ancestry in Southwest USA",
+        "description": "African Ancestry in Southwest USA volunteers",
+        "locationType": "region",
+        "locationNote": "The dot represents the southwestern United States. The collection record gives no town.",
+        "lat": 34.2,
+        "lon": -108.0,
+        "ac": 2,
+        "an": 122,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/African-Ancestry-in-SW-USA-ASW"
+      },
+      {
+        "code": "ESN",
+        "group": "AFR",
+        "label": "Esan in Nigeria",
+        "country": "Nigeria",
+        "populationName": "Esan in Nigeria",
+        "description": "Participants living in Nigeria with four Esan grandparents",
+        "locationType": "country",
+        "locationNote": "The dot represents the country named in the study.",
+        "lat": 9.0,
+        "lon": 8.6,
+        "ac": 0,
+        "an": 198,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Esan-in-Nigeria-ESN"
+      },
+      {
+        "code": "GWD",
+        "group": "AFR",
+        "label": "Western Division",
+        "country": "The Gambia",
+        "populationName": "Gambian in Western Division – Mandinka",
+        "description": "Mandinka participants in the Western Division of The Gambia",
+        "locationType": "region",
+        "locationNote": "The dot marks the broader collection region.",
+        "lat": 13.2,
+        "lon": -16.5,
+        "ac": 2,
+        "an": 226,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Gambian-in-Western-Division--Mandinka-GWD"
+      },
+      {
+        "code": "LWK",
+        "group": "AFR",
+        "label": "Webuye",
+        "country": "Kenya",
+        "populationName": "Luhya in Webuye, Kenya",
+        "description": "Luhya participants in the Webuye area",
+        "locationType": "city area",
+        "locationNote": "The dot marks the approximate city area.",
+        "lat": 0.61,
+        "lon": 34.77,
+        "ac": 2,
+        "an": 198,
+        "source": "https://catalog.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Luhya-in-Webuye-Kenya-LWK"
+      },
+      {
+        "code": "MSL",
+        "group": "AFR",
+        "label": "Mende in Sierra Leone",
+        "country": "Sierra Leone",
+        "populationName": "Mende in Sierra Leone",
+        "description": "Mende participants living in Sierra Leone",
+        "locationType": "country",
+        "locationNote": "The dot represents the country named in the study.",
+        "lat": 8.5,
+        "lon": -11.8,
+        "ac": 2,
+        "an": 170,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Mende-in-Sierra-Leone-MSL"
+      },
+      {
+        "code": "YRI",
+        "group": "AFR",
+        "label": "Ibadan",
+        "country": "Nigeria",
+        "populationName": "Yoruba in Ibadan, Nigeria",
+        "description": "Yoruba participants from one community in Ibadan",
+        "locationType": "city area",
+        "locationNote": "The dot marks the approximate city area.",
+        "lat": 7.38,
+        "lon": 3.94,
+        "ac": 0,
+        "an": 216,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Yoruba-in-Ibadan-Nigeria-YRI"
+      },
+      {
+        "code": "CLM",
+        "group": "AMR",
+        "label": "Medellín",
+        "country": "Colombia",
+        "populationName": "Colombian in Medellín, Colombia",
+        "description": "Colombian participants in the Medellín metropolitan area",
+        "locationType": "city area",
+        "locationNote": "The dot marks the approximate city area.",
+        "lat": 6.25,
+        "lon": -75.57,
+        "ac": 40,
+        "an": 188,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Colombian-in-Medellin-Colombia-CLM"
+      },
+      {
+        "code": "MXL",
+        "group": "AMR",
+        "label": "Los Angeles",
+        "country": "United States",
+        "populationName": "Mexican Ancestry in Los Angeles, California",
+        "description": "Participants of Mexican ancestry living in Los Angeles",
+        "locationType": "city area",
+        "locationNote": "The dot marks Los Angeles, where the participants lived.",
+        "lat": 34.05,
+        "lon": -118.24,
+        "ac": 22,
+        "an": 128,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Mexican-Ancestry-in-Los-Angeles-CA-USA-MXL"
+      },
+      {
+        "code": "PEL",
+        "group": "AMR",
+        "label": "Lima",
+        "country": "Peru",
+        "populationName": "Peruvian in Lima, Peru",
+        "description": "Peruvian participants in the Lima–Callao metropolitan area",
+        "locationType": "city area",
+        "locationNote": "The dot marks the approximate city area.",
+        "lat": -12.05,
+        "lon": -77.04,
+        "ac": 50,
+        "an": 170,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Peruvian-in-Lima-Peru-PEL"
+      },
+      {
+        "code": "PUR",
+        "group": "AMR",
+        "label": "Puerto Rico",
+        "country": "Puerto Rico",
+        "populationName": "Puerto Rican in Puerto Rico",
+        "description": "Puerto Rican participants living throughout the island",
+        "locationType": "island",
+        "locationNote": "The dot represents the island as a whole.",
+        "lat": 18.22,
+        "lon": -66.49,
+        "ac": 30,
+        "an": 208,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Puerto-Rican-in-Puerto-Rico-PUR"
+      },
+      {
+        "code": "CDX",
+        "group": "EAS",
+        "label": "Xishuangbanna",
+        "country": "China",
+        "populationName": "Chinese Dai in Xishuangbanna, China",
+        "description": "Dai participants from the Xishuangbanna Health School community in Yunnan",
+        "locationType": "region",
+        "locationNote": "The dot marks the broader collection region.",
+        "lat": 21.99,
+        "lon": 100.8,
+        "ac": 70,
+        "an": 186,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Chinese-Dai---Xishuangbanna-CDX"
+      },
+      {
+        "code": "CHB",
+        "group": "EAS",
+        "label": "Beijing",
+        "country": "China",
+        "populationName": "Han Chinese in Beijing, China",
+        "description": "Han Chinese participants from the residential community at Beijing Normal University",
+        "locationType": "city area",
+        "locationNote": "The dot marks the approximate city area.",
+        "lat": 39.9,
+        "lon": 116.4,
+        "ac": 48,
+        "an": 206,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Han-Chinese-in-Beijing-China-CHB"
+      },
+      {
+        "code": "CHS",
+        "group": "EAS",
+        "label": "Southern China",
+        "country": "China",
+        "populationName": "Han Chinese South, China",
+        "description": "Han Chinese participants from Hunan and Fujian provinces",
+        "locationType": "region",
+        "locationNote": "One regional marker represents participants from two provinces, Hunan and Fujian.",
+        "lat": 26.7,
+        "lon": 115.6,
+        "ac": 54,
+        "an": 210,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Han-Chinese-South-China-CHS"
+      },
+      {
+        "code": "JPT",
+        "group": "EAS",
+        "label": "Tokyo",
+        "country": "Japan",
+        "populationName": "Japanese in Tokyo, Japan",
+        "description": "Japanese participants in the Tokyo metropolitan area",
+        "locationType": "city area",
+        "locationNote": "The dot marks the approximate city area.",
+        "lat": 35.69,
+        "lon": 139.69,
+        "ac": 52,
+        "an": 208,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Japanese-in-Tokyo-Japan-JPT"
+      },
+      {
+        "code": "KHV",
+        "group": "EAS",
+        "label": "Ho Chi Minh City",
+        "country": "Vietnam",
+        "populationName": "Kinh in Ho Chi Minh City, Vietnam",
+        "description": "Kinh participants living in Ho Chi Minh City",
+        "locationType": "city area",
+        "locationNote": "The dot marks the approximate city area.",
+        "lat": 10.82,
+        "lon": 106.63,
+        "ac": 50,
+        "an": 198,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Kinh-in-Ho-Chi-Minh-City-Vietnam-KHV"
+      },
+      {
+        "code": "CEU",
+        "group": "EUR",
+        "label": "Utah",
+        "country": "United States",
+        "populationName": "Utah residents (CEPH) with Northern and Western European ancestry",
+        "description": "Utah residents with Northern and Western European ancestry in the CEPH collection",
+        "locationType": "region",
+        "locationNote": "The dot marks the broader collection region.",
+        "lat": 39.3,
+        "lon": -111.7,
+        "ac": 32,
+        "an": 198,
+        "source": "https://www.internationalgenome.org/data-portal/population/CEU"
+      },
+      {
+        "code": "FIN",
+        "group": "EUR",
+        "label": "Finland",
+        "country": "Finland",
+        "populationName": "Finnish in Finland",
+        "description": "Finnish participants living in Finland",
+        "locationType": "country",
+        "locationNote": "The dot represents the country named in the study.",
+        "lat": 64.5,
+        "lon": 26.1,
+        "ac": 47,
+        "an": 198,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Finnish-in-Finland-FIN"
+      },
+      {
+        "code": "GBR",
+        "group": "EUR",
+        "label": "England & Scotland",
+        "country": "United Kingdom",
+        "populationName": "British from England and Scotland",
+        "description": "British participants in the People of the British Isles study in England and Scotland",
+        "locationType": "region",
+        "locationNote": "One regional marker represents communities in England and Scotland.",
+        "lat": 54.5,
+        "lon": -2.6,
+        "ac": 39,
+        "an": 182,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/British-from-England-and-Scotland-UK-GBR"
+      },
+      {
+        "code": "IBS",
+        "group": "EUR",
+        "label": "Spain",
+        "country": "Spain",
+        "populationName": "Iberian populations in Spain",
+        "description": "Iberian participants sampled across Spain, including the islands",
+        "locationType": "country",
+        "locationNote": "One marker represents sampling across Spanish provinces, including the islands.",
+        "lat": 40.0,
+        "lon": -3.7,
+        "ac": 34,
+        "an": 214,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Iberian-populations-in-Spain-IBS"
+      },
+      {
+        "code": "TSI",
+        "group": "EUR",
+        "label": "Tuscany",
+        "country": "Italy",
+        "populationName": "Toscani in Italia",
+        "description": "Toscani in Italia volunteers from a town near Florence",
+        "locationType": "region",
+        "locationNote": "Florence marks the vicinity of the study town in Tuscany.",
+        "lat": 43.77,
+        "lon": 11.26,
+        "ac": 59,
+        "an": 214,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Toscani-in-Italia-TSI"
+      },
+      {
+        "code": "BEB",
+        "group": "SAS",
+        "label": "Bangladesh",
+        "country": "Bangladesh",
+        "populationName": "Bengali in Bangladesh",
+        "description": "Bengali participants living in Bangladesh",
+        "locationType": "country",
+        "locationNote": "The dot represents the country named in the study.",
+        "lat": 23.8,
+        "lon": 90.3,
+        "ac": 40,
+        "an": 172,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Bengali-in-Bangladesh-BEB"
+      },
+      {
+        "code": "GIH",
+        "group": "SAS",
+        "label": "Houston",
+        "country": "United States",
+        "populationName": "Gujarati Indians in Houston, Texas, USA",
+        "description": "Gujarati Indian participants living in the Houston metropolitan area",
+        "locationType": "city area",
+        "locationNote": "The dot marks the Houston area, where the participants lived.",
+        "lat": 29.76,
+        "lon": -95.37,
+        "ac": 53,
+        "an": 206,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Gujarati-Indians-in-Houston-TX-USA-GIH"
+      },
+      {
+        "code": "ITU",
+        "group": "SAS",
+        "label": "UK · Indian Telugu",
+        "country": "United Kingdom",
+        "populationName": "Indian Telugu in the UK",
+        "description": "Indian Telugu participants living in the United Kingdom",
+        "locationType": "country",
+        "locationNote": "The dot represents UK residence. The collection record gives no town.",
+        "lat": 54.5,
+        "lon": -2.6,
+        "ac": 48,
+        "an": 204,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Indian-Telugu-in-the-UK-ITU"
+      },
+      {
+        "code": "PJL",
+        "group": "SAS",
+        "label": "Lahore",
+        "country": "Pakistan",
+        "populationName": "Punjabi in Lahore, Pakistan",
+        "description": "Punjabi participants living in Lahore",
+        "locationType": "city area",
+        "locationNote": "The dot marks the approximate city area.",
+        "lat": 31.55,
+        "lon": 74.34,
+        "ac": 45,
+        "an": 192,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Punjabi-in-Lahore-Pakistan-PJL"
+      },
+      {
+        "code": "STU",
+        "group": "SAS",
+        "label": "UK · Sri Lankan Tamil",
+        "country": "United Kingdom",
+        "populationName": "Sri Lankan Tamil in the UK",
+        "description": "Sri Lankan Tamil participants living in the United Kingdom",
+        "locationType": "country",
+        "locationNote": "The dot represents UK residence. The collection record gives no town.",
+        "lat": 54.5,
+        "lon": -2.6,
+        "ac": 53,
+        "an": 204,
+        "source": "https://www.coriell.org/1/NHGRI/Collections/1000-Genomes-Project-Collection/Sri-Lankan-Tamil-in-the-UK-STU"
+      }
+    ],
+    "mapMethod": "All 26 named populations in the original 1000 Genomes Phase 3 panel. Each marker points to an approximate documented sampling area. For each group, the A allele count is divided by the number of chromosome copies with a called allele. Each count comes from the Ensembl Phase 3 population records.",
+    "mapSource": "https://rest.ensembl.org/variation/human/rs3749034?pops=1&content-type=application/json",
+    "personalMeaning": {
+      "short": "If you have A, at least one of your two copies of GAD1 carries an A at this spot. It leaves the protein’s sequence of building blocks unchanged. This letter alone cannot tell us how much GABA you make or how you feel.",
+      "clinical": "One clinical laboratory classified this G-to-A change as benign for a GAD1-related developmental disorder that causes increasing muscle stiffness. The linked ClinVar record gives the evidence for that condition.",
+      "detail": "The site sits just before the protein-coding instructions in the main GAD1 message. In donated human brain tissue, researchers linked the variant to chemical tags near the gene. How much it changes GABA production in any one person is still unclear.",
+      "variant": "NM_000817.3:c.-147G>A",
+      "consequence": "5′ untranslated region of the MANE Select transcript",
+      "clinvarAccession": "RCV001836775.11",
+      "clinicalReview": "Benign · criteria provided, single submitter",
+      "clinicalCondition": "Neurodevelopmental disorder with progressive spasticity and brain white matter abnormalities",
+      "refs": [
+        "frequencyClinVar",
+        "regulationStudy"
+      ]
+    },
+    "panelId": "1000GENOMES:phase_3"
+  },
+  "relationships": [
+    {
+      "title": "GAD2",
+      "kind": "Parallel enzyme",
+      "detail": "GAD2 makes GAD65, a second enzyme that performs the same reaction. GAD67 supports baseline GABA production. The two enzymes differ in how their activity is regulated.",
+      "refs": [
+        "biochemistry",
+        "gad2"
+      ]
+    },
+    {
+      "title": "SLC32A1",
+      "kind": "Downstream transport",
+      "detail": "After GABA is made, the transporter encoded by SLC32A1 can load it into synaptic vesicles. A neuron can then release GABA when it signals.",
+      "refs": [
+        "transport"
+      ]
+    }
+  ],
+  "disease": {
+    "name": "Developmental and epileptic encephalopathy 89",
+    "details": "Disease-causing variants affecting both copies of GAD1 can cause seizures beginning in early life and impair development. In a study of 11 affected people from six families, some also had a cleft palate or joint contractures. One gene affecting multiple traits is called pleiotropy.",
+    "evidence": "ClinGen rated the autosomal recessive GAD1 association with early infantile epileptic encephalopathy definitive in 2021.",
+    "refs": [
+      "clingen",
+      "caseSeries",
+      "pleiotropy"
+    ],
+    "clinicalVariant": {
+      "hgvs": "NM_000817.3:c.87C>A",
+      "position": 170822091,
+      "ref": "C",
+      "alt": "A",
+      "variationId": 4683079,
+      "protein": "p.Tyr29Ter",
+      "condition": "Developmental and epileptic encephalopathy 89",
+      "accession": "RCV006436612.1",
+      "classification": "Pathogenic",
+      "review": "Criteria provided, single submitter",
+      "refs": [
+        "clinvar"
+      ],
+      "label": "p.Tyr29Ter · NM_000817.3:c.87C>A",
+      "description": "This change creates an early stop signal in the GAD67 instructions.",
+      "reviewStatus": "Criteria provided, single submitter"
+    }
+  },
+  "facts": [
+    {
+      "text": "The same chemical reaction links two different signals. Glutamate can excite neurons, while GABA usually inhibits them in the mature brain. GAD67 uses a vitamin B6–derived helper molecule to carry out the conversion.",
+      "refs": [
+        "reaction",
+        "biochemistry",
+        "gaba"
+      ]
+    },
+    {
+      "text": "The A allele at rs3749034 also appears in ancient Sardinian data. dbSNP reports 16 A calls out of 86 allele calls in that study. The 86 counts are DNA calls from the study. They cannot establish how often A occurred across ancient Sardinia.",
+      "refs": [
+        "dbsnp",
+        "sardinia"
+      ]
+    }
+  ],
+  "guides": [
+    {
+      "label": "Identity & location",
+      "description": "Use a stable gene ID, chromosome, reference assembly, coordinate convention and strand. Specify a transcript for coding changes.",
+      "source": "ncbi"
+    },
+    {
+      "label": "Function & confidence",
+      "description": "Explain one molecular action in everyday words. Label the evidence for that action and link to the study or curated reaction.",
+      "source": "reaction"
+    },
+    {
+      "label": "Alleles & frequency",
+      "description": "Track one site and allele at a time. Store the cohort, allele count and total chromosome copies observed in each group.",
+      "source": "dbsnp"
+    },
+    {
+      "label": "Cell & tissue expression",
+      "description": "Record the species, anatomical structure, cell type, assay, RNA or protein and result. Keep an unverified result distinct from an assay below its detection limit.",
+      "source": "brain"
+    },
+    {
+      "label": "Related genes",
+      "description": "Name what each product does. Use separate labels for a shared reaction, a later pathway step and a measured physical interaction.",
+      "source": "transport"
+    },
+    {
+      "label": "Traits & disease",
+      "description": "Name each phenotype and inheritance pattern. Separate a gene–disease relationship from the classification of an individual variant.",
+      "source": "clingen"
+    },
+    {
+      "label": "Studies & provenance",
+      "description": "Give each claim a source. Save accession or DOI, dataset release when available, and the date reviewed.",
+      "source": "caseSeries"
+    }
+  ],
+  "sources": {
+    "ncbi": {
+      "name": "NCBI Gene · GAD1",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/2571"
+    },
+    "assembly": {
+      "name": "GRC · human chromosome lengths",
+      "url": "https://www.ncbi.nlm.nih.gov/grc/human/data"
+    },
+    "reaction": {
+      "name": "Reactome · GAD1 reaction",
+      "url": "https://reactome.org/content/detail/R-HSA-888572"
+    },
+    "biochemistry": {
+      "name": "Human enzyme study · 2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24927554/"
+    },
+    "gad2": {
+      "name": "NCBI Gene · GAD2",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/2572"
+    },
+    "transport": {
+      "name": "Reactome · vesicular transport",
+      "url": "https://reactome.org/content/detail/R-HSA-428625"
+    },
+    "brain": {
+      "name": "Human Protein Atlas · brain cells",
+      "url": "https://www.proteinatlas.org/ENSG00000128683-GAD1/single+cell"
+    },
+    "brainAtlas": {
+      "name": "Human brain cell atlas · 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37824663/"
+    },
+    "vagus": {
+      "name": "Human nodose tissue methods · 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12448112/"
+    },
+    "sparc": {
+      "name": "SPARC · spatial RNA data",
+      "url": "https://doi.org/10.26275/6vkg-lpxp"
+    },
+    "islets": {
+      "name": "Human islet study · 1995",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7532577/"
+    },
+    "heart": {
+      "name": "Human Protein Atlas · heart muscle",
+      "url": "https://www.proteinatlas.org/ENSG00000128683-GAD1/tissue/heart+muscle"
+    },
+    "dbsnp": {
+      "name": "dbSNP · rs3749034 frequencies",
+      "url": "https://www.ncbi.nlm.nih.gov/snp/rs3749034#frequency_tab"
+    },
+    "sardinia": {
+      "name": "Ancient Sardinia study · PRJEB36033",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039977/"
+    },
+    "igsr": {
+      "name": "1000 Genomes · cohort definitions",
+      "url": "https://www.internationalgenome.org/faq/what-are-the-different-data-collections-available-for-1000-genomes/"
+    },
+    "clingen": {
+      "name": "ClinGen · expert curation",
+      "url": "https://search.clinicalgenome.org/CCID:004907"
+    },
+    "clinvar": {
+      "name": "ClinVar · RCV006436612.1",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/RCV006436612.1/"
+    },
+    "caseSeries": {
+      "name": "Human GAD1 case series · 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32282878/"
+    },
+    "pleiotropy": {
+      "name": "NCBI Bookshelf · pleiotropy",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK110054/"
+    },
+    "gaba": {
+      "name": "Neuroscience · excitatory and inhibitory signals",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK11011/"
+    },
+    "hearing": {
+      "name": "Hearing and the timing of inhibition · 2003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14647382/"
+    },
+    "inhibition": {
+      "name": "How inhibition shapes signals",
+      "url": "https://academic.oup.com/edited-volume/42044/chapter/497009295"
+    },
+    "rnaMethod": {
+      "name": "Human Protein Atlas v25.1 · RNA methods",
+      "url": "https://v25.proteinatlas.org/humanproteome/tissue/method/transcriptomics"
+    },
+    "study2015": {
+      "name": "1000 Genomes Phase 3 · 2015",
+      "url": "https://www.nature.com/articles/nature15393"
+    },
+    "sampleAreas": {
+      "name": "IGSR · sampling areas",
+      "url": "https://www.internationalgenome.org/faq/where-were-the-sampling-locations/"
+    },
+    "frequencyClinVar": {
+      "name": "ClinVar · G to A and a GAD1-related developmental disorder",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/RCV001836775.11/"
+    },
+    "regulationStudy": {
+      "name": "Human brain tissue study · 2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28485403/"
+    },
+    "cervicalVagus": {
+      "name": "Human cervical vagus nerve RNA · GEO GSE233732",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE233732"
+    }
+  },
+  "reaction": {
+    "substrate": "Glutamate",
+    "enzyme": "GAD67",
+    "product": "GABA",
+    "byproduct": "CO₂",
+    "explanation": "GAD67 uses pyridoxal phosphate (PLP), an active form of vitamin B6, to remove a carboxyl group from glutamate.",
+    "accessibleName": "GAD67 converts glutamate into GABA and carbon dioxide."
+  },
+  "bodyMap": {
+    "version": "HPA v25.1 and a separate human cervical vagus RNA study",
+    "measurement": "RNA measured across the mixture of cells in each tissue sample",
+    "snapshot": "https://v25.proteinatlas.org/ENSG00000128683.xml",
+    "tissues": [
+      {
+        "key": "brain",
+        "label": "Brain",
+        "sample": "cerebral cortex",
+        "value": 69.1,
+        "plain": "The brain’s outer layer had the most GAD1 RNA among the organs shown. Many inhibitory neurons there use GAD1 to make GABA.",
+        "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/cerebral+cortex",
+        "extraSource": {
+          "name": "Brain cell data",
+          "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/single+cell/brain"
+        },
+        "unit": "nTPM"
+      },
+      {
+        "key": "lung",
+        "label": "Lung",
+        "sample": "lung",
+        "value": 0.2,
+        "plain": "Lung samples had very little GAD1 RNA. This is a measurement across a mix of lung cells.",
+        "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/lung",
+        "unit": "nTPM"
+      },
+      {
+        "key": "heart",
+        "label": "Heart",
+        "sample": "heart muscle",
+        "value": 0.0,
+        "plain": "The reading was 0.0 at the precision reported. A small amount in some cells could go undetected.",
+        "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/heart+muscle",
+        "unit": "nTPM"
+      },
+      {
+        "key": "liver",
+        "label": "Liver",
+        "sample": "liver",
+        "value": 0.1,
+        "plain": "Liver samples had a trace of GAD1 RNA, much less than the brain’s outer layer.",
+        "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/liver",
+        "unit": "nTPM"
+      },
+      {
+        "key": "pancreas",
+        "label": "Pancreas",
+        "sample": "pancreas",
+        "value": 0.2,
+        "plain": "The whole pancreas had very little GAD1 RNA. A separate study also found a small amount in human pancreatic islets.",
+        "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/pancreas",
+        "extraSource": {
+          "name": "Islet study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7532577/"
+        },
+        "unit": "nTPM"
+      },
+      {
+        "key": "kidney",
+        "label": "Kidney",
+        "sample": "kidney",
+        "value": 4.6,
+        "plain": "Kidney samples had more GAD1 RNA than the liver or pancreas, and less than the brain’s outer layer.",
+        "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/kidney",
+        "unit": "nTPM"
+      },
+      {
+        "key": "stomach",
+        "label": "Stomach",
+        "sample": "stomach",
+        "value": 0.0,
+        "plain": "The stomach reading was zero at the precision reported. Small amounts in a few cells could go undetected.",
+        "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/stomach",
+        "unit": "nTPM"
+      },
+      {
+        "key": "small-intestine",
+        "label": "Small intestine",
+        "sample": "small intestine",
+        "value": 0.1,
+        "plain": "The small intestine samples contained a trace of GAD1 RNA. This measurement combines many kinds of cells.",
+        "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/small%2Bintestine",
+        "unit": "nTPM"
+      },
+      {
+        "key": "adrenal",
+        "label": "Adrenal glands",
+        "sample": "adrenal gland",
+        "value": 3.3,
+        "plain": "The adrenal glands had more GAD1 RNA than the thyroid. This reading combines several kinds of adrenal cells.",
+        "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/adrenal%2Bgland",
+        "unit": "nTPM"
+      },
+      {
+        "key": "thyroid",
+        "label": "Thyroid gland",
+        "sample": "thyroid gland",
+        "value": 0.1,
+        "plain": "The thyroid gland samples had a trace of GAD1 RNA, below the cutoff for highlighting a gene in the explorer.",
+        "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/thyroid%2Bgland",
+        "unit": "nTPM"
+      },
+      {
+        "key": "vagus",
+        "label": "Vagus nerve",
+        "sample": "cervical vagus nerve",
+        "value": 0.0,
+        "unit": "TPM",
+        "plain": "Four of five nerve samples had a reading of zero. One had a trace of GAD1 RNA (0.02154 TPM). Each sample included several kinds of cells.",
+        "url": "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE233732&type=rnaseq_counts",
+        "extraSource": {
+          "name": "Study methods",
+          "url": "https://doi.org/10.1007/s00401-023-02612-x"
+        }
+      }
+    ],
+    "unitMeaning": "HPA organ values use consensus normalized transcripts per million (nTPM). The cervical vagus study has its own RNA scale. Compare organ measurements only within HPA.",
+    "organColorBins": [
+      0,
+      1,
+      10
+    ]
+  },
+  "speciesComparison": {
+    "title": "Which other species have a version of GAD1?",
+    "summary": "Chimpanzees, bonobos and mice each have a counterpart to human GAD1. Zebrafish have two. Scientists call these genes orthologs because they trace back to a gene in a shared ancestor.",
+    "context": "GAD1 is the gene. GABA is the chemical signal its enzyme helps make.",
+    "species": [
+      {
+        "species": "Chimpanzee",
+        "scientificName": "Pan troglodytes",
+        "genes": [
+          {
+            "symbol": "GAD1",
+            "url": "https://www.ncbi.nlm.nih.gov/gene/468557",
+            "source": "NCBI Gene"
+          }
+        ]
+      },
+      {
+        "species": "Bonobo",
+        "scientificName": "Pan paniscus",
+        "genes": [
+          {
+            "symbol": "GAD1",
+            "url": "https://www.ncbi.nlm.nih.gov/gene/100975263",
+            "source": "NCBI Gene"
+          }
+        ]
+      },
+      {
+        "species": "House mouse",
+        "scientificName": "Mus musculus",
+        "genes": [
+          {
+            "symbol": "Gad1",
+            "url": "https://www.informatics.jax.org/marker/MGI:95632",
+            "source": "Mouse Genome Informatics"
+          }
+        ]
+      },
+      {
+        "species": "Zebrafish",
+        "scientificName": "Danio rerio",
+        "genes": [
+          {
+            "symbol": "gad1a",
+            "url": "https://zfin.org/ZDB-GENE-070912-472",
+            "source": "ZFIN"
+          },
+          {
+            "symbol": "gad1b",
+            "url": "https://zfin.org/ZDB-GENE-030909-3",
+            "source": "ZFIN"
+          }
+        ]
+      }
+    ],
+    "sources": {
+      "orthologDefinition": {
+        "name": "Ensembl · how orthologs are identified",
+        "url": "https://useast.ensembl.org/info/genome/compara/homology_types.html"
+      },
+      "humanOrthologs": {
+        "name": "Bgee · human GAD1 orthologs",
+        "url": "https://www.bgee.org/gene/ENSG00000128683"
+      },
+      "gabaReaction": {
+        "name": "Reactome · GAD1 makes GABA from glutamate",
+        "url": "https://reactome.org/content/detail/R-HSA-888572"
+      }
+    }
+  }
+}

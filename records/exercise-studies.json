@@ -1,0 +1,1428 @@
+{
+  "studies": [
+    {
+      "id": "sunlight-skin-dna",
+      "title": "Can skin remember the sun?",
+      "subtitle": "Normal-looking forearm skin carried more DNA changes in parts of two genes than usually covered skin from the same people.",
+      "finding": "The researchers read the DNA in tiny patches of skin. Some cells carried a change that they passed on as they divided, leaving neighboring cells with the same change.",
+      "implication": "Two patches of your skin can look equally healthy and still carry different DNA traces of past sun exposure.",
+      "limit": "The team compared body sites in older donors. These measurements can’t predict whether any one patch will become skin cancer.",
+      "species": "Human",
+      "kind": "Matched skin samples",
+      "topics": [
+        "Light & heat",
+        "Skin & nutrients"
+      ],
+      "genes": [
+        "TP53",
+        "NOTCH1"
+      ],
+      "keywords": [
+        "sun",
+        "sunlight",
+        "UV",
+        "ultraviolet",
+        "outdoors",
+        "sun exposure",
+        "forearm",
+        "DNA damage",
+        "somatic mutations"
+      ],
+      "image": "sunlight-skin-dna.webp",
+      "imageAlt": "Dappled sunlight falls on a bare forearm resting on a wooden park bench.",
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "evidence": [
+        {
+          "label": "Skin from the same person",
+          "text": "Researchers collected 450 outer-skin samples from 13 donors aged 60–80. They compared the backs of the forearms with usually covered skin on the buttocks. Both sites looked normal."
+        },
+        {
+          "label": "TP53",
+          "text": "Across the parts of TP53 they examined, researchers detected 6.3 times as many mutations in the sun-exposed samples as in the covered samples."
+        },
+        {
+          "label": "NOTCH1",
+          "text": "In one short section of NOTCH1, they counted 30 mutations in exposed skin and 4 in covered skin. These are counts across samples, and one person contributed several samples."
+        }
+      ],
+      "reference": {
+        "title": "Wei et al. · DNA changes in sun-exposed and usually covered skin",
+        "url": "https://www.science.org/doi/10.1126/sciadv.abd7703",
+        "where": "Figure 1A compares short DNA segments, including the NOTCH1 segment. Figure 1B combines the sampled regions within each gene."
+      }
+    },
+    {
+      "id": "sauna-heat-response",
+      "title": "What do your cells do in a sauna?",
+      "subtitle": "After one dry sauna session, white blood cells in 18 young men carried about three times as much RNA for a protein called HSP27.",
+      "finding": "Heat can make proteins lose their shape and stick together. HSP27 helps keep them apart. Researchers found more RNA for this helper in both athletes and non-athletes.",
+      "implication": "Even while you’re sitting still in a sauna, your white blood cells can be responding to the heat.",
+      "limit": "Everyone took a sauna. The study measured RNA, so whether the cells made more HSP27 or the men recovered faster after exercise is still open.",
+      "species": "Human",
+      "kind": "Before and after a sauna",
+      "topics": [
+        "Light & heat",
+        "Immune responses"
+      ],
+      "genes": [
+        "HSPB1"
+      ],
+      "keywords": [
+        "sauna",
+        "dry heat",
+        "Finnish",
+        "HSP27",
+        "heat shock",
+        "heat stress",
+        "passive heating",
+        "white blood cells",
+        "leukocytes"
+      ],
+      "image": "sauna-heat-response.webp",
+      "imageAlt": "A man sits on a wooden sauna bench beside a stone heater and a sunlit window.",
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "evidence": [
+        {
+          "label": "Who and when",
+          "text": "Nine young male soccer players and nine young male non-athletes gave blood before and after two rounds in a Finnish sauna, with a cooling break in between."
+        },
+        {
+          "label": "What changed",
+          "text": "HSPB1 RNA in white blood cells reached about 2.8 times its pre-sauna level in the athletes and about 3 times its pre-sauna level in the non-athletes."
+        }
+      ],
+      "reference": {
+        "title": "Żychowska et al. · Sauna bathing and stress-related gene expression",
+        "url": "https://www.aaem.pl/pdf-72617-9846?filename=Effects+of+sauna+bathing.pdf#page=3",
+        "where": "Figure 1 and the gene-expression results on page 106 report the change in HSPB1 RNA for each group."
+      }
+    },
+    {
+      "id": "muscle-brain-stress",
+      "title": "Could training your legs affect what reaches your brain?",
+      "subtitle": "After 12 weeks of training, older men’s thigh muscles had more RNA for four enzymes that help process a chemical called kynurenine.",
+      "finding": "Kynurenine can enter the brain. Muscle can turn it into a substance called kynurenic acid that crosses into the brain poorly. Changing this process in mice altered how they responded to stress.",
+      "species": "Human & mouse",
+      "kind": "Training and animal experiments",
+      "topics": [
+        "Movement",
+        "Brain & behavior"
+      ],
+      "genes": [
+        "KYAT1",
+        "AADAT",
+        "KYAT3",
+        "GOT2",
+        "PPARGC1A"
+      ],
+      "image": "muscle-brain-stress.webp",
+      "imageAlt": "An older man in an orange shirt pedals a stationary bike beside a sunlit window.",
+      "evidence": [
+        {
+          "label": "Human muscle",
+          "text": "Researchers sampled thigh muscle in 25 men aged 65 or older before and after 12 weeks of cycling and strength training."
+        },
+        {
+          "label": "Mouse behavior",
+          "text": "After five weeks of mild stress, ordinary mice drank less sugar water than unstressed mice. Mice with extra PGC-1α1 in their muscles showed no such drop. PPARGC1A encodes this protein in humans."
+        }
+      ],
+      "chart": {
+        "title": "RNA for four enzymes in thigh muscle",
+        "note": "1× is the level before training. Samples were taken 10 days after the final workout.",
+        "points": [
+          {
+            "label": "KYAT1 · KAT I",
+            "value": 6.5,
+            "display": "6.5×"
+          },
+          {
+            "label": "AADAT · KAT II",
+            "value": 2.1,
+            "display": "2.1×"
+          },
+          {
+            "label": "KYAT3 · KAT III",
+            "value": 2.2,
+            "display": "2.2×"
+          },
+          {
+            "label": "GOT2 · KAT IV",
+            "value": 2.6,
+            "display": "2.6×"
+          }
+        ]
+      },
+      "limit": "The men’s blood showed no clear change in the chemicals measured 10 days after training. Whether this pathway affects mood in people is still open.",
+      "reference": {
+        "title": "Allison et al. · Exercise training and the kynurenine pathway",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6457098/",
+        "where": "Figure 1B shows the four muscle RNA changes. Figure 1C shows the blood measurements for kynurenic and quinolinic acid."
+      },
+      "references": [
+        {
+          "title": "Agudelo et al. · Muscle PGC-1α1 and resilience to stress in mice",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25259918/",
+          "where": "Figure 1B shows behavior after chronic stress. Figure 4 tests what happens when mice receive kynurenine."
+        }
+      ],
+      "keywords": [
+        "exercise",
+        "mood",
+        "kynurenine",
+        "KAT",
+        "I",
+        "KAT",
+        "II",
+        "KAT",
+        "III",
+        "KAT",
+        "IV",
+        "stress",
+        "PGC-1α1"
+      ],
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "If a workout lifts your mood, one possibility researchers are exploring starts in your legs, where muscles can change a chemical that reaches the brain."
+    },
+    {
+      "id": "smoke-airways",
+      "title": "What is a GABA gene doing in the lungs?",
+      "subtitle": "The cells lining smokers’ small airways carried more RNA for GAD1, a gene also used by brain cells to make GABA.",
+      "finding": "GAD1 helps cells make GABA. Airway samples with more GAD1 RNA also tended to have more RNA for a protein called MUC5AC, which gives mucus its gel-like texture.",
+      "kind": "Smokers and nonsmokers",
+      "topics": [
+        "Immune responses",
+        "Brain & behavior"
+      ],
+      "genes": [
+        "GAD1",
+        "MUC5AC"
+      ],
+      "imageAlt": "Gray smoke curls around an illustrated branching airway.",
+      "limit": "The study found that two genes were active together. Whether GABA caused smokers’ airways to make extra mucus is still open.",
+      "reference": {
+        "title": "Smoking-mediated up-regulation of GAD67 expression in the human airway epithelium",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2988726/",
+        "where": "Figure 4 compares RNA levels, Figure 6 measures GAD67 protein and Figure 7 compares GAD1 with MUC5AC."
+      },
+      "evidence": [
+        {
+          "label": "Airway samples",
+          "text": "The 58 smokers had 6.3 times as much GAD1 RNA in their small-airway lining as the 47 nonsmokers. A separate test found more of the enzyme GAD1 makes, called GAD67."
+        }
+      ],
+      "species": "Human",
+      "image": "smoke-airways.webp",
+      "keywords": [
+        "smoking",
+        "cigarette",
+        "smoke",
+        "lungs",
+        "GABA",
+        "GAD67",
+        "mucus"
+      ],
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "A chemical your brain uses to send messages may also play a part in why smokers’ airways make extra mucus."
+    },
+    {
+      "id": "collagen-context",
+      "title": "What changes a collagen gene?",
+      "subtitle": "Vitamin C cream increased RNA for a collagen gene in skin. The same experiment found no clear difference in the amount of collagen in that skin.",
+      "finding": "Collagen helps give skin its strength. Separate studies found less collagen RNA in skin after UV exposure and more in thigh muscle after creatine. In a small trial, drinking collagen peptides made no clear difference to that RNA in skin.",
+      "kind": "Skin and muscle studies",
+      "topics": [
+        "Skin & nutrients",
+        "Movement",
+        "Light & heat"
+      ],
+      "genes": [
+        "COL1A1",
+        "COL1A2",
+        "COL3A1",
+        "SLC2A4",
+        "ANGPT1"
+      ],
+      "limit": "These studies tested different products in different tissues. They can’t tell you which product would work best for your skin.",
+      "evidence": [
+        {
+          "label": "UV on skin",
+          "text": "After 24 hours, exposed skin had about 40% less COL1A1 and COL1A2 RNA and 60% less COL3A1 RNA than adjacent unexposed skin."
+        },
+        {
+          "label": "Vitamin C cream",
+          "text": "After six months, the vitamin C forearm averaged 25% more COL1A1 RNA than the forearm treated with base cream. Six of ten women showed an increase. Skin collagen concentration showed no significant difference."
+        },
+        {
+          "label": "Creatine in muscle",
+          "text": "After five days, nine volunteers had more resting thigh-muscle RNA with creatine than with placebo, up 250% for COL1A1 and 45% for SLC2A4, the GLUT4 glucose transporter gene."
+        },
+        {
+          "label": "Collagen peptides and skin",
+          "text": "Oral collagen showed no advantage over placebo for forearm COL1A1 RNA after six months. Only 17 of 28 forearms yielded usable RNA."
+        },
+        {
+          "label": "Collagen peptides after lifting",
+          "text": "Four hours after lifting, a separate muscle study flagged ANGPT1, a blood-vessel signal, as a possible lead. Groups of signaling genes gave stronger evidence."
+        }
+      ],
+      "reference": {
+        "title": "Fisher and colleagues · UV and collagen in skin",
+        "url": "https://www.jci.org/articles/view/9362/figure/1",
+        "where": "Figure 1k compares RNA in adjacent exposed and unexposed skin."
+      },
+      "references": [
+        {
+          "title": "Nusgens and colleagues · Vitamin C on one forearm",
+          "url": "https://orbi.uliege.be/bitstream/2268/27462/1/Nusgens-auteurJID%202001.pdf#page=7",
+          "where": "Table III compares collagen RNA in each woman’s forearms. Table V reports the collagen concentration in the same skin."
+        },
+        {
+          "title": "Deldicque and colleagues · Five days of creatine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18048590/",
+          "where": "The abstract and results report resting-muscle collagen and GLUT4 RNA."
+        },
+        {
+          "title": "Guadanhim and colleagues · Six months of collagen peptides",
+          "url": "https://www.scitcentral.com/documents/ad3ab17001d46e14d96baa8e71ddeda6.pdf",
+          "where": "Table 1 compares oral collagen with placebo in postmenopausal women."
+        },
+        {
+          "title": "Centner and colleagues · Collagen peptides after lifting",
+          "url": "https://doi.org/10.3389/fphys.2022.838004",
+          "where": "Figures 3–4 show the pathway results and individual genes, including ANGPT1."
+        }
+      ],
+      "imageAlt": "A cutaway illustration shows interwoven pale fibers beneath a peach-colored skin surface.",
+      "image": "collagen-context.webp",
+      "species": "Human",
+      "keywords": [
+        "sunlight",
+        "vitamin",
+        "C",
+        "creatine",
+        "collagen",
+        "supplements",
+        "peptides"
+      ],
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "If you’re choosing a skin cream, a rise in collagen RNA alone can’t tell you whether it will make your skin firmer."
+    },
+    {
+      "id": "same-ride",
+      "title": "Same ride, different RNA response",
+      "subtitle": "After training, the women pedaled at the same power with a lower heart rate. A muscle gene also responded less strongly.",
+      "species": "Human",
+      "kind": "Training study",
+      "sample": "22 previously untrained women",
+      "tissue": "Thigh muscle (vastus lateralis)",
+      "genes": [
+        "PPARGC1A"
+      ],
+      "measurement": "Each woman repeated a one-hour ride at her original wattage on days 1 and 22. Researchers sampled her thigh muscle before each ride and four hours later. Twelve women trained at 20 °C and ten at 33 °C. The figures combine both groups.",
+      "finding": "The first ride brought a big rise in RNA for a gene that helps build mitochondria, the parts of a cell that supply energy. The rise was smaller once the riders were fitter.",
+      "limit": "The researchers measured the RNA after each ride. How many new mitochondria the riders built is still unknown.",
+      "reference": {
+        "title": "Heat Acclimation in Females Does Not Limit Aerobic Exercise Training Outcomes",
+        "url": "https://doi.org/10.3390/ijerph19095554",
+        "where": "Table 2 gives VO₂peak, Table 3 gives heart rate during the fixed ride, and Table 4 gives four-hour RNA levels (5.29× and 2.69×)."
+      },
+      "metrics": [
+        {
+          "label": "Heart rate during the ride",
+          "value": "152 → 140",
+          "detail": "Beats per minute, group means at the same workload."
+        },
+        {
+          "label": "VO₂peak",
+          "value": "39.5 → 41.5",
+          "detail": "mL/kg/min on separate fitness tests before and after training."
+        }
+      ],
+      "image": "cycling-training.webp",
+      "chart": {
+        "title": "PPARGC1A RNA four hours after the ride",
+        "note": "1× is the muscle RNA level just before that day’s ride. Bars show group averages.",
+        "points": [
+          {
+            "label": "First ride",
+            "value": 5.29,
+            "display": "5.3×"
+          },
+          {
+            "label": "After 3 weeks",
+            "value": 2.69,
+            "display": "2.7×"
+          }
+        ]
+      },
+      "imageAlt": "A woman pedaling a stationary bike in an exercise physiology lab.",
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "topics": [
+        "Movement"
+      ],
+      "implication": "If your heart rate is lower at your usual cycling power after training, the same ride may now take less out of you."
+    },
+    {
+      "id": "stress-immune",
+      "title": "How fast does stress reach the immune system?",
+      "subtitle": "Two hours after a stressful task ended, blood cells still carried extra instructions for making an inflammation signal.",
+      "finding": "After two short stress tasks, researchers found more IL1B RNA in blood immune cells. A separate study also found more of this RNA in caregivers looking after a relative with brain cancer than in a comparison group.",
+      "species": "Human",
+      "kind": "Lab experiment and caregiver comparison",
+      "topics": [
+        "Brain & behavior",
+        "Immune responses"
+      ],
+      "genes": [
+        "IL1B",
+        "PTGS2"
+      ],
+      "image": "stress-immune.webp",
+      "imageAlt": "A woman pauses at a lectern with a seated audience behind her.",
+      "limit": "The caregiver study leaves open why the groups differed.",
+      "evidence": [
+        {
+          "label": "Two five-minute tasks",
+          "text": "Among 32 healthy men who did the tasks, average IL1B RNA in blood immune cells was higher 30, 75 and 120 minutes later. The 10 controls showed no significant change."
+        },
+        {
+          "label": "Long-term caregiving",
+          "text": "In a separate study, 33 people caring for relatives with brain cancer had more IL1B and PTGS2 RNA in monocytes, a type of white blood cell, than 47 controls."
+        }
+      ],
+      "reference": {
+        "title": "Psychological stress activates interleukin-1β gene expression in human mononuclear cells",
+        "url": "https://doi.org/10.1016/j.bbi.2004.12.003",
+        "where": "The abstract gives all three sampling times and the control comparison."
+      },
+      "references": [
+        {
+          "title": "Greater inflammatory activity and blunted glucocorticoid signaling in monocytes of chronically stressed caregivers",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4973629/",
+          "where": "Section 3.2 and Table S1 give the gene results. Section 2.4 links the public dataset GSE52319."
+        }
+      ],
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "A stressful moment can be over while your immune cells are still responding to it two hours later."
+    },
+    {
+      "id": "light-clock-pigment",
+      "title": "How does light reach a clock gene in your cheek?",
+      "subtitle": "People saw blue light in the evening. A cheek swab later showed more RNA from a gene that helps keep time.",
+      "finding": "PER2 helps cells keep time. In a separate skin experiment, repeated UV exposure increased RNA from two genes that help make the pigment melanin.",
+      "kind": "Two light experiments",
+      "topics": [
+        "Light & sleep",
+        "Skin & nutrients",
+        "Light & heat"
+      ],
+      "genes": [
+        "PER2",
+        "TYR",
+        "TYRP1"
+      ],
+      "limit": "The blue-light result came from nine men under controlled lighting. It leaves open how a particular screen or lamp affects your sleep.",
+      "evidence": [
+        {
+          "label": "Evening blue light",
+          "text": "At midnight, cheek cells had more PER2 RNA after two hours of blue light than after darkness. The blue and green light results did not differ significantly. By morning, there was no clear difference between conditions."
+        },
+        {
+          "label": "UV on skin",
+          "text": "After two weeks of repeated simulated sunlight or UVB, TYR and TYRP1 RNA each reached more than three times the level in unexposed skin."
+        }
+      ],
+      "reference": {
+        "title": "Cajochen and colleagues · Blue light and the human clock gene PER2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16519674/",
+        "where": "The evening light experiment compares blue light, green light and darkness."
+      },
+      "references": [
+        {
+          "title": "Choi and colleagues · How human skin responds to repeated UV",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3478754/",
+          "where": "Table 2 compares pigment genes across UV exposures."
+        }
+      ],
+      "imageAlt": "Blue evening light falls on a man’s face beside a window.",
+      "image": "light-clock-pigment.webp",
+      "species": "Human",
+      "keywords": [
+        "sunlight",
+        "melanin",
+        "blue",
+        "light",
+        "evening",
+        "circadian",
+        "rhythm"
+      ],
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "Evening light can leave a signal in your body’s clock that researchers can pick up with a cheek swab."
+    },
+    {
+      "id": "muscle-glucose",
+      "title": "How does working muscle take in extra sugar?",
+      "subtitle": "Working muscle cells pull in extra sugar for fuel. In a lab dish, turning down one gene stopped that extra uptake.",
+      "finding": "Muscles use sugar as fuel. Researchers first noticed that exercise changed the activity of a gene called NR4A3 in human muscle. Testing cells in the lab showed that the gene helped them draw in extra fuel.",
+      "species": "Human",
+      "kind": "Human data and a cell experiment",
+      "topics": [
+        "Movement"
+      ],
+      "genes": [
+        "NR4A3"
+      ],
+      "image": "muscle-glucose.webp",
+      "imageAlt": "Textured red muscle fibers interspersed with small golden spheres representing fuel.",
+      "evidence": [
+        {
+          "label": "Clue in human muscle",
+          "text": "Across 66 published muscle datasets covering exercise and inactivity, NR4A3 stood out. Its RNA rose after a single bout of exercise."
+        },
+        {
+          "label": "Test in a dish",
+          "text": "Researchers electrically stimulated muscle cells grown from human donors. The cells normally took in extra glucose when they contracted. Lowering NR4A3 removed that increase."
+        }
+      ],
+      "limit": "How much this gene affects blood sugar during a person’s workout is still unknown.",
+      "reference": {
+        "title": "Pillon et al. · Transcriptomic profiling of skeletal muscle adaptations to exercise and inactivity",
+        "url": "https://www.nature.com/articles/s41467-019-13869-w",
+        "where": "Figure 4 compares exercise-responsive genes. Figure 5C tests glucose uptake after lowering NR4A3."
+      },
+      "keywords": [
+        "exercise",
+        "blood",
+        "sugar",
+        "glucose",
+        "uptake"
+      ],
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "When you climb stairs, NR4A3 may help your working leg muscles draw extra sugar from your blood to use as fuel."
+    },
+    {
+      "id": "gratitude-cd38",
+      "title": "What can DNA tell us about saying thanks?",
+      "subtitle": "In one study of couples, an inherited difference in DNA was linked to how often people thanked their partner.",
+      "finding": "The researchers compared versions of CD38 with how people thanked their partners in conversation and how often they reported doing so in a diary.",
+      "species": "Human",
+      "kind": "Inherited DNA and behavior",
+      "topics": [
+        "Brain & behavior"
+      ],
+      "genes": [
+        "CD38"
+      ],
+      "image": "gratitude-cd38.webp",
+      "imageAlt": "Two people face each other across a table in a warmly lit conversation.",
+      "limit": "The researchers measured inherited DNA and behavior in couples. They did not measure a change in CD38 RNA after someone said thanks.",
+      "evidence": [
+        {
+          "label": "Couples and CD38",
+          "text": "Researchers studied DNA from 128 people in 69 couples. One CD38 variant, rs6449182, was linked to how participants expressed thanks in the lab and how often they reported thanking a partner over two weeks."
+        },
+        {
+          "label": "Gratitude writing",
+          "text": "In a six-week trial in 76 women, the gratitude-writing and neutral-writing groups showed no clear difference in the inflammatory markers measured."
+        },
+        {
+          "label": "Acts of kindness",
+          "text": "In a separate trial, people assigned kind acts for others showed a larger drop in a combined immune RNA score than people who listed their daily activities. The study also saw a drop in the self-kindness group."
+        }
+      ],
+      "reference": {
+        "title": "Evidence for a role of the oxytocin system, indexed by genetic variation in CD38, in the social bonding effects of expressed gratitude",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4249462/",
+        "where": "Table 2 links inherited variants to observed behavior and self-reports."
+      },
+      "references": [
+        {
+          "title": "Exploring the role of gratitude and support-giving on inflammatory outcomes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30265078/",
+          "where": "The trial compared inflammatory proteins after gratitude and neutral writing."
+        },
+        {
+          "title": "The genomic impact of kindness to self vs. others",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35905861/",
+          "where": "The randomized trial compared the change in a combined RNA score between groups."
+        }
+      ],
+      "keywords": [
+        "gratitude",
+        "thanks",
+        "kindness",
+        "oxytocin"
+      ],
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "Couples differed in how often they said thanks and how appreciated they felt. Knowing your version of this gene can’t predict those moments with your partner."
+    },
+    {
+      "id": "walking-breaks",
+      "title": "What can a two-minute walking break change?",
+      "subtitle": "Over five hours, people who took brisk two-minute walks had more RNA from two thigh-muscle genes than when they stayed seated.",
+      "finding": "Muscle sampled after the walks contained more RNA from both genes. One, NNMT, helps cells process a form of vitamin B3.",
+      "species": "Human",
+      "kind": "Crossover experiment",
+      "topics": [
+        "Movement"
+      ],
+      "genes": [
+        "NNMT",
+        "DYNLL1"
+      ],
+      "image": "walking-breaks.webp",
+      "imageAlt": "A woman in work clothes and bright sneakers walks down a sunlit office corridor.",
+      "evidence": [
+        {
+          "label": "The comparison",
+          "text": "Eight adults with overweight or obesity tried each condition on a different day. After the same test drink, they spent five hours sitting or took two-minute light or brisk walks every 20 minutes."
+        },
+        {
+          "label": "What changed",
+          "text": "After moderate-paced breaks, NNMT and DYNLL1 RNA each reached roughly 1.5–2 times the level after uninterrupted sitting."
+        }
+      ],
+      "limit": "Eight people tried the walking breaks. The study leaves open how long the changes lasted.",
+      "reference": {
+        "title": "Latouche et al. · Effects of breaking up prolonged sitting on skeletal muscle gene expression",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23271697/",
+        "where": "Figure 3A–B compares the two genes after sitting, light walking breaks and moderate walking breaks."
+      },
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "On a desk day, a two-minute brisk walk every 20 minutes may change which messages your thigh muscles make that afternoon."
+    },
+    {
+      "id": "sleep-alcohol",
+      "title": "How do sleep loss and binge drinking affect immune cells?",
+      "subtitle": "After sleep loss, immune cells carried more RNA for inflammation. After binge drinking, cells responded less strongly to a bacterial signal.",
+      "finding": "Both experiments tracked the same two genes. The sleep study asked what messages were already in the cells the next morning. The alcohol study asked how the cells reacted to a new challenge in the lab.",
+      "kind": "Two human experiments",
+      "topics": [
+        "Light & sleep",
+        "Immune responses"
+      ],
+      "genes": [
+        "IL6",
+        "TNF",
+        "HSPA1A"
+      ],
+      "imageAlt": "A drinking glass on a bedside table beside rumpled sheets at night.",
+      "limit": "The studies followed people for hours. Whether either response changed their chances of getting sick remains open.",
+      "reference": {
+        "title": "Sleep deprivation and activation of morning levels of cellular and genomic markers of inflammation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16983055/",
+        "where": "Figure 3 shows the RNA results from 10 of the 30 participants."
+      },
+      "references": [
+        {
+          "title": "Human binge alcohol intake inhibits TLR4-MyD88 and TLR4-TRIF responses but not the TLR3-TRIF pathway",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5860983/",
+          "where": "Figure 1B–C shows the bacterial-signal test. Figure 8A shows HSPA1A RNA."
+        }
+      ],
+      "evidence": [
+        {
+          "label": "Four hours of lost sleep",
+          "text": "Ten people gave samples for the RNA test. At 8 a.m. after the short night, their blood immune cells averaged 3.5 times as much IL6 RNA and twice as much TNF RNA as after a full night."
+        },
+        {
+          "label": "After binge drinking",
+          "text": "Monocytes collected 1 and 24 hours later made less IL6 and TNF RNA when exposed to a bacterial signal in the lab than cells collected before drinking."
+        },
+        {
+          "label": "Another alcohol response",
+          "text": "At one hour, the monocytes had more HSPA1A RNA. Its protein helps other proteins fold."
+        }
+      ],
+      "species": "Human",
+      "image": "sleep-alcohol.webp",
+      "keywords": [
+        "sleep",
+        "deprivation",
+        "alcohol",
+        "drinking",
+        "inflammation"
+      ],
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "Losing sleep may change the signals your immune cells send in the morning. Binge drinking may change how they respond to a challenge the next day."
+    },
+    {
+      "id": "vitamin-d",
+      "title": "Where does vitamin D send a signal?",
+      "subtitle": "Gut tissue exposed to active vitamin D in the lab had more RNA for a channel that lets calcium in.",
+      "finding": "In a separate study, people swallowed vitamin D. Their blood cells had more RNA from a gene that helps cells attach to their surroundings. The gut and blood studies picked up different jobs.",
+      "kind": "Human tissue and supplement studies",
+      "topics": [
+        "Skin & nutrients",
+        "Immune responses"
+      ],
+      "genes": [
+        "TRPV6",
+        "ITGB3"
+      ],
+      "limit": "The gut experiment didn’t measure how much calcium entered the body. The blood study had no placebo group.",
+      "evidence": [
+        {
+          "label": "In the lab · intestine",
+          "text": "Active vitamin D was added to intestinal tissue from 26 people. After six hours, TRPV6 RNA reached a median of 3.1 times the level in matched control tissue."
+        },
+        {
+          "label": "In people · blood",
+          "text": "In 25 volunteers, blood immune cells had more ITGB3 RNA 24 hours after a single large oral dose of vitamin D₃ than before it."
+        }
+      ],
+      "reference": {
+        "title": "Balesaria and colleagues · Vitamin D and calcium transport in human intestine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19779013/",
+        "where": "Figure 1 shows the matched tissue measurements."
+      },
+      "references": [
+        {
+          "title": "Vitamin D targets in blood immune cells",
+          "url": "https://doi.org/10.1038/s41598-024-68741-9",
+          "where": "Figure 2A shows higher ITGB3 RNA in the group after the dose."
+        }
+      ],
+      "imageAlt": "An illustration shows golden beads above the fingerlike folds of the intestinal lining.",
+      "image": "vitamin-d.webp",
+      "species": "Human",
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "When you eat calcium-rich food, vitamin D may help your gut prepare the channels that let calcium into its cells."
+    },
+    {
+      "id": "loneliness-immune",
+      "title": "Can loneliness leave a trace in blood?",
+      "subtitle": "People who often felt lonely had more RNA linked to inflammation in one small study. Larger studies found mixed results.",
+      "finding": "Three of the messages help the body coordinate inflammation. A fourth, linked to fighting viruses, was lower in the lonelier group. This was a comparison among 14 people.",
+      "species": "Human",
+      "kind": "Observational studies",
+      "topics": [
+        "Brain & behavior",
+        "Immune responses"
+      ],
+      "genes": [
+        "IL1B",
+        "CXCL8",
+        "PTGS2",
+        "IFI6"
+      ],
+      "image": "loneliness-immune.webp",
+      "imageAlt": "An older adult sits beside a window at dusk with an empty chair nearby.",
+      "limit": "The larger studies looked at many genes together. We still don’t know how reliably those four individual genes track loneliness.",
+      "evidence": [
+        {
+          "label": "Four genes, 14 people",
+          "text": "Compared with eight people who consistently felt less lonely, six who felt lonelier had more IL1B, CXCL8 and PTGS2 RNA and less IFI6 RNA. A second test on the same samples agreed."
+        },
+        {
+          "label": "Two larger groups",
+          "text": "In 141 adults, more loneliness tracked with a higher immune RNA score. In another 143, the link was unclear until researchers accounted for well-being. Then it pointed in the opposite direction."
+        }
+      ],
+      "reference": {
+        "title": "Social regulation of gene expression in human leukocytes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2375027/",
+        "where": "The results and Additional data file 2 report both RNA tests. IL8 is CXCL8, and G1P3 is IFI6."
+      },
+      "references": [
+        {
+          "title": "Myeloid differentiation architecture of leukocyte transcriptome dynamics in perceived social isolation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4679065/",
+          "where": "The longitudinal human results cover 141 people."
+        },
+        {
+          "title": "Social genomics, cognition, and well-being during the COVID-19 pandemic",
+          "url": "https://doi.org/10.1002/dad2.70004",
+          "where": "Compare Table 2, model 2 with Table S2, model 1, which also accounts for well-being."
+        }
+      ],
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "Feeling lonely may go along with changes in immune activity, but the studies disagree about the pattern and a blood test can’t tell how connected you feel."
+    },
+    {
+      "id": "whey-lifting",
+      "title": "What changes in muscle after lifting weights and drinking whey?",
+      "subtitle": "After lifting, muscle had more instructions for bringing in protein building blocks. Researchers saw this even with a carbohydrate drink.",
+      "finding": "LAT1 helps carry amino acids into muscle cells. Two hours after the post-workout whey drink, researchers found more LAT1 RNA. They could detect no increase in the LAT1 protein at either time they checked.",
+      "kind": "Exercise and nutrition trials",
+      "topics": [
+        "Movement",
+        "Skin & nutrients"
+      ],
+      "genes": [
+        "SLC7A5"
+      ],
+      "limit": "The first study compared two protein drinks. The second included a carbohydrate drink. These short-term RNA readings can’t tell you how much muscle you’ll build.",
+      "evidence": [
+        {
+          "label": "Lifting plus whey",
+          "text": "SLC7A5 RNA rose two hours after the drink. Researchers saw no clear change in LAT1 protein at two or four hours."
+        },
+        {
+          "label": "One leg worked, the other rested",
+          "text": "In a separate trial, 30 older men received whey or a carbohydrate drink after exercising one leg. The exercised leg had more SLC7A5 RNA than the resting leg in every group."
+        }
+      ],
+      "reference": {
+        "title": "Reidy and colleagues · Amino acid transport after lifting and whey",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4044402/",
+        "where": "Figure 4A gives LAT1 RNA and Figure 5A gives LAT1 protein."
+      },
+      "references": [
+        {
+          "title": "Agergaard and colleagues · Exercised and resting legs in older men",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28963124/",
+          "where": "Figure 6A–C compares the exercised leg with the resting leg for carbohydrate and both whey groups."
+        }
+      ],
+      "imageAlt": "A shaker of milk-colored liquid and dumbbells rest beside a gym towel.",
+      "image": "whey-lifting.webp",
+      "species": "Human",
+      "keywords": [
+        "whey",
+        "protein",
+        "resistance",
+        "exercise",
+        "weightlifting",
+        "LAT1"
+      ],
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "After you lift weights, the muscles you used can make more RNA for taking in amino acids even if you skip the protein shake."
+    },
+    {
+      "id": "amphetamine-immune",
+      "title": "How did immune cells respond to amphetamine in the lab?",
+      "subtitle": "In a lab dish, amphetamine exposure left immune cells with less RNA for calming inflammation and more for moving calcium.",
+      "finding": "Researchers found more chemical tags on the DNA they tested at IL10, which helps calm inflammation, and fewer at ATP2B4, which helps move calcium out of cells.",
+      "kind": "Human cells in a dish",
+      "topics": [
+        "Immune responses"
+      ],
+      "genes": [
+        "IL10",
+        "ATP2B4"
+      ],
+      "imageAlt": "A stylized blue immune cell shown in a glass culture dish.",
+      "limit": "The RNA comparison used four samples per group. The experiment leaves open whether the DNA tags caused the RNA changes.",
+      "reference": {
+        "title": "Psychostimulant-induced aberrant DNA methylation in an in vitro model of human peripheral blood mononuclear cells",
+        "url": "https://doi.org/10.1186/s13148-022-01303-w",
+        "where": "Figure 5 gives RNA levels. Supplementary tables S1–S2 give the amphetamine methylation results."
+      },
+      "evidence": [
+        {
+          "label": "In the dish",
+          "text": "Researchers exposed blood immune cells to amphetamine on four consecutive days and collected the samples a day later. They compared the DNA tags and RNA with those in untreated cells."
+        },
+        {
+          "label": "Two genes compared",
+          "text": "IL10 showed more DNA methylation and less RNA. ATP2B4 showed less methylation and more RNA."
+        }
+      ],
+      "species": "Human",
+      "image": "amphetamine-immune.webp",
+      "keywords": [
+        "amphetamine",
+        "drug",
+        "epigenetics",
+        "ADHD"
+      ],
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "These changes give researchers clues about how blood cells respond to amphetamine. They can’t tell you how an ADHD medicine will affect your concentration."
+    },
+    {
+      "id": "retinoic-acid",
+      "title": "Skin makes more of its vitamin A carrier",
+      "subtitle": "Skin treated with an active form of vitamin A contained more of the protein that holds the vitamin inside cells.",
+      "finding": "The skin made more of the protein that carries vitamin A inside cells. A day after treatment, samples could bind almost twice as much vitamin A as the controls.",
+      "kind": "Topical treatment",
+      "topics": [
+        "Skin & nutrients"
+      ],
+      "genes": [
+        "RBP1"
+      ],
+      "limit": "Researchers followed the protein for four days. They did not test whether the skin looked or felt different.",
+      "evidence": [
+        {
+          "label": "RNA",
+          "text": "After retinoic acid was applied, treated skin had 5.5 times as much RBP1 RNA as control skin (10 people)."
+        },
+        {
+          "label": "Protein",
+          "text": "At 24 hours, treated skin had 3.2 times as much RBP1 protein as control skin. At four days, it had 3 times as much (6 people at each time point)."
+        },
+        {
+          "label": "What the protein could do",
+          "text": "After 24 hours, the carrier in treated skin samples bound 1.9 times as much retinol, a form of vitamin A, as in control samples."
+        }
+      ],
+      "reference": {
+        "title": "Fisher and colleagues · Retinoic acid and retinol-binding protein in human skin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7615982/",
+        "where": "The abstract gives the RNA, protein and retinol-binding results under the older name CRBP."
+      },
+      "imageAlt": "A dab of white cream on a forearm, with an amber bottle in the background.",
+      "image": "retinoic-acid.webp",
+      "species": "Human",
+      "keywords": [
+        "vitamin",
+        "A",
+        "retinol",
+        "skin",
+        "retinoic",
+        "acid"
+      ],
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "Applying this form of vitamin A may change how your skin handles the vitamin within a day. A visible change would need its own test."
+    },
+    {
+      "id": "steroid-response",
+      "title": "How quickly do blood cells respond to steroids?",
+      "subtitle": "After a dose of prednisone or dexamethasone, two medicines that mimic cortisol, one gene’s RNA rose within hours and returned near its starting level within a day.",
+      "finding": "These medicines act on the same system as cortisol, a hormone your body makes. Researchers could tell when cells had responded by watching RNA from a gene called FKBP5 rise and fall.",
+      "kind": "Two human drug studies",
+      "topics": [
+        "Immune responses"
+      ],
+      "genes": [
+        "FKBP5"
+      ],
+      "imageAlt": "An amber medicine bottle beside a capped blood collection tube on a lab bench.",
+      "limit": "Each study used a different drug and dose. The size of the RNA rise alone can’t tell us which medicine is stronger.",
+      "reference": {
+        "title": "Identification of dynamic glucocorticoid-induced methylation changes at the FKBP5 locus",
+        "url": "https://doi.org/10.1186/s13148-019-0682-5",
+        "where": "Figure 1A follows the blood RNA response in 19 healthy men."
+      },
+      "references": [
+        {
+          "title": "FKBP5 mRNA expression is a biomarker for GR antagonism",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27459525/",
+          "where": "The human prednisone time course is reported in the Results."
+        }
+      ],
+      "evidence": [
+        {
+          "label": "Dexamethasone",
+          "text": "Blood FKBP5 RNA reached 4.2× its starting level at 3 hours and returned to baseline by 23 hours."
+        },
+        {
+          "label": "Prednisone",
+          "text": "In a separate group, FKBP5 RNA peaked at about 12× its starting level within 4 hours and returned to baseline within 24 hours."
+        }
+      ],
+      "species": "Human",
+      "image": "steroid-response.webp",
+      "keywords": [
+        "steroids",
+        "glucocorticoids",
+        "cortisol",
+        "medication",
+        "prednisone",
+        "dexamethasone"
+      ],
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "implication": "A blood sample taken the day after a dose of prednisone could miss a gene response that was easy to detect a few hours earlier."
+    },
+    {
+      "id": "lower-oxygen",
+      "title": "Running with less oxygen",
+      "subtitle": "After training in low-oxygen air, runners could use more oxygen during hard exercise back in normal air.",
+      "species": "Human",
+      "kind": "Randomized training study",
+      "sample": "15 trained male distance runners",
+      "tissue": "Thigh muscle (vastus lateralis)",
+      "genes": [
+        "HIF1A",
+        "PPARGC1A",
+        "SLC2A4"
+      ],
+      "measurement": "For six weeks, 9 runners did two weekly training sessions in air with 14.5% oxygen. Six did theirs at 20.9%. Researchers took pre- and post-training muscle samples after 48 hours without exercise and tested VO₂max in normal air.",
+      "finding": "After training, the lower-oxygen group had more RNA in resting thigh muscle from three genes that help cells sense low oxygen, take in sugar and build mitochondria.",
+      "limit": "The nine runners who trained in lower oxygen started out fitter. These results leave open whether low-oxygen training works better and how much each gene contributed.",
+      "reference": {
+        "title": "Exercise training in normobaric hypoxia in endurance runners. III. Muscular adjustments of selected gene transcripts",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16540710/",
+        "where": "The abstract gives the RNA changes. Figure 1 and Table 3 in the full paper show muscle RNA and fitness measurements."
+      },
+      "metrics": [
+        {
+          "label": "VO₂max in normal air",
+          "value": "64.3 → 67.3",
+          "detail": "mL/kg/min in the lower-oxygen group. The group training in normal air went from 59.4 to 60.9."
+        }
+      ],
+      "image": "hypoxic-runners.webp",
+      "chart": {
+        "title": "Change in resting muscle RNA after six weeks",
+        "note": "Percentage increase from pre-training levels in the nine runners who trained in lower oxygen.",
+        "points": [
+          {
+            "label": "HIF1A",
+            "value": 104,
+            "display": "+104%"
+          },
+          {
+            "label": "PPARGC1A",
+            "value": 60,
+            "display": "+60%"
+          },
+          {
+            "label": "SLC2A4",
+            "value": 32,
+            "display": "+32%"
+          }
+        ]
+      },
+      "imageAlt": "A runner wearing a breathing mask during a treadmill session in a physiology lab.",
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "topics": [
+        "Movement"
+      ],
+      "implication": "Training in thinner air may change how your muscles prepare to take in sugar, even when you’re resting between runs."
+    },
+    {
+      "id": "sprint-intervals",
+      "title": "Same work, nine short sprints",
+      "subtitle": "The cyclists did the same total work. Adding sprints brought a much bigger response from a gene that helps control fuel use.",
+      "species": "Human",
+      "kind": "Randomized crossover study",
+      "sample": "12 elite male cyclists",
+      "tissue": "Thigh muscle (vastus lateralis)",
+      "genes": [
+        "PDK4"
+      ],
+      "measurement": "Every cyclist completed two four-hour rides with the same total work, in random order. One was steady. The other included nine 30-second all-out sprints. The riders’ mean VO₂max at entry was 73.4 mL/kg/min.",
+      "finding": "The gene, PDK4, helps control how much carbohydrate muscle burns. Spreading out the effort or packing some of it into sprints changed its response within hours.",
+      "limit": "The researchers measured the response to individual rides. They didn’t test which approach improved fitness over time.",
+      "reference": {
+        "title": "Effects of including sprints during prolonged cycling on hormonal and muscular responses and recovery in elite cyclists",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7984145/",
+        "where": "Figure 2 and Results §3.1"
+      },
+      "metrics": [
+        {
+          "label": "Three hours later",
+          "value": "6.1× vs 2.6×",
+          "detail": "With sprints versus steady. Both remained above their respective pre-ride levels."
+        }
+      ],
+      "image": "sprint-cyclists.webp",
+      "chart": {
+        "title": "PDK4 RNA immediately after four hours of cycling",
+        "note": "1× is the level just before each ride. The same cyclists did both rides.",
+        "points": [
+          {
+            "label": "With sprints",
+            "value": 11.9,
+            "display": "11.9×"
+          },
+          {
+            "label": "Steady pace",
+            "value": 2.8,
+            "display": "2.8×"
+          }
+        ]
+      },
+      "imageAlt": "A road cyclist rises out of the saddle to sprint.",
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "topics": [
+        "Movement"
+      ],
+      "implication": "Two rides can show the same total work on your bike computer and still send your muscles different signals about how to use fuel."
+    },
+    {
+      "id": "duathletes",
+      "title": "Can strength training make a long ride more efficient?",
+      "subtitle": "After adding strength training, athletes needed less oxygen to pedal at the same power late in a long ride.",
+      "species": "Human",
+      "kind": "Randomized training trial",
+      "sample": "28 trained female duathletes were randomized. Nineteen finished: 11 added strength work and 8 continued endurance training alone.",
+      "tissue": "Thigh muscle (vastus lateralis)",
+      "genes": [
+        "CPT2",
+        "LDHB"
+      ],
+      "measurement": "Researchers sampled thigh muscle before and after 11 weeks and measured oxygen use during a three-hour ride at the same power.",
+      "finding": "Their maximum oxygen use barely changed, yet they became more efficient at the same workload. Their muscles also had more RNA from genes that help them use fat and process lactate.",
+      "limit": "The study couldn’t tell how much either gene contributed to the improvement.",
+      "reference": {
+        "title": "Heavy strength training improves running and cycling performance following prolonged submaximal work in well-trained female athletes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5350167/",
+        "where": "Figures 2–3 and Table 2. Figure 2 reports muscle RNA for 11 versus 8 athletes; Figure 3 reports prolonged trials for 10 versus 8."
+      },
+      "metrics": [
+        {
+          "label": "CPT2 RNA",
+          "value": "1.8×",
+          "detail": "Level after training compared with before, in the group adding strength work"
+        },
+        {
+          "label": "LDHB RNA",
+          "value": "1.2×",
+          "detail": "Level after training compared with before, in the same group"
+        },
+        {
+          "label": "Oxygen use late in the ride",
+          "value": "31.9 → 30.9",
+          "detail": "mL/kg/min during the last hour, before and after adding strength work"
+        }
+      ],
+      "image": "strength-duathletes.webp",
+      "imageAlt": "An athlete strength training with a barbell in a gym.",
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "topics": [
+        "Movement"
+      ],
+      "implication": "Even if your VO₂max stays steady, you may need less oxygen to hold the same power late in a long ride."
+    },
+    {
+      "id": "interval-fitness",
+      "title": "What changed inside muscle as people got fitter?",
+      "subtitle": "In people who trained, changes in fitness went hand in hand with changes in RNA from two genes that help power muscle.",
+      "species": "Human",
+      "kind": "Training study with paired measurements",
+      "sample": "Fifteen adults with metabolic fatty liver disease completed training. Fourteen had muscle samples before and after. The 22 people used for comparison came from another study.",
+      "tissue": "Thigh muscle (vastus lateralis)",
+      "genes": [
+        "FH",
+        "MT-ND1"
+      ],
+      "measurement": "Before and after 12 weeks of cycling intervals plus home exercise, researchers tested oxygen uptake and sequenced RNA from muscle biopsies.",
+      "finding": "Changes in fitness tracked with RNA from FH, a gene in the cell’s nucleus, and MT-ND1, a gene inside mitochondria. Both help muscle cells release energy from food.",
+      "limit": "Only 14 people had muscle samples from both time points. The study leaves open whether changing either gene would improve fitness.",
+      "reference": {
+        "title": "Deep phenotyping of patients with MASLD upon high-intensity interval training",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883402/",
+        "where": "Figure 1 and the accompanying Results give fitness and muscle sample counts. Supplementary Table S2 lists the RNA–fitness correlations."
+      },
+      "metrics": [
+        {
+          "label": "Training group VO₂max",
+          "value": "24.7 → 27.2",
+          "detail": "Average mL/kg/min before and after 12 weeks, 15 adults"
+        },
+        {
+          "label": "Comparison group VO₂max",
+          "value": "25.1 → 24.9",
+          "detail": "Average mL/kg/min over the same period, 22 adults"
+        }
+      ],
+      "image": "clinical-fitness.webp",
+      "imageAlt": "A participant and exercise physiologist during a supervised bike test.",
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "topics": [
+        "Movement"
+      ],
+      "implication": "A bathroom scale can miss a gain in fitness. The training group could use more oxygen during exercise even though their average weight stayed steady."
+    },
+    {
+      "id": "fitness-molecular-layers",
+      "title": "What looks different in fitter muscles?",
+      "subtitle": "Across muscle samples, higher fitness went with more RNA and protein from two genes that help break down nutrients.",
+      "species": "Human",
+      "kind": "Association across published datasets",
+      "sample": "The fitness analysis pooled 353 muscle RNA samples. Separate analyses used 702 samples for DNA methylation and 160 for protein abundance.",
+      "tissue": "Skeletal muscle",
+      "genes": [
+        "NCEH1",
+        "ALDH6A1"
+      ],
+      "measurement": "The team compared VO₂max with DNA methylation, RNA levels, and protein abundance across human muscle datasets.",
+      "finding": "NCEH1 helps break down a stored form of cholesterol. ALDH6A1 helps break down valine, a building block of protein. Higher fitness also went with less DNA methylation, a chemical tag, at the sites studied.",
+      "limit": "The analyses used partly overlapping groups. They leave open whether these differences help build endurance or develop as people get fitter.",
+      "reference": {
+        "title": "Molecular landscape of sex- and modality-specific exercise adaptation in human skeletal muscle through large-scale multi-omics integration",
+        "url": "https://doi.org/10.1016/j.celrep.2025.115750",
+        "where": "Figure 3A shows the RNA analysis; Figures 4A–B show the five genes and the direction of each association."
+      },
+      "metrics": [
+        {
+          "label": "Muscle RNA samples",
+          "value": "353",
+          "detail": "Samples included in the fitness–RNA analysis"
+        },
+        {
+          "label": "Fitness-linked transcripts",
+          "value": "162",
+          "detail": "RNA measurements associated with VO₂max after adjustment for multiple tests"
+        },
+        {
+          "label": "Genes shared by all three analyses",
+          "value": "5",
+          "detail": "Two of these showed the same pattern of higher RNA and protein with lower methylation"
+        }
+      ],
+      "image": "muscle-omics.webp",
+      "imageAlt": "An illustration of muscle fibers and molecular layers in teal, gold, and lilac.",
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "topics": [
+        "Movement"
+      ],
+      "implication": "How your muscles handle nutrients may be one piece of endurance. Researchers found two proteins worth testing for that role."
+    },
+    {
+      "id": "worm-mitochondria",
+      "title": "A worm’s mitochondria regroup after a swim",
+      "subtitle": "Swimming helped aging worms stay fit only if the energy-producing parts of their muscle cells could split apart and rejoin.",
+      "species": "C. elegans",
+      "kind": "Gene-disruption experiment",
+      "sample": "Adult roundworms with working or disrupted versions of drp-1 and fzo-1. Sample sizes for each experiment are listed in supplementary Table S3.",
+      "tissue": "Worm body-wall muscle",
+      "genes": [
+        "DNM1L",
+        "MFN1",
+        "MFN2"
+      ],
+      "measurement": "The team imaged mitochondria and counted how many times per second each worm bent its body while swimming. Separate groups did a single long swim or trained daily.",
+      "finding": "In young worms, muscle mitochondria split into smaller pieces during a swim and reconnected during recovery. Worms missing either drp-1 or fzo-1 lost the usual benefit of daily swim training.",
+      "limit": "Humans have related genes. Whether the same process explains differences in human fitness gains is still unknown.",
+      "reference": {
+        "title": "Exercise preserves physical fitness during aging through AMPK and mitochondrial dynamics",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9926278/",
+        "where": "Campos et al., 2023 · Figures 1C–F and 2D–J"
+      },
+      "metrics": [
+        {
+          "label": "Single swim",
+          "value": "4 hours",
+          "detail": "Muscle mitochondria became more fragmented in young worms."
+        },
+        {
+          "label": "Recovery",
+          "value": "24 hours",
+          "detail": "Networks became more connected again."
+        },
+        {
+          "label": "Separate training experiment",
+          "value": "10 days",
+          "detail": "One hour of swimming per day from the start of adulthood."
+        }
+      ],
+      "image": "swimming-worms.webp",
+      "wormGenes": [
+        {
+          "symbol": "drp-1",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/177336/"
+        },
+        {
+          "symbol": "fzo-1",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/173990/"
+        }
+      ],
+      "imageAlt": "An illustration of a translucent C. elegans worm bending as it swims.",
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "topics": [
+        "Movement"
+      ],
+      "keywords": [
+        "C.",
+        "elegans",
+        "nematode",
+        "swimming",
+        "aging",
+        "exercise"
+      ],
+      "implication": "In worms, part of the response to a swim happens during recovery. Could a similar rebuilding process matter between your workouts?"
+    },
+    {
+      "id": "id3-before-training",
+      "title": "Can resting muscle RNA hint at future fitness gains?",
+      "subtitle": "Even before the first ride, RNA in resting muscle gave researchers a clue about who would gain more fitness from cycling.",
+      "species": "Human",
+      "kind": "RNA association before training",
+      "sample": "24 previously inactive men cycled for six weeks. Researchers tested the RNA pattern independently in 17 active volunteers.",
+      "tissue": "Thigh muscle",
+      "genes": [
+        "ID3"
+      ],
+      "measurement": "Researchers took resting muscle biopsies before training and compared RNA levels with each participant’s later change in VO₂max.",
+      "finding": "In the first group, people with more RNA from a gene called ID3 tended to improve more. The researchers then tested a score that combined ID3 with 28 other RNA readings in another group.",
+      "limit": "How well ID3 alone could predict one person’s training results is still unknown.",
+      "reference": {
+        "title": "Using molecular classification to predict gains in maximal aerobic capacity following endurance exercise training in humans",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2886694/",
+        "where": "Timmons et al., 2010 · Figure 2C–D, Table 1 and supplementary Figure S1A"
+      },
+      "metrics": [
+        {
+          "label": "Discovery group",
+          "value": "24 people",
+          "detail": "Six weeks of supervised cycling."
+        },
+        {
+          "label": "RNA measurements in the score",
+          "value": "29",
+          "detail": "ID3 was one of these measurements."
+        },
+        {
+          "label": "Independent group",
+          "value": "17 people",
+          "detail": "The team tested the combined score without knowing which sample belonged to whom."
+        }
+      ],
+      "image": "baseline-id3.webp",
+      "imageAlt": "A gloved researcher handling a sample vial at a laboratory bench.",
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "topics": [
+        "Movement"
+      ],
+      "implication": "If you and a training partner improve by different amounts on the same program, some of the differences between your muscles may predate the first ride."
+    },
+    {
+      "id": "hbb-altitude",
+      "title": "What happens when hemoglobin holds oxygen more tightly?",
+      "subtitle": "In a test simulating high altitude, people with rare forms of hemoglobin had a smaller drop in the maximum amount of oxygen their bodies could use.",
+      "species": "Human",
+      "kind": "DNA variant comparison",
+      "sample": "11 people with the rare hemoglobin variants Malmö or San Diego, plus 14 matched controls.",
+      "tissue": "Blood and whole-body oxygen uptake",
+      "genes": [
+        "HBB"
+      ],
+      "measurement": "Each person took two maximal cycling tests. For one they breathed normal air. For the other they breathed air with 15% oxygen to simulate high altitude.",
+      "finding": "Hemoglobin carries oxygen in the blood. These volunteers had a version that held on to oxygen more tightly. They also had more hemoglobin, so both differences could matter.",
+      "limit": "Ten of the 11 carriers were related. The study tested a brief exposure to thin air.",
+      "reference": {
+        "title": "Influence of high affinity haemoglobin on the response to normoxic and hypoxic exercise",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7325343/",
+        "where": "Dominelli et al., 2020 · Figure 3, Tables 1 and 3"
+      },
+      "metrics": [],
+      "image": "altitude-hbb.webp",
+      "chart": {
+        "title": "How far VO₂max fell in low oxygen",
+        "note": "Average drop from each person’s normal-air test to their low-oxygen test.",
+        "points": [
+          {
+            "label": "Variant carriers",
+            "value": 4,
+            "display": "4%"
+          },
+          {
+            "label": "Controls",
+            "value": 12,
+            "display": "12%"
+          }
+        ]
+      },
+      "imageAlt": "An editorial illustration of red blood cells over a distant mountain landscape.",
+      "imageCredit": "AI-generated editorial illustration for Gene Atlas.",
+      "topics": [
+        "Movement"
+      ],
+      "implication": "How your blood carries oxygen may help explain why some people lose more exercise capacity than others in the same thin air."
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Gene expression",
+      "text": "A cell uses a gene’s instructions to make RNA. A protein-coding gene can make messenger RNA, which carries the instructions for a protein. Researchers can measure the message and the protein separately.",
+      "reference": {
+        "label": "NHGRI glossary",
+        "url": "https://www.genome.gov/genetics-glossary/Gene-Expression"
+      }
+    },
+    {
+      "term": "RNA fold change",
+      "text": "A reading of 5× means the measured RNA level was five times the comparison level. Check which samples were compared and when they were taken.",
+      "reference": {
+        "label": "Cycling study, Table 4",
+        "url": "https://doi.org/10.3390/ijerph19095554"
+      }
+    },
+    {
+      "term": "DNA methylation",
+      "text": "Small chemical tags can attach to DNA. A methylation reading tells researchers how common a tag is at the sites tested. They can compare it with RNA and protein levels from the same gene.",
+      "reference": {
+        "label": "Human muscle study",
+        "url": "https://doi.org/10.1016/j.celrep.2025.115750"
+      }
+    },
+    {
+      "term": "Inherited DNA variant",
+      "text": "A difference in the sequence of DNA passed from parent to child. Researchers can compare people who carry different versions of a gene.",
+      "reference": {
+        "label": "MedlinePlus Genetics",
+        "url": "https://medlineplus.gov/genetics/understanding/mutationsanddisorders/genemutation/"
+      }
+    },
+    {
+      "term": "VO₂max",
+      "text": "The fastest rate at which your whole body can use oxygen during maximal exercise. It depends on oxygen delivery by your heart and blood and oxygen use by your muscles. Many studies report milliliters of oxygen per kilogram of body weight per minute (mL/kg/min).",
+      "reference": {
+        "label": "AHA exercise testing guide",
+        "url": "https://doi.org/10.1161/CIR.0b013e3181e52e69"
+      }
+    },
+    {
+      "term": "VO₂peak",
+      "text": "The highest oxygen-use rate actually recorded on a particular test. A test can end before someone reaches their physiological maximum.",
+      "reference": {
+        "label": "AHA exercise testing guide",
+        "url": "https://doi.org/10.1161/CIR.0b013e3181e52e69"
+      }
+    },
+    {
+      "term": "Exercise economy",
+      "text": "How much oxygen you need at a set pace or power. Using less oxygen for the same steady workload means better economy, even if your maximum stays the same.",
+      "reference": {
+        "label": "Duathlete study",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5350167/"
+      }
+    }
+  ],
+  "ncbiGeneIds": {
+    "AADAT": 51166,
+    "ALDH6A1": 4329,
+    "ANGPT1": 284,
+    "ATP2B4": 493,
+    "CD38": 952,
+    "COL1A1": 1277,
+    "COL1A2": 1278,
+    "COL3A1": 1281,
+    "CPT2": 1376,
+    "CXCL8": 3576,
+    "DNM1L": 10059,
+    "DYNLL1": 8655,
+    "FH": 2271,
+    "FKBP5": 2289,
+    "GAD1": 2571,
+    "GOT2": 2806,
+    "HBB": 3043,
+    "HIF1A": 3091,
+    "HSPA1A": 3303,
+    "HSPB1": 3315,
+    "ID3": 3399,
+    "IFI6": 2537,
+    "IL10": 3586,
+    "IL1B": 3553,
+    "IL6": 3569,
+    "ITGB3": 3690,
+    "KYAT1": 883,
+    "KYAT3": 56267,
+    "LDHB": 3945,
+    "MFN1": 55669,
+    "MFN2": 9927,
+    "MT-ND1": 4535,
+    "MUC5AC": 4586,
+    "NCEH1": 57552,
+    "NNMT": 4837,
+    "NOTCH1": 4851,
+    "NR4A3": 8013,
+    "PDK4": 5166,
+    "PER2": 8864,
+    "PPARGC1A": 10891,
+    "PTGS2": 5743,
+    "RBP1": 5947,
+    "SLC2A4": 6517,
+    "SLC7A5": 8140,
+    "TNF": 7124,
+    "TP53": 7157,
+    "TRPV6": 55503,
+    "TYR": 7299,
+    "TYRP1": 7306
+  }
+}

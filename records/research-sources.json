@@ -1,0 +1,287 @@
+[
+  {
+    "label": "DeNovoGenesDB · DENSE human candidate screen",
+    "url": "https://bioi2.i2bc.paris-saclay.fr/denovodb/db-explore/H.%20sapiens/",
+    "use": "Compared candidates from a strict computational screen to reference annotations and other animal genes. A prediction alone did not qualify a gene for the curated list."
+  },
+  {
+    "label": "Guerzoni and McLysaght · new primate genes",
+    "url": "https://doi.org/10.1093/gbe/evw074",
+    "use": "Compared the study’s human candidates with current gene IDs and biotypes. Older protein-coding assignments needed independent support."
+  },
+  {
+    "label": "Xiao et al. · young human genes and cancer",
+    "url": "https://doi.org/10.1016/j.xgen.2025.100928",
+    "use": "Examined gene and short-protein candidates and supplementary tables. A young protein can arise in a much older, shared gene."
+  },
+  {
+    "label": "Young human genes and cancer · analysis code",
+    "url": "https://doi.org/10.6084/m9.figshare.29177168.v1",
+    "use": "Consulted the methods used to date short protein-coding regions in the study."
+  },
+  {
+    "label": "Vakirlis et al. · microprotein birth in the human lineage",
+    "url": "https://doi.org/10.1016/j.celrep.2022.111808",
+    "use": "Reviewed short-protein candidates and their relationship to the surrounding gene."
+  },
+  {
+    "label": "Chen et al. · primate de novo proteins",
+    "url": "https://doi.org/10.1371/journal.pgen.1005391",
+    "use": "Compared protein origins with expression of the corresponding RNA in other primates."
+  },
+  {
+    "label": "Chen et al. · supplementary transcript measurements",
+    "url": "https://doi.org/10.1371/journal.pgen.1005391.s011",
+    "use": "Table S3 reports RNA at the SP0535 locus in chimpanzee and macaque brain. Used to distinguish a lineage-specific protein from a lineage-specific gene."
+  },
+  {
+    "label": "Lin et al. · comparative screen of long noncoding RNA genes",
+    "url": "https://doi.org/10.7554/eLife.89001.6",
+    "use": "Reviewed the reported human-specific RNA candidates against newer great-ape annotations."
+  },
+  {
+    "label": "Lin et al. · supplementary gene tables",
+    "url": "https://s3.amazonaws.com/pmc-oa-opendata/PMC12987650.1/elife-89001-supp1.xlsx",
+    "use": "Matched the authors’ older identifiers and checked the candidates against additional species."
+  },
+  {
+    "label": "LncBook 2.0 · 40-vertebrate conservation table",
+    "url": "https://ngdc.cncb.ac.cn/lncbook/files/conservation_LncBook2.0.csv.gz",
+    "use": "Compared matching DNA sequences with matches to annotated transcribed genes across the animals examined."
+  },
+  {
+    "label": "LncBook 2.0 · GRCh38 gene annotation",
+    "url": "https://ngdc.cncb.ac.cn/lncbook/files/lncRNA_LncBookv2.0_GRCh38.gtf.gz",
+    "use": "Mapped LncBook RNA records to reference locations, strand and transcript IDs."
+  },
+  {
+    "label": "LncBook · LINC01813",
+    "url": "https://ngdc.cncb.ac.cn/lncbook/gene/conservation?geneid=HSALNG0015064",
+    "use": "Cross-checked the comparative RNA evidence for this candidate and checked additional ape transcript annotations separately."
+  },
+  {
+    "label": "LncBook · LINC01502",
+    "url": "https://ngdc.cncb.ac.cn/lncbook/gene/conservation?geneid=HSALNG0075173",
+    "use": "Cross-checked the comparative RNA evidence for this candidate and checked additional ape transcript annotations separately."
+  },
+  {
+    "label": "LncBook · LINC02617",
+    "url": "https://ngdc.cncb.ac.cn/lncbook/gene/conservation?geneid=HSALNG0143572",
+    "use": "Cross-checked the comparative RNA evidence for this candidate and checked additional ape transcript annotations separately."
+  },
+  {
+    "label": "LncBook · LOC105370954",
+    "url": "https://ngdc.cncb.ac.cn/lncbook/gene/conservation?geneid=HSALNG0107912",
+    "use": "Cross-checked the comparative RNA evidence for this candidate and checked additional ape transcript annotations separately."
+  },
+  {
+    "label": "RefSeq · chimpanzee RNA XR_678095.3",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/XR_678095.3",
+    "use": "An annotated RNA at the corresponding chimpanzee location was evidence against labeling the entire LINC01813 gene as human-specific."
+  },
+  {
+    "label": "RefSeq · orangutan RNA XR_002916270.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/XR_002916270.1",
+    "use": "An annotated RNA at the corresponding orangutan location was evidence against labeling the entire LINC01502 gene as human-specific."
+  },
+  {
+    "label": "RefSeq · bonobo RNA XR_004665608.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/XR_004665608.1",
+    "use": "An annotated RNA at the corresponding bonobo location was evidence against labeling the entire LINC02617 gene as human-specific."
+  },
+  {
+    "label": "RefSeq · gorilla RNA XR_002002715.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/XR_002002715.1",
+    "use": "An annotated RNA at the corresponding gorilla location was evidence against labeling the entire LOC105370954 gene as human-specific."
+  },
+  {
+    "label": "NCBI Gene · chimpanzee PBOV1",
+    "url": "https://www.ncbi.nlm.nih.gov/gene/100615804",
+    "use": "A chimpanzee protein-coding entry conflicts with an older claim that PBOV1 arose only in humans."
+  },
+  {
+    "label": "Bgee and OMA · C20orf203",
+    "url": "https://www.bgee.org/gene/ENSG00000198547",
+    "use": "Checked the reported nonhuman orthology of a candidate previously described as human-specific."
+  },
+  {
+    "label": "MirGeneDB · human microRNA catalog",
+    "url": "https://mirgenedb.org/browse/hsa",
+    "use": "Consulted a separate curated microRNA catalog when checking the scope of the miR-941 claim."
+  },
+  {
+    "label": "NCBI Gene · gene orthologs",
+    "url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_orthologs.gz",
+    "use": "Checked independent orthology assignments for candidate loci. Absence of an assignment was not treated as proof of biological absence."
+  },
+  {
+    "label": "NCBI Gene · human identifier table",
+    "url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz",
+    "use": "Matched candidate symbols and NCBI identifiers to the Ensembl IDs used by the atlas."
+  },
+  {
+    "label": "GENCODE release 19 · GRCh37",
+    "url": "https://www.gencodegenes.org/human/release_19.html",
+    "use": "Mapped legacy study gene and exon annotations to the assembly used in their publications before checking against the atlas reference."
+  },
+  {
+    "label": "Ensembl REST · orthology service",
+    "url": "https://rest.ensembl.org/documentation/info/homology_species_gene_id",
+    "use": "Queried recorded counterparts to check evolutionary candidates against species beyond the two apes shown on each general gene card."
+  },
+  {
+    "label": "Ensembl REST · gene cross-references",
+    "url": "https://rest.ensembl.org/documentation/info/xref_id",
+    "use": "Checked gene identifiers and cross-references when mapping studies and comparing databases."
+  },
+  {
+    "label": "Ensembl Compara · homology types, release archive",
+    "url": "https://jun2026.archive.ensembl.org/info/genome/compara/homology_types.html",
+    "use": "Earlier atlas documentation for what one-to-one, one-to-many and related matches mean."
+  },
+  {
+    "label": "Smithsonian Human Origins · genetics",
+    "url": "https://humanorigins.si.edu/evidence/genetics",
+    "use": "Background cited in an earlier ape comparison view for the relationship among humans and other great apes."
+  },
+  {
+    "label": "Neocortical neurogenesis and human-specific features",
+    "url": "https://doi.org/10.1002/cne.25576",
+    "use": "Review used in an earlier ARHGAP11B card to check the duplication and the evidence from ancient human relatives."
+  },
+  {
+    "label": "HGNC HCOP · chimpanzee comparison file",
+    "url": "https://storage.googleapis.com/public-download-files/hcop/human_chimpanzee_hcop_fifteen_column.txt.gz",
+    "use": "Checked during early species-comparison work. The current atlas uses the frozen Ensembl Compara dataset for chimpanzees and bonobos."
+  },
+  {
+    "label": "NCBI RefSeq · gorilla reference feature table",
+    "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/281/585/GCF_029281585.2_NHGRI_mGorGor1-v2.1_pri/GCF_029281585.2_NHGRI_mGorGor1-v2.1_pri_feature_table.txt.gz",
+    "use": "Checked current ape annotations for FAM72 and SMN genes, including naming differences between closely related copies."
+  },
+  {
+    "label": "NCBI RefSeq · bonobo reference feature table",
+    "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/289/425/GCF_029289425.2_NHGRI_mPanPan1-v2.1_pri/GCF_029289425.2_NHGRI_mPanPan1-v2.1_pri_feature_table.txt.gz",
+    "use": "Checked current ape annotations for FAM72 and SMN genes, including naming differences between closely related copies."
+  },
+  {
+    "label": "NCBI RefSeq · chimpanzee reference feature table",
+    "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/858/775/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_feature_table.txt.gz",
+    "use": "Checked current ape annotations for FAM72 and SMN genes, including naming differences between closely related copies."
+  },
+  {
+    "label": "NCBI RefSeq · Bornean orangutan reference feature table",
+    "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/885/625/GCF_028885625.2_NHGRI_mPonPyg2-v2.1_pri/GCF_028885625.2_NHGRI_mPonPyg2-v2.1_pri_feature_table.txt.gz",
+    "use": "Checked current ape annotations for FAM72 and SMN genes, including naming differences between closely related copies."
+  },
+  {
+    "label": "NCBI RefSeq · Sumatran orangutan reference feature table",
+    "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/885/655/GCF_028885655.2_NHGRI_mPonAbe1-v2.1_pri/GCF_028885655.2_NHGRI_mPonAbe1-v2.1_pri_feature_table.txt.gz",
+    "use": "Checked current ape annotations for FAM72 and SMN genes, including naming differences between closely related copies."
+  },
+  {
+    "label": "RefSeq · human SMN1 NM_000344.4",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_000344.4",
+    "use": "Compared the reference base at the SMN exon-7 position that distinguishes the characteristic human SMN2 copy."
+  },
+  {
+    "label": "RefSeq · human SMN2 NM_017411.4",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_017411.4",
+    "use": "Compared the reference base at the SMN exon-7 position that distinguishes the characteristic human SMN2 copy."
+  },
+  {
+    "label": "RefSeq · chimpanzee NC_072402.2",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_072402.2",
+    "use": "Compared the reference base at the SMN exon-7 position that distinguishes the characteristic human SMN2 copy."
+  },
+  {
+    "label": "RefSeq · bonobo NC_073253.2",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_073253.2",
+    "use": "Compared the reference base at the SMN exon-7 position that distinguishes the characteristic human SMN2 copy."
+  },
+  {
+    "label": "RefSeq · gorilla NC_073243.2",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_073243.2",
+    "use": "Compared the reference base at the SMN exon-7 position that distinguishes the characteristic human SMN2 copy."
+  },
+  {
+    "label": "RefSeq · Bornean orangutan NC_072377.2",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_072377.2",
+    "use": "Compared the reference base at the SMN exon-7 position that distinguishes the characteristic human SMN2 copy."
+  },
+  {
+    "label": "RefSeq · Sumatran orangutan NC_071989.2",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_071989.2",
+    "use": "Compared the reference base at the SMN exon-7 position that distinguishes the characteristic human SMN2 copy."
+  },
+  {
+    "label": "IGSR sampling group · JPT",
+    "url": "https://www.internationalgenome.org/data-portal/population/JPT",
+    "use": "The earlier population map used this IGSR study-sampling label."
+  },
+  {
+    "label": "IGSR sampling group · LWK",
+    "url": "https://www.internationalgenome.org/data-portal/population/LWK",
+    "use": "The earlier population map used this IGSR study-sampling label."
+  },
+  {
+    "label": "IGSR sampling group · PEL",
+    "url": "https://www.internationalgenome.org/data-portal/population/PEL",
+    "use": "The earlier population map used this IGSR study-sampling label."
+  },
+  {
+    "label": "IGSR sampling group · PJL",
+    "url": "https://www.internationalgenome.org/data-portal/population/PJL",
+    "use": "The earlier population map used this IGSR study-sampling label."
+  },
+  {
+    "label": "Human Protein Atlas v25 · GAD1 in adrenal gland",
+    "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/adrenal+gland",
+    "use": "Earlier GAD1 anatomical explorer used this tissue-specific expression record."
+  },
+  {
+    "label": "Human Protein Atlas v25 · GAD1 in basal ganglia",
+    "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/basal+ganglia",
+    "use": "Earlier GAD1 anatomical explorer used this tissue-specific expression record."
+  },
+  {
+    "label": "Human Protein Atlas v25 · GAD1 in cerebellum",
+    "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/cerebellum",
+    "use": "Earlier GAD1 anatomical explorer used this tissue-specific expression record."
+  },
+  {
+    "label": "Human Protein Atlas v25 · GAD1 in parathyroid gland",
+    "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/parathyroid+gland",
+    "use": "Earlier GAD1 anatomical explorer used this tissue-specific expression record."
+  },
+  {
+    "label": "Human Protein Atlas v25 · GAD1 in retina",
+    "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/retina",
+    "use": "Earlier GAD1 anatomical explorer used this tissue-specific expression record."
+  },
+  {
+    "label": "Human Protein Atlas v25 · GAD1 in skeletal muscle",
+    "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/skeletal+muscle",
+    "use": "Earlier GAD1 anatomical explorer used this tissue-specific expression record."
+  },
+  {
+    "label": "Human Protein Atlas v25 · GAD1 in small intestine",
+    "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/small+intestine",
+    "use": "Earlier GAD1 anatomical explorer used this tissue-specific expression record."
+  },
+  {
+    "label": "Human Protein Atlas v25 · GAD1 in spinal cord",
+    "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/spinal+cord",
+    "use": "Earlier GAD1 anatomical explorer used this tissue-specific expression record."
+  },
+  {
+    "label": "Human Protein Atlas v25 · GAD1 in stomach",
+    "url": "https://v25.proteinatlas.org/ENSG00000128683-GAD1/tissue/stomach",
+    "use": "Earlier GAD1 anatomical explorer used this tissue-specific expression record."
+  },
+  {
+    "label": "Human Protein Atlas v25 · brain transcriptomics method",
+    "url": "https://v25.proteinatlas.org/humanproteome/brain/method/transcriptomics",
+    "use": "Earlier GAD1 tissues page cited the assay documentation for brain subdivisions."
+  }
+]

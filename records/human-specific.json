@@ -1,0 +1,596 @@
+{
+  "caption": "Genes and copies traced to our branch after it split from the lineage leading to chimpanzees and bonobos. The list also includes an RNA candidate whose origin is less certain.",
+  "definition": "Other great apes often have the older gene. A gene, a new copy or a new RNA made from DNA on our branch can qualify here. The evidence comes from comparisons with other primates. Some entries were also present in extinct human relatives. RNA candidates have less certain evidence.",
+  "sources": [
+    {
+      "label": "Complete-genome study of gene duplications",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40695280/"
+    },
+    {
+      "label": "ARHGAP11B study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25721503/"
+    },
+    {
+      "label": "How protein-coding genes are identified · Clamp et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2148306/"
+    }
+  ],
+  "genes": {
+    "ENSG00000285077": {
+      "symbol": "ARHGAP11B",
+      "category": "New gene copy",
+      "shortLabel": "Helps expand the pool of cells that make neurons",
+      "summary": "Other great apes have ARHGAP11A. On the human lineage, part of that gene was copied to make ARHGAP11B. Neanderthals and Denisovans carried it too. Researchers detected its RNA in cells that produce neurons in the developing human cortex. The Brain filter draws on reference cortex measurements from a different stage of life.",
+      "source": "Florio et al. · origin of the copy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25721503/",
+      "additionalSources": [
+        {
+          "source": "Fischer et al. · developing brain tissue models",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36098218/"
+        },
+        {
+          "source": "Florio et al. · ancient human DNA",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5142801/"
+        }
+      ]
+    },
+    "ENSG00000171943": {
+      "symbol": "SRGAP2C",
+      "category": "New gene copy",
+      "shortLabel": "Changes how connections between neurons mature",
+      "summary": "An extra copy arose on our branch about 2.4 million years ago. It is active in the developing human brain. In mouse neurons, the human copy slowed the maturation of tiny projections that receive signals from other neurons.",
+      "source": "Dennis et al. · origin of the copy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22559943/",
+      "additionalSources": [
+        {
+          "source": "Charrier et al. · neuron experiments",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3357949/"
+        }
+      ]
+    },
+    "ENSG00000196369": {
+      "symbol": "SRGAP2B",
+      "category": "New gene copy",
+      "shortLabel": "An earlier copy in the same family as SRGAP2C",
+      "summary": "Part of the ancestral SRGAP2 gene was copied on the human lineage about 3.4 million years ago. That new copy was copied again later, giving rise to SRGAP2C. People can carry different numbers of SRGAP2B copies.",
+      "source": "Dennis et al. · SRGAP2 duplications",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22559943/",
+      "additionalSources": []
+    },
+    "ENSG00000166664": {
+      "symbol": "CHRFAM7A",
+      "category": "Gene fusion",
+      "shortLabel": "A gene formed when pieces of older genes joined",
+      "summary": "On our branch, part of the gene for a receptor called CHRNA7 joined a second stretch of DNA to form CHRFAM7A. The number of copies differs among people. Some people have none.",
+      "source": "Ihnatovych et al. · CHRFAM7A review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38200291/",
+      "additionalSources": []
+    },
+    "ENSG00000264343": {
+      "symbol": "NOTCH2NLA",
+      "category": "New gene copy",
+      "shortLabel": "A human-lineage copy in the NOTCH2 family",
+      "summary": "Other great apes have related pieces of NOTCH2. The protein-making form of this copy arose on the human lineage. Researchers found NLA in every human chromosome set they checked.",
+      "source": "Human and ape genome comparison · Cell Genomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41916274/",
+      "additionalSources": [
+        {
+          "source": "Suzuki et al. · developing cortex",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29856955/"
+        }
+      ]
+    },
+    "ENSG00000286019": {
+      "symbol": "NOTCH2NLB",
+      "category": "New gene copy",
+      "shortLabel": "A human-lineage copy in the NOTCH2 family",
+      "summary": "Other great apes have related pieces of NOTCH2. The protein-making form of this copy arose on the human lineage. Studies of developing cortex cells link NLB to signals that help early brain cells keep dividing.",
+      "source": "Human and ape genome comparison · Cell Genomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41916274/",
+      "additionalSources": [
+        {
+          "source": "Suzuki et al. · developing cortex",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29856955/"
+        }
+      ]
+    },
+    "ENSG00000286219": {
+      "symbol": "NOTCH2NLC",
+      "category": "New gene copy",
+      "shortLabel": "A human-lineage copy in the NOTCH2 family",
+      "summary": "Other great apes have related pieces of NOTCH2. The protein-making form of this copy arose on the human lineage. The number of NLC copies can vary from person to person.",
+      "source": "Human and ape genome comparison · Cell Genomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41916274/",
+      "additionalSources": [
+        {
+          "source": "Suzuki et al. · developing cortex",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29856955/"
+        }
+      ]
+    },
+    "ENSG00000283206": {
+      "symbol": "MIR941-1",
+      "family": "miR-941",
+      "summary": "Five nearby genes in the human reference genome can make the same small RNA, miR-941. Researchers detected it in human brain tissue. They found no matching precursor in the 11 other living animals they checked. Ancient Denisovans did carry precursor copies.",
+      "source": "Hu et al. · Nature Communications",
+      "url": "https://www.nature.com/articles/ncomms2146",
+      "additionalSources": [
+        {
+          "source": "Rfam · miR-941 family",
+          "url": "https://rfam.org/family/RF00907"
+        }
+      ],
+      "shortLabel": "A small RNA found in the brain",
+      "category": "New RNA gene"
+    },
+    "ENSG00000216141": {
+      "symbol": "MIR941-2",
+      "family": "miR-941",
+      "summary": "Five nearby genes in the human reference genome can make the same small RNA, miR-941. Researchers detected it in human brain tissue. They found no matching precursor in the 11 other living animals they checked. Ancient Denisovans did carry precursor copies.",
+      "source": "Hu et al. · Nature Communications",
+      "url": "https://www.nature.com/articles/ncomms2146",
+      "additionalSources": [
+        {
+          "source": "Rfam · miR-941 family",
+          "url": "https://rfam.org/family/RF00907"
+        }
+      ],
+      "shortLabel": "A small RNA found in the brain",
+      "category": "New RNA gene"
+    },
+    "ENSG00000283513": {
+      "symbol": "MIR941-3",
+      "family": "miR-941",
+      "summary": "Five nearby genes in the human reference genome can make the same small RNA, miR-941. Researchers detected it in human brain tissue. They found no matching precursor in the 11 other living animals they checked. Ancient Denisovans did carry precursor copies.",
+      "source": "Hu et al. · Nature Communications",
+      "url": "https://www.nature.com/articles/ncomms2146",
+      "additionalSources": [
+        {
+          "source": "Rfam · miR-941 family",
+          "url": "https://rfam.org/family/RF00907"
+        }
+      ],
+      "shortLabel": "A small RNA found in the brain",
+      "category": "New RNA gene"
+    },
+    "ENSG00000216195": {
+      "symbol": "MIR941-4",
+      "family": "miR-941",
+      "summary": "Five nearby genes in the human reference genome can make the same small RNA, miR-941. Researchers detected it in human brain tissue. They found no matching precursor in the 11 other living animals they checked. Ancient Denisovans did carry precursor copies.",
+      "source": "Hu et al. · Nature Communications",
+      "url": "https://www.nature.com/articles/ncomms2146",
+      "additionalSources": [
+        {
+          "source": "Rfam · miR-941 family",
+          "url": "https://rfam.org/family/RF00907"
+        }
+      ],
+      "shortLabel": "A small RNA found in the brain",
+      "category": "New RNA gene"
+    },
+    "ENSG00000275842": {
+      "symbol": "MIR941-5",
+      "family": "miR-941",
+      "summary": "Five nearby genes in the human reference genome can make the same small RNA, miR-941. Researchers detected it in human brain tissue. They found no matching precursor in the 11 other living animals they checked. Ancient Denisovans did carry precursor copies.",
+      "source": "Hu et al. · Nature Communications",
+      "url": "https://www.nature.com/articles/ncomms2146",
+      "additionalSources": [
+        {
+          "source": "Rfam · miR-941 family",
+          "url": "https://rfam.org/family/RF00907"
+        }
+      ],
+      "shortLabel": "A small RNA found in the brain",
+      "category": "New RNA gene"
+    },
+    "ENSG00000228231": {
+      "symbol": "TINAG-AS1",
+      "shortLabel": "An RNA whose job is still unknown",
+      "summary": "Human cells read this stretch of chromosome 6 to make a long RNA. Other animals share some of the DNA, but researchers found no matching RNA in the animal samples they checked. What this RNA does in humans is still unclear.",
+      "source": "Ruiz-Orera et al. · PLOS Genetics",
+      "url": "https://doi.org/10.1371/journal.pgen.1005721",
+      "additionalSources": [
+        {
+          "source": "Study data · XLOC_172101",
+          "url": "https://doi.org/10.6084/m9.figshare.1604892"
+        },
+        {
+          "source": "NCBI Gene · TINAG-AS1",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/107986605"
+        },
+        {
+          "source": "LncBook · conservation",
+          "url": "https://ngdc.cncb.ac.cn/lncbook/gene/conservation?geneid=HSALNG0050722"
+        }
+      ],
+      "evidenceNotes": {
+        "matchedHumanTranscript": "ENST00000421465",
+        "studyTranscript": "hsa_00356086",
+        "studyGene": "XLOC_172101",
+        "interpretation": "The paper classified this transcript as human-specific. Expression comparisons sampled particular tissues and species. Related DNA alone does not establish transcription.",
+        "independentCheck": "After projecting the human exons onto the chimpanzee, bonobo, gorilla, orangutan, gibbon and macaque reference genomes, no annotated same-strand RefSeq exon overlapped them in the assemblies checked. Annotations can be incomplete.",
+        "studySearch": "Assembled RNA and Ensembl annotations from human, chimpanzee, gorilla, orangutan, macaque, mouse, chicken, platypus and opossum, plus wider NCBI EST/protein databases. The study also searched the corresponding genomic regions for RNA in chimpanzee, macaque and mouse. It did not establish absence from all animals or archaic humans.",
+        "studyGtfMd5": "b6dfa4d177e42c6ee75daa672e372d02",
+        "referenceExonChecks": {
+          "panTro6": {
+            "chrom": "chr6",
+            "strand": "-",
+            "liftFraction": 1.0,
+            "start0": 53856999,
+            "end": 53861675,
+            "overlappingSameStrandRefseqTranscripts": 0,
+            "annotations": "https://hgdownload.soe.ucsc.edu/goldenPath/panTro6/database/ncbiRefSeq.txt.gz",
+            "alignment": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToPanTro6.over.chain.gz"
+          },
+          "panPan3": {
+            "chrom": "chr6",
+            "strand": "-",
+            "liftFraction": 1.0,
+            "start0": 53920878,
+            "end": 53925505,
+            "overlappingSameStrandRefseqTranscripts": 0,
+            "annotations": "https://hgdownload.soe.ucsc.edu/goldenPath/panPan3/database/ncbiRefSeq.txt.gz",
+            "alignment": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToPanPan3.over.chain.gz"
+          },
+          "gorGor6": {
+            "chrom": "chr6",
+            "strand": "-",
+            "liftFraction": 1.0,
+            "start0": 54493947,
+            "end": 54498553,
+            "overlappingSameStrandRefseqTranscripts": 0,
+            "annotations": "https://hgdownload.soe.ucsc.edu/goldenPath/gorGor6/database/ncbiRefSeq.txt.gz",
+            "alignment": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToGorGor6.over.chain.gz"
+          },
+          "ponAbe3": {
+            "chrom": "chr6",
+            "strand": "-",
+            "liftFraction": 1.0,
+            "start0": 54911076,
+            "end": 54918358,
+            "overlappingSameStrandRefseqTranscripts": 0,
+            "annotations": "https://hgdownload.soe.ucsc.edu/goldenPath/ponAbe3/database/ncbiRefSeq.txt.gz",
+            "alignment": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToPonAbe3.over.chain.gz"
+          },
+          "nomLeu3": {
+            "chrom": "chr22a",
+            "strand": "+",
+            "liftFraction": 1.0,
+            "start0": 50156215,
+            "end": 50160828,
+            "overlappingSameStrandRefseqTranscripts": 0,
+            "annotations": "https://hgdownload.soe.ucsc.edu/goldenPath/nomLeu3/database/ncbiRefSeq.txt.gz",
+            "alignment": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToNomLeu3.over.chain.gz"
+          },
+          "rheMac10": {
+            "chrom": "chr4",
+            "strand": "+",
+            "liftFraction": 1.0,
+            "start0": 115171214,
+            "end": 115175863,
+            "overlappingSameStrandRefseqTranscripts": 0,
+            "annotations": "https://hgdownload.soe.ucsc.edu/goldenPath/rheMac10/database/ncbiRefSeq.txt.gz",
+            "alignment": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToRheMac10.over.chain.gz"
+          }
+        }
+      },
+      "category": "RNA candidate"
+    },
+    "ENSG00000205571": {
+      "symbol": "SMN2",
+      "category": "Gene copy with altered RNA processing",
+      "shortLabel": "A second source of protein for motor neurons",
+      "change": "Other apes have a closely related SMN gene. The distinctive human SMN2 copy has a DNA change that makes cells skip one section, called exon 7, in most of its RNA.",
+      "effect": "Some RNA keeps that section and produces full-length SMN protein, which motor neurons need. This helps explain why SMN2 copy number can matter when SMN1 is impaired.",
+      "source": "Primate comparison · origin of SMN2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11354640/",
+      "additionalSources": [
+        {
+          "source": "NIH · SMN2 function",
+          "url": "https://medlineplus.gov/genetics/gene/smn2/"
+        },
+        {
+          "source": "Primate gene-copy comparison",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5898914/"
+        }
+      ],
+      "summary": "A second source of protein for motor neurons"
+    },
+    "ENSG00000276975": {
+      "symbol": "HYDIN2",
+      "category": "Transcribed pseudogene",
+      "shortLabel": "Part of a gene moved from chromosome 16 to chromosome 1",
+      "change": "A stretch of the older HYDIN gene was copied from chromosome 16 to chromosome 1 on the human lineage. Its new surroundings gave it a new way to start making RNA.",
+      "effect": "Researchers detected RNA from this copy in human tissues, including the brain. The reference genome classifies it as a transcribed pseudogene.",
+      "source": "Study of the duplication and RNA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28279197/",
+      "additionalSources": [
+        {
+          "source": "NCBI Gene · HYDIN2 annotation",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/100288805"
+        }
+      ],
+      "limit": "Whether the copy makes a functional protein or has a specific role in the brain is unresolved.",
+      "summary": "Part of a gene moved from chromosome 16 to chromosome 1"
+    },
+    "ENSG00000188092": {
+      "symbol": "GPR89B",
+      "category": "New gene copy",
+      "shortLabel": "An extra copy studied in the developing forebrain",
+      "change": "Genome comparisons identified GPR89B as an extra copy of the older GPR89 gene on the human lineage.",
+      "effect": "In a zebrafish experiment, adding human GPR89B increased the size of the developing forebrain.",
+      "source": "Soto et al. · complete genomes and zebrafish experiments",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40695280/",
+      "additionalSources": [],
+      "limit": "Its contribution to brain size in people is unknown.",
+      "summary": "An extra copy studied in the developing forebrain"
+    },
+    "ENSG00000254126": {
+      "symbol": "CD8B2",
+      "category": "New gene copy",
+      "shortLabel": "An immune gene was copied and became active in a different tissue",
+      "change": "Part of chromosome 2 carrying CD8B was copied onto the other arm of the chromosome, forming CD8B2.",
+      "effect": "The older gene is active in immune cells called T cells. Researchers detected RNA from the new copy in the brain’s outer layer and found little of it in blood.",
+      "source": "Dougherty et al. · RNA from each copy",
+      "url": "https://doi.org/10.1101/gr.237610.118",
+      "additionalSources": [],
+      "limit": "The job of CD8B2 in the brain is unclear.",
+      "summary": "An immune gene was copied and became active in a different tissue"
+    },
+    "ENSG00000213648": {
+      "symbol": "SULT1A4",
+      "category": "New gene copy",
+      "shortLabel": "A second copy of an enzyme that acts on dopamine",
+      "change": "A section of chromosome 16 was copied on the human lineage. The extra copy, SULT1A4, encodes the same enzyme as SULT1A3.",
+      "effect": "The enzyme attaches sulfate to chemical messengers, including dopamine. Both copies can provide the instructions for making it.",
+      "source": "DNA comparison · chromosome 16",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988886/",
+      "additionalSources": [
+        {
+          "source": "Location of the named copy",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6849090/"
+        },
+        {
+          "source": "Reviewed enzyme function · UniProt",
+          "url": "https://www.uniprot.org/uniprotkb/P0DMN0/entry"
+        }
+      ],
+      "limit": "How much the extra copy changes dopamine handling in a person is unclear.",
+      "summary": "A second copy of an enzyme that acts on dopamine"
+    },
+    "ENSG00000181625": {
+      "symbol": "SLX1B",
+      "category": "New gene copy",
+      "shortLabel": "A second copy of a DNA-repair enzyme",
+      "change": "The same stretch of chromosome 16 that gave humans SULT1A4 also produced an extra copy of SLX1, called SLX1B.",
+      "effect": "The SLX1 enzyme works with a partner, SLX4, to cut branched DNA structures that form during repair.",
+      "source": "DNA comparison · chromosome 16",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988886/",
+      "additionalSources": [
+        {
+          "source": "Location of the named copy",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6849090/"
+        },
+        {
+          "source": "Biochemical study · DNA repair",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19596236/"
+        }
+      ],
+      "limit": "A separate job for the extra copy has not been established.",
+      "summary": "A second copy of a DNA-repair enzyme"
+    },
+    "ENSG00000188610": {
+      "symbol": "FAM72B",
+      "category": "New gene copy",
+      "shortLabel": "Three related copies active in the developing cortex",
+      "change": "Three extra copies of FAM72A arose on our lineage. Researchers counted four FAM72 genes in humans and one in each of the chimpanzee and bonobo samples they compared.",
+      "effect": "Researchers detected RNA from these extra copies in developing brain tissue. In human cell experiments the older copy helped break down a DNA-repair protein. The three newer copies did not show that effect.",
+      "source": "Florio et al. · human and ape comparison",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5898914/",
+      "additionalSources": [
+        {
+          "source": "Human cell study · testing the four copies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40604025/"
+        },
+        {
+          "source": "NCBI Gene · RUMY2",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/653820"
+        }
+      ],
+      "limit": "Each copy’s role during brain development is still unclear.",
+      "family": "FAM72B, FAM72C and FAM72D",
+      "summary": "Three related copies active in the developing cortex"
+    },
+    "ENSG00000263513": {
+      "symbol": "FAM72C",
+      "category": "New gene copy",
+      "shortLabel": "Three related copies active in the developing cortex",
+      "change": "Three extra copies of FAM72A arose on our lineage. Researchers counted four FAM72 genes in humans and one in each of the chimpanzee and bonobo samples they compared.",
+      "effect": "Researchers detected RNA from these extra copies in developing brain tissue. In human cell experiments the older copy helped break down a DNA-repair protein. The three newer copies did not show that effect.",
+      "source": "Florio et al. · human and ape comparison",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5898914/",
+      "additionalSources": [
+        {
+          "source": "Human cell study · testing the four copies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40604025/"
+        },
+        {
+          "source": "NCBI Gene · RUMY3",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/554282"
+        }
+      ],
+      "limit": "Each copy’s role during brain development is still unclear.",
+      "family": "FAM72B, FAM72C and FAM72D",
+      "summary": "Three related copies active in the developing cortex"
+    },
+    "ENSG00000215784": {
+      "symbol": "FAM72D",
+      "category": "New gene copy",
+      "shortLabel": "Three related copies active in the developing cortex",
+      "change": "Three extra copies of FAM72A arose on our lineage. Researchers counted four FAM72 genes in humans and one in each of the chimpanzee and bonobo samples they compared.",
+      "effect": "Researchers detected RNA from these extra copies in developing brain tissue. In human cell experiments the older copy helped break down a DNA-repair protein. The three newer copies did not show that effect.",
+      "source": "Florio et al. · human and ape comparison",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5898914/",
+      "additionalSources": [
+        {
+          "source": "Human cell study · testing the four copies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40604025/"
+        },
+        {
+          "source": "NCBI Gene · RUMY4",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/728833"
+        }
+      ],
+      "limit": "Each copy’s role during brain development is still unclear.",
+      "family": "FAM72B, FAM72C and FAM72D",
+      "summary": "Three related copies active in the developing cortex"
+    }
+  },
+  "sharedChanges": {
+    "ENSG00000128573": {
+      "symbol": "FOXP2",
+      "category": "Protein change",
+      "shortLabel": "A brain protein with two changed building blocks",
+      "change": "The human FOXP2 protein differs from the chimpanzee and bonobo versions at two building blocks called amino acids. Neanderthals carried these changes too.",
+      "effect": "FOXP2 helps control other genes. In people, damaging variants can make it hard to coordinate speech movements. In mice, the two evolutionary changes affected how connections between brain cells weaken with repeated stimulation.",
+      "source": "Great ape DNA comparison",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29203828/",
+      "additionalSources": [
+        {
+          "source": "Enard et al. · mouse brain study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19490899/"
+        },
+        {
+          "source": "Mouse study of the two changes separately",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9988825/"
+        },
+        {
+          "source": "Krause et al. · Neanderthal DNA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17949978/"
+        },
+        {
+          "source": "NIH · FOXP2 in people",
+          "url": "https://medlineplus.gov/genetics/gene/foxp2/"
+        }
+      ],
+      "limit": "How much those two changes contributed to human speech is unknown."
+    },
+    "ENSG00000168405": {
+      "symbol": "CMAHP",
+      "category": "Loss of enzyme activity",
+      "shortLabel": "Why our cells cannot make one common surface sugar",
+      "change": "A deletion removed 92 letters from the instructions for an enzyme called CMAH. Other great apes kept the working version. The human gene is now called CMAHP.",
+      "effect": "The enzyme usually makes a sugar called Neu5Gc that can appear on cell surfaces. Human cells lost the ability to make that sugar themselves through this pathway.",
+      "source": "Chou et al. · human and ape comparison",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC21712/",
+      "additionalSources": [
+        {
+          "source": "Evolution of the CMAH deletion",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129338/"
+        }
+      ]
+    },
+    "ENSG00000254521": {
+      "symbol": "SIGLEC12",
+      "category": "Protein change",
+      "shortLabel": "A cell-surface receptor lost its ability to recognize sugars",
+      "change": "One amino acid changed in the human version of this receptor. Many people also carry a separate change that prevents a full-length receptor from being made.",
+      "effect": "The chimpanzee receptor recognizes sugars called sialic acids. The full-length human version lost that ability in laboratory tests.",
+      "source": "Human and ape SIGLEC12 study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3123068/",
+      "additionalSources": [],
+      "limit": "The everyday effect of losing this sugar recognition is unclear."
+    },
+    "ENSG00000002079": {
+      "symbol": "MYH16",
+      "category": "Loss of the full-length protein",
+      "shortLabel": "A change in a motor used by jaw muscles",
+      "change": "Two DNA letters were lost on the human lineage, interrupting the instructions for a full-length muscle protein.",
+      "effect": "Other primates use the full-length motor in jaw muscles. Humans lost that version. There is evidence that human cells can still make a shorter piece of the protein.",
+      "source": "Stedman et al. · jaw muscle comparison",
+      "url": "https://doi.org/10.1038/nature02358",
+      "additionalSources": [
+        {
+          "source": "Protein evidence for a shorter form",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12679747/"
+        }
+      ],
+      "limit": "Whether this change affected human skull shape or brain size is unresolved."
+    },
+    "ENSG00000177283": {
+      "symbol": "FZD8",
+      "category": "DNA switch",
+      "shortLabel": "A switch that changes how early brain cells divide",
+      "change": "Four DNA letters changed in HARE5, a nearby switch that helps turn FZD8 on during brain development. The switch is outside the gene’s protein-coding instructions.",
+      "effect": "The human switch was more active than the chimpanzee version in early brain cells. Mice carrying the human switch produced more excitatory neurons in the outer layer of the brain.",
+      "source": "2025 study · brain cells and mice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40369080/",
+      "additionalSources": [
+        {
+          "source": "Earlier human–chimpanzee switch comparison",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25702574/"
+        }
+      ],
+      "limit": "These experiments do not tell us how much this switch alone contributed to human brain size."
+    },
+    "ENSG00000163064": {
+      "symbol": "EN1",
+      "category": "DNA switch",
+      "shortLabel": "A stronger signal to form sweat glands",
+      "change": "Several DNA letters changed in ECE18, a switch that helps turn EN1 on in developing skin.",
+      "effect": "The human switch was more active than other ape versions in skin-cell tests. In mice with reduced En1 activity, it increased the number of sweat glands.",
+      "source": "Human and ape switches in skin cells and mice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33850016/",
+      "additionalSources": [
+        {
+          "source": "Study of EN1 switches in developing skin",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9934363/"
+        }
+      ],
+      "limit": "The experiments do not give an exact count of the extra glands this switch accounts for in people."
+    },
+    "ENSG00000129455": {
+      "symbol": "KLK8",
+      "category": "RNA processing",
+      "shortLabel": "Cells can assemble this RNA a second way",
+      "change": "A one-letter DNA change lets human cells join the RNA pieces in an extra way. This produces a longer starter form of the KLK8 enzyme.",
+      "effect": "In cell experiments, the longer starter form was released more efficiently. Both starter forms are trimmed to make the same active enzyme.",
+      "source": "Primate comparison · RNA processing",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17487847/",
+      "additionalSources": [
+        {
+          "source": "Cell study · enzyme release",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19125171/"
+        }
+      ],
+      "limit": "Its effect on human learning or memory is unknown."
+    },
+    "ENSG00000128519": {
+      "symbol": "TAS2R16",
+      "category": "Varies among people",
+      "shortLabel": "Why some people taste a bitter compound at lower levels",
+      "change": "A change in one amino acid of this bitter-taste receptor arose on our branch. Both the older and newer versions occur in people. A saki monkey evolved the same change independently.",
+      "effect": "In taste tests, people with at least one copy of the newer version could detect the bitter substance salicin at lower concentrations on average.",
+      "source": "Human taste tests and cell experiments",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24177185/",
+      "additionalSources": [
+        {
+          "source": "Primate comparison · independent change in a monkey",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8662605/"
+        }
+      ]
+    }
+  },
+  "sharedCaption": "Humans and other apes have the same ancestral gene. These examples show a documented change in its protein, RNA or a DNA switch that controls it.",
+  "sharedDefinition": "Each card links the evidence for the evolutionary change and its effect. Some changes affect how a gene is used. Others disrupt an older function. Findings from people, cells and animal models are identified on the card. Some versions vary among people.",
+  "sharedSources": [
+    {
+      "label": "FOXP2 in great apes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29203828/"
+    },
+    {
+      "label": "A switch for FZD8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40369080/"
+    }
+  ]
+}

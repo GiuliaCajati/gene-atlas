@@ -1,0 +1,554 @@
+{
+  "meta": {
+    "description": "Plain-language gene roles and representative products written for this atlas. Each entry links to its source. Experimental observations retain the model in which they were observed.",
+    "assembly": "GRCh38",
+    "count": 107
+  },
+  "genes": {
+    "ENSG00000001626": {
+      "product": "Cystic fibrosis transmembrane conductance regulator (CFTR)",
+      "overview": "CFTR forms a channel that lets chloride move across cell membranes. Water follows the movement of salts, which helps keep the mucus in airways thin enough to clear.",
+      "source": "https://medlineplus.gov/genetics/gene/cftr/"
+    },
+    "ENSG00000002079": {
+      "product": "Evidence for a shorter myosin-16 protein fragment",
+      "overview": "Other primates use the full-length protein as a motor in jaw muscle. The human gene lost the instructions for that full-length motor. Researchers have detected evidence of a shorter protein fragment.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12679747/"
+    },
+    "ENSG00000012048": {
+      "product": "Breast cancer type 1 susceptibility protein (BRCA1)",
+      "overview": "BRCA1 helps cells repair breaks that cut through both strands of DNA. This helps keep genetic instructions intact as cells divide.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/672/"
+    },
+    "ENSG00000022355": {
+      "product": "GABA type A receptor, alpha-1 subunit",
+      "overview": "This protein forms part of a channel that opens when GABA binds. In the mature brain, these channels usually make it harder for the receiving neuron to fire.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/2554/"
+    },
+    "ENSG00000051180": {
+      "product": "DNA repair protein RAD51",
+      "overview": "When both strands of DNA break, RAD51 helps find a matching intact sequence. The cell can use that match as a template for repair.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/5888/"
+    },
+    "ENSG00000070669": {
+      "product": "Asparagine synthetase",
+      "overview": "This enzyme helps cells make asparagine from aspartate, using nitrogen from glutamine. Asparagine is an amino acid that cells can then use to build proteins.",
+      "source": "https://medlineplus.gov/genetics/gene/asns/"
+    },
+    "ENSG00000090402": {
+      "product": "Sucrase-isomaltase",
+      "overview": "Cells lining the small intestine make one protein that is cut into two working parts. Together they split table sugar into glucose and fructose and release glucose from pieces of starch.",
+      "source": "https://www.uniprot.org/uniprotkb/P14410/entry"
+    },
+    "ENSG00000092621": {
+      "product": "Phosphoglycerate dehydrogenase",
+      "overview": "This enzyme performs the first step cells use to make serine from a molecule produced while breaking down glucose. Serine is an amino acid used to build proteins.",
+      "source": "https://medlineplus.gov/genetics/gene/phgdh/"
+    },
+    "ENSG00000093010": {
+      "product": "Catechol O-methyltransferase",
+      "overview": "This enzyme helps break down chemical messengers, including dopamine and adrenaline, by adding a small chemical group to them.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/1312/"
+    },
+    "ENSG00000100197": {
+      "product": "Cytochrome P450 2D6",
+      "overview": "This enzyme helps process many medicines. Its effect depends on the medicine, since the chemical change can activate some drugs and help clear others.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/1565/"
+    },
+    "ENSG00000101438": {
+      "product": "Vesicular inhibitory amino acid transporter (VGAT)",
+      "overview": "This transporter packs GABA and glycine into tiny sacs inside nerve cells. The sacs release these chemical messengers when the cell sends a signal.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/140679/"
+    },
+    "ENSG00000108576": {
+      "product": "Serotonin transporter (SERT)",
+      "overview": "After a neuron releases serotonin, this protein carries some of it back into the cell. This helps control how long the signal lasts.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/6532/"
+    },
+    "ENSG00000115850": {
+      "product": "Lactase (lactase-phlorizin hydrolase)",
+      "overview": "Lactase sits on the surface of the cells lining the small intestine. It splits lactose, the sugar in milk, into glucose and galactose so you can absorb them.",
+      "source": "https://medlineplus.gov/genetics/gene/lct/",
+      "variantContext": {
+        "text": "A switch inside the neighboring MCM6 gene helps control how much lactase you keep making after childhood. Rare harmful changes in both copies of LCT itself can cause severe lactase deficiency from birth.",
+        "label": "MedlinePlus Genetics · lactase deficiency and persistence",
+        "url": "https://medlineplus.gov/genetics/condition/lactose-intolerance/"
+      }
+    },
+    "ENSG00000118271": {
+      "product": "Transthyretin",
+      "overview": "Transthyretin carries thyroid hormone in the blood and the fluid around the brain. It also partners with another protein to transport vitamin A.",
+      "source": "https://medlineplus.gov/genetics/gene/ttr/"
+    },
+    "ENSG00000128519": {
+      "product": "Taste receptor type 2 member 16",
+      "overview": "This receptor helps taste cells detect bitter substances such as salicin. Different forms of the receptor can respond at different concentrations.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24177185/"
+    },
+    "ENSG00000128573": {
+      "product": "Forkhead box protein P2 (FOXP2)",
+      "overview": "FOXP2 binds DNA and helps control when other genes are used. It matters for developing the precise movements of the lips, tongue and jaw that speech requires.",
+      "source": "https://medlineplus.gov/genetics/gene/foxp2/"
+    },
+    "ENSG00000128683": {
+      "product": "Glutamate decarboxylase 67 (GAD67)",
+      "overview": "The GAD67 enzyme turns glutamate into GABA. When GABA reaches another neuron in the mature brain, it usually makes that cell less likely to fire. This helps keep groups of neurons from firing too much at once.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7447512/"
+    },
+    "ENSG00000129455": {
+      "product": "Kallikrein-8 (neuropsin)",
+      "overview": "This is an enzyme that cuts proteins. Human cells can make different starter forms that are trimmed to produce the same active enzyme.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19125171/"
+    },
+    "ENSG00000130203": {
+      "product": "Apolipoprotein E",
+      "overview": "This protein helps package and transport fats, including cholesterol. People can inherit different forms of it, commonly called apoE2, apoE3 and apoE4.",
+      "source": "https://medlineplus.gov/genetics/gene/apoe/"
+    },
+    "ENSG00000136750": {
+      "product": "Glutamate decarboxylase 65 (GAD65)",
+      "overview": "This enzyme turns glutamate into GABA, a chemical that usually quiets signals between neurons in the mature brain. GAD1 makes a second enzyme that carries out the same reaction.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/2572/"
+    },
+    "ENSG00000139618": {
+      "product": "Breast cancer type 2 susceptibility protein (BRCA2)",
+      "overview": "BRCA2 guides a repair protein called RAD51 to broken DNA. The cell can then use an intact copy as a guide to repair the break.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/675/"
+    },
+    "ENSG00000144285": {
+      "product": "Sodium channel NaV1.1, alpha subunit",
+      "overview": "This protein forms a channel that can open to let sodium enter a nerve cell. The sodium flow helps nerve cells generate electrical signals.",
+      "source": "https://medlineplus.gov/genetics/gene/scn1a/"
+    },
+    "ENSG00000145335": {
+      "product": "Alpha-synuclein",
+      "overview": "This protein is abundant near the ends of nerve cells, where chemical messages are released. Researchers are still working out exactly how it regulates that release.",
+      "source": "https://medlineplus.gov/genetics/gene/snca/"
+    },
+    "ENSG00000158578": {
+      "product": "5-aminolevulinate synthase 2",
+      "overview": "Developing red blood cells use this enzyme for the first step in making heme. Heme contains the iron that lets hemoglobin bind oxygen.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/212/"
+    },
+    "ENSG00000160211": {
+      "product": "Glucose-6-phosphate dehydrogenase",
+      "overview": "This enzyme helps cells make NADPH, a molecule they use to protect themselves from chemical damage. Red blood cells depend especially heavily on that protection.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/2539/"
+    },
+    "ENSG00000163064": {
+      "product": "Homeobox protein engrailed-1",
+      "overview": "Engrailed-1 helps control other genes during development. Its activity in developing skin helps determine where sweat glands form.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/33850016/"
+    },
+    "ENSG00000166206": {
+      "product": "GABA type A receptor, beta-3 subunit",
+      "overview": "This protein forms part of a channel that responds to GABA. The channel lets chloride cross the cell membrane and helps regulate electrical signals between neurons.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/2562/"
+    },
+    "ENSG00000166664": {
+      "product": "CHRFAM7A fusion protein (dupα7)",
+      "overview": "This protein can join the cell-surface receptor that detects acetylcholine. In cell experiments it changes how readily the receptor’s channel opens.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38200291/"
+    },
+    "ENSG00000168405": {
+      "product": "CMAHP RNA (transcribed pseudogene)",
+      "overview": "Other great apes use the CMAH enzyme to make a sugar called Neu5Gc. A change in the human gene disrupted the enzyme, so human cells cannot make that sugar themselves.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC21712/"
+    },
+    "ENSG00000169057": {
+      "product": "Methyl-CpG-binding protein 2",
+      "overview": "MeCP2 recognizes chemical marks on DNA. It helps control how other genes are used, including genes needed as brain cells mature.",
+      "source": "https://medlineplus.gov/genetics/gene/mecp2/"
+    },
+    "ENSG00000171759": {
+      "product": "Phenylalanine hydroxylase",
+      "overview": "This enzyme changes phenylalanine into tyrosine. Both are amino acids that cells use when building proteins.",
+      "source": "https://medlineplus.gov/genetics/gene/pah/"
+    },
+    "ENSG00000171943": {
+      "product": "SRGAP2C protein",
+      "overview": "In experiments with mouse neurons, the human protein slowed the maturation of little projections where neurons receive signals. It acts by interfering with the related SRGAP2A protein.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3357949/"
+    },
+    "ENSG00000172062": {
+      "product": "Survival motor neuron protein (SMN)",
+      "overview": "SMN helps cells assemble the machinery that cuts and joins sections of RNA messages. Motor neurons, which send instructions to muscles, are especially sensitive to a shortage of this protein.",
+      "source": "https://medlineplus.gov/genetics/gene/smn1/"
+    },
+    "ENSG00000175535": {
+      "product": "Pancreatic lipase",
+      "overview": "The pancreas releases this enzyme into the small intestine. There it typically cuts two fatty acids from a triglyceride, leaving a monoglyceride. These smaller pieces can be absorbed.",
+      "source": "https://www.uniprot.org/uniprotkb/P16233/entry"
+    },
+    "ENSG00000176697": {
+      "product": "Brain-derived neurotrophic factor",
+      "overview": "This signal helps nerve cells grow and survive. It also helps the connections between nerve cells change with experience.",
+      "source": "https://medlineplus.gov/genetics/gene/bdnf/"
+    },
+    "ENSG00000177000": {
+      "product": "Methylenetetrahydrofolate reductase",
+      "overview": "This enzyme changes folate into a form the body can use to recycle homocysteine into methionine, an amino acid.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4524/"
+    },
+    "ENSG00000177283": {
+      "product": "Frizzled-8",
+      "overview": "Frizzled-8 is a receptor for Wnt signals, which help coordinate tissue development. A nearby stretch of DNA helps control when this gene is read in the developing brain.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/8325/"
+    },
+    "ENSG00000180914": {
+      "product": "Oxytocin receptor",
+      "overview": "This receptor detects the hormone oxytocin. In the uterus, the signal helps muscle cells contract during labor.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/5021/"
+    },
+    "ENSG00000181625": {
+      "product": "Structure-specific endonuclease subunit SLX1",
+      "overview": "This enzyme works with the SLX4 protein to cut DNA at branches that can form during repair. The cuts help cells resolve tangled DNA structures.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19596236/"
+    },
+    "ENSG00000188092": {
+      "product": "Golgi pH regulator B (GPHRB)",
+      "overview": "This protein acts as a channel in the Golgi, the compartment that processes and sorts cell products. It helps regulate how acidic that compartment is.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/51463/"
+    },
+    "ENSG00000188536": {
+      "product": "Hemoglobin subunit alpha (alpha-globin)",
+      "overview": "Alpha-globin forms part of hemoglobin, which carries oxygen in red blood cells. The neighboring gene HBA1 also makes alpha-globin.",
+      "source": "https://medlineplus.gov/genetics/gene/hba2/"
+    },
+    "ENSG00000188610": {
+      "product": "FAM72B protein (RUMY2)",
+      "overview": "This copy belongs to a family of genes active in the developing brain. The particular job of this copy is still uncertain.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5898914/"
+    },
+    "ENSG00000196369": {
+      "product": "SRGAP2B protein",
+      "overview": "This gene carries instructions for a shortened relative of the SRGAP2A protein. Researchers are still working out what this copy does on its own in human cells.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22559943/"
+    },
+    "ENSG00000197386": {
+      "product": "Huntingtin",
+      "overview": "Huntingtin is involved in the development and survival of nerve cells. One proposed role is helping cells move materials to where they are needed.",
+      "source": "https://medlineplus.gov/genetics/gene/htt/"
+    },
+    "ENSG00000198695": {
+      "product": "NADH dehydrogenase subunit 6",
+      "overview": "This protein is one piece of complex I in mitochondria. The whole complex passes electrons along and pumps protons across a membrane, helping power ATP production.",
+      "source": "https://medlineplus.gov/genetics/gene/mt-nd6/"
+    },
+    "ENSG00000198712": {
+      "product": "Cytochrome c oxidase subunit II",
+      "overview": "This protein helps form complex IV, the last stop for electrons in the mitochondrial respiratory chain. The complex uses oxygen to form water and helps power ATP production.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4513/"
+    },
+    "ENSG00000198727": {
+      "product": "Cytochrome b",
+      "overview": "This protein helps move electrons through a group of mitochondrial proteins called complex III. That transfer helps create the conditions needed to make ATP.",
+      "source": "https://medlineplus.gov/genetics/gene/mt-cyb/"
+    },
+    "ENSG00000198763": {
+      "product": "NADH dehydrogenase subunit 2",
+      "overview": "This protein is one piece of complex I in mitochondria. The whole complex passes electrons along and pumps protons across a membrane, helping power ATP production.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4536/"
+    },
+    "ENSG00000198786": {
+      "product": "NADH dehydrogenase subunit 5",
+      "overview": "This protein is one piece of complex I in mitochondria. The whole complex passes electrons along and pumps protons across a membrane, helping power ATP production.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4540/"
+    },
+    "ENSG00000198804": {
+      "product": "Cytochrome c oxidase subunit I",
+      "overview": "This protein helps form complex IV, the last stop for electrons in the mitochondrial respiratory chain. The complex uses oxygen to form water and helps power ATP production.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4512/"
+    },
+    "ENSG00000198840": {
+      "product": "NADH dehydrogenase subunit 3",
+      "overview": "This protein is one piece of complex I in mitochondria. The whole complex passes electrons along and pumps protons across a membrane, helping power ATP production.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4537/"
+    },
+    "ENSG00000198886": {
+      "product": "NADH dehydrogenase subunit 4",
+      "overview": "This protein is one piece of complex I in mitochondria. The whole complex passes electrons along and pumps protons across a membrane, helping power ATP production.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4538/"
+    },
+    "ENSG00000198888": {
+      "product": "NADH dehydrogenase subunit 1",
+      "overview": "This protein is one piece of complex I in mitochondria. The whole complex passes electrons along and pumps protons across a membrane, helping power ATP production.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4535/"
+    },
+    "ENSG00000198899": {
+      "product": "ATP synthase subunit 6",
+      "overview": "This protein is part of ATP synthase in the inner membrane of mitochondria. ATP synthase uses the flow of protons to build ATP, the molecule cells use to power many tasks.",
+      "source": "https://medlineplus.gov/genetics/gene/mt-atp6/"
+    },
+    "ENSG00000198938": {
+      "product": "Cytochrome c oxidase subunit III",
+      "overview": "This protein helps form complex IV, the last stop for electrons in the mitochondrial respiratory chain. The complex uses oxygen to form water and helps power ATP production.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4514/"
+    },
+    "ENSG00000198947": {
+      "product": "Dystrophin",
+      "overview": "Dystrophin connects parts of the internal support of a muscle cell to proteins at its surface. The connection helps protect the cell as the muscle contracts.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/1756/"
+    },
+    "ENSG00000204681": {
+      "product": "GABA type B receptor subunit 1",
+      "overview": "This protein pairs with a second protein to make a receptor for GABA. Together they help nerve cells slow down their signaling.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/2550/"
+    },
+    "ENSG00000205571": {
+      "product": "Survival motor neuron protein (SMN)",
+      "overview": "Cells usually skip a section when they assemble this gene’s RNA, producing a short-lived protein. Some messages keep that section and produce the full-length SMN protein that motor neurons need.",
+      "source": "https://medlineplus.gov/genetics/gene/smn2/"
+    },
+    "ENSG00000206172": {
+      "product": "Hemoglobin subunit alpha (alpha-globin)",
+      "overview": "Alpha-globin forms part of hemoglobin, which carries oxygen in red blood cells. The neighboring gene HBA2 also makes alpha-globin.",
+      "source": "https://medlineplus.gov/genetics/gene/hba1/"
+    },
+    "ENSG00000209082": {
+      "product": "Mitochondrial transfer RNA for leucine",
+      "overview": "This RNA brings leucine to a mitochondrial ribosome so it can add that amino acid to a growing protein. It reads the RNA codons UUA or UUG.",
+      "source": "https://medlineplus.gov/genetics/gene/mt-tl1/"
+    },
+    "ENSG00000210049": {
+      "product": "Mitochondrial transfer RNA for phenylalanine",
+      "overview": "This RNA brings phenylalanine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4558/"
+    },
+    "ENSG00000210077": {
+      "product": "Mitochondrial transfer RNA for valine",
+      "overview": "This RNA brings valine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4577/"
+    },
+    "ENSG00000210082": {
+      "product": "16S mitochondrial ribosomal RNA",
+      "overview": "This RNA is part of the large half of a mitochondrial ribosome, where amino acids are joined into a protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4550/"
+    },
+    "ENSG00000210100": {
+      "product": "Mitochondrial transfer RNA for isoleucine",
+      "overview": "This RNA brings isoleucine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4565/"
+    },
+    "ENSG00000210107": {
+      "product": "Mitochondrial transfer RNA for glutamine",
+      "overview": "This RNA brings glutamine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4572/"
+    },
+    "ENSG00000210112": {
+      "product": "Mitochondrial transfer RNA for methionine",
+      "overview": "This RNA brings methionine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4569/"
+    },
+    "ENSG00000210117": {
+      "product": "Mitochondrial transfer RNA for tryptophan",
+      "overview": "This RNA brings tryptophan to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4578/"
+    },
+    "ENSG00000210127": {
+      "product": "Mitochondrial transfer RNA for alanine",
+      "overview": "This RNA brings alanine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4553/"
+    },
+    "ENSG00000210135": {
+      "product": "Mitochondrial transfer RNA for asparagine",
+      "overview": "This RNA brings asparagine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4570/"
+    },
+    "ENSG00000210140": {
+      "product": "Mitochondrial transfer RNA for cysteine",
+      "overview": "This RNA brings cysteine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4511/"
+    },
+    "ENSG00000210144": {
+      "product": "Mitochondrial transfer RNA for tyrosine",
+      "overview": "This RNA brings tyrosine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4579/"
+    },
+    "ENSG00000210151": {
+      "product": "Mitochondrial transfer RNA for serine",
+      "overview": "This RNA brings serine to a mitochondrial ribosome so it can add that amino acid to a growing protein. It reads codons beginning with UC.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4574/"
+    },
+    "ENSG00000210154": {
+      "product": "Mitochondrial transfer RNA for aspartate",
+      "overview": "This RNA brings aspartate to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4555/"
+    },
+    "ENSG00000210156": {
+      "product": "Mitochondrial transfer RNA for lysine",
+      "overview": "This RNA brings lysine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4566/"
+    },
+    "ENSG00000210164": {
+      "product": "Mitochondrial transfer RNA for glycine",
+      "overview": "This RNA brings glycine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4563/"
+    },
+    "ENSG00000210174": {
+      "product": "Mitochondrial transfer RNA for arginine",
+      "overview": "This RNA brings arginine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4573/"
+    },
+    "ENSG00000210176": {
+      "product": "Mitochondrial transfer RNA for histidine",
+      "overview": "This RNA brings histidine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4564/"
+    },
+    "ENSG00000210184": {
+      "product": "Mitochondrial transfer RNA for serine",
+      "overview": "This RNA brings serine to a mitochondrial ribosome so it can add that amino acid to a growing protein. It reads the RNA codons AGU or AGC.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4575/"
+    },
+    "ENSG00000210191": {
+      "product": "Mitochondrial transfer RNA for leucine",
+      "overview": "This RNA brings leucine to a mitochondrial ribosome so it can add that amino acid to a growing protein. It reads codons beginning with CU.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4568/"
+    },
+    "ENSG00000210194": {
+      "product": "Mitochondrial transfer RNA for glutamate",
+      "overview": "This RNA brings glutamate to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4556/"
+    },
+    "ENSG00000210195": {
+      "product": "Mitochondrial transfer RNA for threonine",
+      "overview": "This RNA brings threonine to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4576/"
+    },
+    "ENSG00000210196": {
+      "product": "Mitochondrial transfer RNA for proline",
+      "overview": "This RNA brings proline to a mitochondrial ribosome so it can add that amino acid to a growing protein.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4571/"
+    },
+    "ENSG00000211459": {
+      "product": "12S mitochondrial ribosomal RNA",
+      "overview": "This RNA is part of the small half of a mitochondrial ribosome. The ribosome reads an RNA message to build a protein inside the mitochondrion.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4549/"
+    },
+    "ENSG00000212907": {
+      "product": "NADH dehydrogenase subunit 4L",
+      "overview": "This protein is one piece of complex I in mitochondria. The whole complex passes electrons along and pumps protons across a membrane, helping power ATP production.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4539/"
+    },
+    "ENSG00000213648": {
+      "product": "Sulfotransferase 1A3/1A4",
+      "overview": "This enzyme adds sulfate to signaling molecules such as dopamine. A neighboring gene, SULT1A3, provides instructions for the same enzyme.",
+      "source": "https://www.uniprot.org/uniprotkb/P0DMN0/entry"
+    },
+    "ENSG00000215784": {
+      "product": "FAM72D protein (RUMY4)",
+      "overview": "This copy belongs to a family of genes active in the developing brain. The particular job of this copy is still uncertain.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5898914/"
+    },
+    "ENSG00000216141": {
+      "product": "miR-941 precursor RNA",
+      "overview": "Cells can process this RNA into miR-941, a tiny RNA that helps turn down selected RNA messages. Several nearby genes can produce the same mature miR-941.",
+      "source": "https://www.nature.com/articles/ncomms2146"
+    },
+    "ENSG00000216195": {
+      "product": "miR-941 precursor RNA",
+      "overview": "Cells can process this RNA into miR-941, a tiny RNA that helps turn down selected RNA messages. Several nearby genes can produce the same mature miR-941.",
+      "source": "https://www.nature.com/articles/ncomms2146"
+    },
+    "ENSG00000228231": {
+      "product": "TINAG antisense RNA 1",
+      "overview": "Cells read this stretch of DNA into a long RNA. Its everyday role in human cells is still unclear.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/107986605/"
+    },
+    "ENSG00000228253": {
+      "product": "ATP synthase subunit 8",
+      "overview": "This protein is part of ATP synthase in the inner membrane of mitochondria. ATP synthase uses the flow of protons to build ATP, the molecule cells use to power many tasks.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/4509/"
+    },
+    "ENSG00000229807": {
+      "product": "X-inactive specific transcript (XIST RNA)",
+      "overview": "In cells with more than one X chromosome, this long RNA spreads along the X chromosome that produced it. It helps switch off many of the genes on that chromosome.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/7503/"
+    },
+    "ENSG00000243480": {
+      "product": "Pancreatic alpha-amylase",
+      "overview": "The pancreas releases this enzyme into the small intestine. It cuts starch from foods like bread into short chains that other enzymes can break down into glucose.",
+      "source": "https://www.ncbi.nlm.nih.gov/gene/279",
+      "variantContext": {
+        "text": "People can carry different numbers of copies of AMY2A. Counting those copies requires a different measurement from reading the single DNA letters shown here.",
+        "label": "Human amylase copy-number study",
+        "url": "https://www.nature.com/articles/s41586-024-07911-1"
+      }
+    },
+    "ENSG00000244734": {
+      "product": "Hemoglobin subunit beta (beta-globin)",
+      "overview": "Beta-globin joins alpha-globin to form the main type of hemoglobin in adult red blood cells. Hemoglobin picks up oxygen in the lungs and delivers it to tissues.",
+      "source": "https://medlineplus.gov/genetics/gene/hbb/"
+    },
+    "ENSG00000254126": {
+      "product": "CD8B2 protein (predicted from its RNA)",
+      "overview": "Researchers found RNA with instructions for a CD8B-like protein in the brain’s outer layer. The role of this particular copy in the brain is still unclear.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6169893/"
+    },
+    "ENSG00000254521": {
+      "product": "Siglec-XII protein, when the full-length version is produced",
+      "overview": "Some people can make the full-length receptor and others carry changes that interrupt it. Unlike the chimpanzee version, the human receptor lost its ability to bind the sugars it once recognized.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3123068/"
+    },
+    "ENSG00000254647": {
+      "product": "Insulin precursor (preproinsulin)",
+      "overview": "Cells in the pancreas cut this protein into its active form, insulin. When blood sugar rises, insulin signals tissues such as muscle to take up glucose.",
+      "source": "https://medlineplus.gov/genetics/gene/ins/"
+    },
+    "ENSG00000263513": {
+      "product": "FAM72C protein (RUMY3)",
+      "overview": "This copy belongs to a family of genes active in the developing brain. The particular job of this copy is still uncertain.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5898914/"
+    },
+    "ENSG00000264343": {
+      "product": "NOTCH2 N-terminal-like protein A",
+      "overview": "This is one of several closely related copies of part of the NOTCH2 gene. Researchers have detected its RNA in lab-grown models of the developing forebrain.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13261667/"
+    },
+    "ENSG00000270141": {
+      "product": "Telomerase RNA component",
+      "overview": "This RNA supplies a short pattern for an enzyme called telomerase to copy. The enzyme uses the pattern to add repeated DNA letters to the protective ends of chromosomes.",
+      "source": "https://medlineplus.gov/genetics/gene/terc/"
+    },
+    "ENSG00000275842": {
+      "product": "miR-941 precursor RNA",
+      "overview": "Cells can process this RNA into miR-941, a tiny RNA that helps turn down selected RNA messages. Several nearby genes can produce the same mature miR-941.",
+      "source": "https://www.nature.com/articles/ncomms2146"
+    },
+    "ENSG00000276975": {
+      "product": "HYDIN2 RNA (transcribed pseudogene)",
+      "overview": "This DNA was copied from part of the HYDIN gene. Researchers detected RNA from the copy, including in brain tissue. Its function is still unclear.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/28279197/"
+    },
+    "ENSG00000277027": {
+      "product": "RNA component of RNase MRP",
+      "overview": "This RNA joins proteins to form an enzyme that cuts other RNA molecules. One of its jobs is helping cells prepare the ribosomal RNA they need to make proteins.",
+      "source": "https://medlineplus.gov/genetics/gene/rmrp/"
+    },
+    "ENSG00000283206": {
+      "product": "miR-941 precursor RNA",
+      "overview": "Cells can process this RNA into miR-941, a tiny RNA that helps turn down selected RNA messages. Several nearby genes can produce the same mature miR-941.",
+      "source": "https://www.nature.com/articles/ncomms2146"
+    },
+    "ENSG00000283513": {
+      "product": "miR-941 precursor RNA",
+      "overview": "Cells can process this RNA into miR-941, a tiny RNA that helps turn down selected RNA messages. Several nearby genes can produce the same mature miR-941.",
+      "source": "https://www.nature.com/articles/ncomms2146"
+    },
+    "ENSG00000285077": {
+      "product": "ARHGAP11B protein",
+      "overview": "In lab-grown models of the developing human cortex, this protein helps maintain the pool of dividing cells that later produce neurons.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36098218/"
+    },
+    "ENSG00000286019": {
+      "product": "NOTCH2 N-terminal-like protein B",
+      "overview": "In experiments modeling early brain development, this protein strengthened a signal called Notch. That helped some cells keep dividing before becoming neurons.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29856955/"
+    },
+    "ENSG00000286219": {
+      "product": "NOTCH2 N-terminal-like protein C",
+      "overview": "This is one of several related protein-coding genes in the NOTCH2 family. The number of copies of this gene can differ between people.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41916274/"
+    }
+  }
+}

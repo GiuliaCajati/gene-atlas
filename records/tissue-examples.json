@@ -1,0 +1,70 @@
+{
+  "brain": {
+    "id": "ENSG00000155980",
+    "symbol": "KIF5A",
+    "summary": "Nerve cells use this motor protein to move cargo, including mitochondria, along their long fibers.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39644980/"
+  },
+  "lung": {
+    "id": "ENSG00000168484",
+    "symbol": "SFTPC",
+    "summary": "Lung cells make this protein as part of a coating that helps tiny air sacs stay open between breaths.",
+    "url": "https://ncbi.nlm.nih.gov/gene/6440"
+  },
+  "heart": {
+    "id": "ENSG00000129991",
+    "symbol": "TNNI3",
+    "summary": "Heart muscle uses this protein to relax between beats when calcium levels in its cells fall.",
+    "url": "https://medlineplus.gov/genetics/gene/tnni3/"
+  },
+  "liver": {
+    "id": "ENSG00000163631",
+    "symbol": "ALB",
+    "summary": "The liver makes albumin, a protein that carries fatty acids and hormones through the blood.",
+    "url": "https://ncbi.nlm.nih.gov/datasets/gene/213/"
+  },
+  "pancreas": {
+    "id": "ENSG00000175535",
+    "symbol": "PNLIP",
+    "summary": "The pancreas releases this enzyme into the small intestine, where it breaks down fat from food.",
+    "url": "https://www.ncbi.nlm.nih.gov/gene/5406"
+  },
+  "kidney": {
+    "id": "ENSG00000074803",
+    "symbol": "SLC12A1",
+    "summary": "Kidney cells use this protein to take salt back from filtered fluid, helping the body concentrate urine.",
+    "url": "https://www.ncbi.nlm.nih.gov/gene/6557"
+  },
+  "stomach": {
+    "id": "ENSG00000184502",
+    "symbol": "GAST",
+    "summary": "Cells in the stomach lining use GAST to make gastrin, a hormone that signals the stomach to release acid.",
+    "url": "https://www.ncbi.nlm.nih.gov/gene/2520/"
+  },
+  "small-intestine": {
+    "id": "ENSG00000090402",
+    "symbol": "SI",
+    "summary": "Cells lining the small intestine make sucrase-isomaltase. This enzyme splits sugars in food so they can be absorbed.",
+    "url": "https://medlineplus.gov/genetics/gene/si/"
+  },
+  "vagus": {
+    "id": "ENSG00000158887",
+    "symbol": "MPZ",
+    "summary": "Schwann cells make myelin protein zero. It helps form the insulating layer around some peripheral nerve fibers.",
+    "url": "https://medlineplus.gov/genetics/gene/mpz/"
+  },
+  "adrenal": {
+    "id": "ENSG00000141744",
+    "symbol": "PNMT",
+    "summary": "Cells in the center of each adrenal gland use this enzyme to turn noradrenaline into adrenaline, a hormone released during stress.",
+    "url": "https://www.ncbi.nlm.nih.gov/gene/5409",
+    "rnaUrl": "https://v25.proteinatlas.org/ENSG00000141744-PNMT/tissue/adrenal%2Bgland"
+  },
+  "thyroid": {
+    "id": "ENSG00000115705",
+    "symbol": "TPO",
+    "summary": "Thyroid cells use this enzyme to add iodine to a protein. This helps make thyroid hormones, which regulate how the body uses energy.",
+    "url": "https://medlineplus.gov/genetics/gene/tpo/",
+    "rnaUrl": "https://v25.proteinatlas.org/ENSG00000115705-TPO/tissue/thyroid%2Bgland"
+  }
+}

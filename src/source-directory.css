@@ -1,0 +1,32 @@
+#atlas-sources{max-width:55rem;padding-bottom:2.2rem;scroll-margin-top:5rem}
+#atlas-sources-title{margin-bottom:.5rem}
+.source-intro{color:var(--text);max-width:65ch;margin-bottom:1.25rem}
+#source-tools{display:flex;align-items:flex-end;gap:1rem;margin-bottom:1.1rem;flex-wrap:wrap}
+.source-find{flex:1;min-width:min(16rem,100%)}
+.source-find label{display:block;margin-bottom:.35rem;font-size:.9rem;font-weight:650}
+#source-query,#source-download{border:1px solid #acbdb0;border-radius:.5rem;padding:.6rem .85rem;font:inherit}
+#source-query{width:100%;background:white;color:var(--ink)}
+#source-query:focus-visible{outline:2px solid var(--pine);outline-offset:2px}
+#source-download{background:#eaf1e9;color:var(--pine);font-weight:600}
+#source-status{color:var(--mute);margin:.6rem 0;font-size:.92rem}
+.source-group{border-bottom:1px solid var(--line)}
+.source-group>summary{padding:.85rem .2rem;color:var(--ink);font-weight:650}
+.source-group>summary small{margin-left:.4rem;font-size:.82rem;font-weight:500;color:var(--mute)}
+.source-group ul{list-style:none;padding:0 .5rem 1rem 1.4rem;margin:0}
+.source-group li{padding:.4rem 0 .5rem}
+.source-group li a{font-weight:600;overflow-wrap:anywhere}
+.source-group li p{margin-top:.2rem;color:var(--text);font-size:.94rem}
+@media(max-width:480px){.top{flex-wrap:wrap;gap:.4rem;padding:.4rem 0}.top .ga-mode{margin-left:auto;max-width:100%}}
+
+.reading-guide{margin:1rem 0 1.75rem;color:var(--text)}
+.reading-guide h2,#atlas-sources>h2{font-size:1.25rem;color:var(--ink);margin:.5rem 0}
+.reading-guide p,.reading-guide li,.reading-guide table{line-height:1.55}
+.reading-guide p{margin:.35rem 0 .8rem;max-width:72ch}
+.reading-guide table{border-collapse:collapse;width:100%;font-size:.95rem;margin:.65rem 0}
+.reading-guide th,.reading-guide td{text-align:left;vertical-align:top;padding:.55rem .65rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.reading-guide th[scope=row]{width:26%;font-weight:600;color:var(--ink)}
+.reading-guide a{color:#225c49;text-decoration:underline;text-underline-offset:.15em}
+.guide-save{display:inline-flex;margin:.15rem 0 .75rem;font-weight:650}
+.guide-section{border-bottom:1px solid var(--line)}
+.guide-section>summary{cursor:pointer;font-weight:650;padding:.65rem 0}
+.guide-section ul{padding-left:1.25rem}.guide-section li{margin:.3rem 0}

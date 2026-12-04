@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Human Genome Atlas</title>
+<style>
+:root{--paper:#f6f6ee;--white:#fffffa;--ink:#1c2d29;--forest:#183d35;--line:#cdd5c8;--sub:#4e6258;--leaf:#d8eba5;--moss:#516c3b;--rust:#975335;--pad:clamp(18px,4vw,62px);--radius:22px;--body:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:22px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,dl,dd,figure{margin:0}
+a{color:#285c47;text-underline-offset:.19em;text-decoration-thickness:1px}
+button,select{font:inherit}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #cf6f32;outline-offset:4px}
+.skip{position:absolute;top:-90px;left:1em;z-index:9;padding:10px;background:var(--white)}
+.skip:focus{top:5px}
+.shell{width:min(1290px,100%);padding-inline:var(--pad);margin-inline:auto}
+.top{border-bottom:1px solid var(--line);background:#fcfcf4}
+.topin{min-height:69px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;font-size:1.1rem;letter-spacing:-.035em;color:var(--ink);text-decoration:none;font-weight:720;white-space:nowrap}
+.brand-mark{display:grid;place-items:center;height:34px;width:34px;background:var(--forest);border-radius:10px;color:var(--leaf)}
+.brand-mark i{width:13px;height:20px;display:block;transform:rotate(25deg);border-left:2px solid;border-right:2px solid;border-radius:40%;background:repeating-linear-gradient(0deg,transparent 0 4px,currentColor 4px 5px)}
+.top nav{display:flex;gap:22px;align-items:center;font-size:.84rem}
+.top nav a{color:var(--sub);text-decoration:none}
+.top nav a:hover{text-decoration:underline}
+.download{background:transparent;color:var(--forest);border:1px solid #9fac9c;border-radius:99px;padding:7px 14px;white-space:nowrap;font-size:.8rem;font-weight:650}
+.download:hover{background:var(--leaf)}
+.hero{display:grid;grid-template-columns: .87fr 1.13fr;gap:clamp(26px,4vw,70px);padding-block:clamp(34px,5vw,65px) 34px;align-items:center}
+.crumb,.smallcap{font:600 .7rem/1.55 var(--mono);letter-spacing:.105em;text-transform:uppercase}
+.crumb{color:var(--moss);display:flex;align-items:center;gap:.55rem}
+.crumb .dot{width:8px;height:8px;border-radius:50%;background:var(--moss)}
+.symbol{font-family:var(--serif);font-size:clamp(4.7rem,10vw,8.8rem);line-height:.96;letter-spacing:-.075em;font-weight:500;margin:12px 0 3px}
+.fullname{font-family:var(--serif);font-weight:500;font-size:clamp(1.3rem,2.5vw,2.0rem);line-height:1.18;letter-spacing:-.035em}
+.summary{max-width:47ch;color:var(--sub);font-size:1.0rem;line-height:1.55;margin-top:15px}
+.ids{display:flex;flex-wrap:wrap;gap:5px 14px;align-items:center;margin-top:15px;font-size:.73rem;color:var(--sub)}
+.ids b{font-family:var(--mono);color:var(--ink);font-weight:500}
+.map{background:var(--forest);color:#fbfbef;border-radius:var(--radius);padding:clamp(20px,3.2vw,35px);overflow:hidden;position:relative}
+.map .smallcap{color:#c4d2ba}
+.maphead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.maptitle{font-family:var(--serif);font-size:clamp(1.65rem,3.15vw,2.6rem);line-height:1.15;margin-top:4px;font-weight:500;letter-spacing:-.04em}
+.mapseg{display:inline-flex;border:1px solid #6c897a;padding:3px;border-radius:99px;gap:2px}
+.mapseg button{background:transparent;color:#e3eada;padding:5px 10px;border:0;border-radius:99px;font-size:.73rem}
+.mapseg [aria-pressed=true]{background:var(--leaf);color:#173428;font-weight:660}
+.mapgraph{margin:23px 0 19px}
+.maptracks{position:relative;height:82px;background:repeating-linear-gradient(to right,rgba(235,246,228,.11) 0 1px,transparent 1px 10%);background-size:100% 36px;background-position:center bottom 11px;background-repeat:no-repeat}
+.track{position:absolute;top:43px;left:0;right:0;height:12px;border:1px solid #8fa992;border-radius:7px;background:#547665}
+.span{position:absolute;top:43px;height:12px;min-width:2px;border-radius:6px;background:var(--leaf);z-index:1}
+.pin{position:absolute;top:9px;height:46px;width:1px;background:var(--leaf);z-index:2}
+.pin span{position:absolute;left:50%;transform:translateX(-50%);top:-2px;display:block;background:var(--leaf);color:#173427;border-radius:4px;padding:2px 6px;font:650 .70rem/1.4 var(--mono);white-space:nowrap}
+.scale{display:flex;justify-content:space-between;gap:5px;color:#d8e2ce;font:.65rem var(--mono)}
+.mapcaption{margin-top:10px;color:#d6e3cf;font-size:.77rem}
+.mapfacts{display:grid;grid-template-columns:1.6fr 1fr;gap:8px 22px;border-top:1px solid #59776a;padding-top:14px}
+.mapfacts dt{font-size:.7rem;color:#c4d5c2}
+.mapfacts dd{font-family:var(--mono);font-size:.78rem;color:#fff;margin-top:2px}
+.map .sources a{color:#e0efc8}
+.section{padding:clamp(24px,3vw,39px) 0;border-top:1px solid var(--line)}
+.secthead{display:flex;align-items:baseline;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;margin-bottom:16px}
+h2{font:500 clamp(1.8rem,3.4vw,2.65rem)/1.08 var(--serif);letter-spacing:-.052em}
+h3{font:650 1.03rem/1.25 var(--body);letter-spacing:-.018em}
+.secthead>p{color:var(--sub);font-size:.86rem}
+.sources{display:flex;flex-wrap:wrap;gap:3px 12px;align-items:baseline;margin-top:11px;font-size:.74rem;line-height:1.45}
+.sources a{overflow-wrap:anywhere}
+.sources .source-label{font-weight:650;color:var(--sub)}
+.map .source-label{color:#cbd9c7}
+.reactioncard{border:1px solid #becdbb;background:#e9efda;border-radius:var(--radius);overflow:hidden}
+.reaction{display:grid;grid-template-columns:1fr auto 1.05fr;align-items:center;gap:clamp(6px,3vw,45px);padding:24px clamp(10px,4vw,58px) 20px}
+.molecule{min-width:0}
+.molecule small{font:600 .67rem var(--mono);letter-spacing:.08em;color:#466148;text-transform:uppercase}
+.molecule strong{display:block;font:500 clamp(1.7rem,4.1vw,3.5rem)/1.1 var(--serif);letter-spacing:-.052em;margin-top:5px;white-space:nowrap}
+.molecule strong em{font:500 .52em/1 var(--body);font-style:normal;letter-spacing:-.04em}
+.arrowblock{display:grid;gap:8px;place-items:center;align-self:center;color:var(--forest)}
+.arrowblock b{font:.72rem var(--mono);padding:4px 10px;border:1px solid #6e8567;border-radius:99px}
+.arrowline{position:relative;height:2px;width:clamp(54px,10vw,146px);background:var(--forest);margin:2px}
+.arrowline:after{content:"";position:absolute;right:0;top:-4px;width:8px;height:8px;border-top:2px solid;border-right:2px solid;transform:rotate(45deg)}
+.rnote{border-top:1px solid #c7d3ba;padding:12px clamp(14px,3vw,32px);font-size:.84rem;color:#354d39;line-height:1.45}
+.rnote b{color:var(--forest)}
+.relgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:10px;margin-top:14px}
+.relcard,.cellbox,.diseasebox,.factbox,.variantcard{border:1px solid var(--line);border-radius:16px;background:var(--white);min-width:0}
+.relcard{padding:16px 18px}
+.relcard h3{margin:4px 0 6px}
+.relcard .smallcap,.section .smallcap{color:var(--moss)}
+.relcard p,.cellbox p,.diseasebox p,.factbox p,.variantcard p{font-size:.91rem;color:var(--sub);line-height:1.5}
+.split{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(15px,3.4vw,48px)}
+.subgrid{display:grid;grid-template-columns:1fr 1fr;gap:19px}
+.picker{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.picker button{font-size:.82rem;color:var(--sub);border:1px solid var(--line);background:#fbfbf4;border-radius:99px;padding:6px 12px;min-height:35px}
+.picker button[aria-pressed=true]{background:var(--forest);color:#fff;border-color:var(--forest)}
+.cellbox{padding:18px 20px}
+.cellbox h3{font:500 1.55rem var(--serif);letter-spacing:-.04em;margin:4px 0 7px}
+.cellbox .method{display:block;margin-top:10px;color:#647362;font-size:.74rem}
+.variantcard{padding:19px 21px}
+.varid{font:600 1.0rem var(--mono);color:var(--forest)}
+.variantcard .varmeta{font-family:var(--mono);font-size:.77rem;overflow-wrap:anywhere;margin:4px 0 6px}
+.variantcard .cohort{font-size:.78rem;margin:10px 0;color:var(--ink)}
+.freq{width:100%;border-collapse:collapse;font-size:.81rem;margin-top:9px}
+.freq th,.freq td{text-align:left;padding:7px 4px;border-bottom:1px solid #e1e6da}
+.freq th{font-weight:650;font-size:.7rem;color:var(--sub)}
+.freq .pct{font-variant-numeric:tabular-nums;text-align:right}
+.freq td.pct{width:18%;background:linear-gradient(to right,#e7efce var(--value,0%),transparent var(--value,0%));font-weight:650;white-space:nowrap}
+.freq .counts{font-family:var(--mono);color:var(--sub);font-size:.72rem;white-space:nowrap}
+.variantcard .vnote{font-size:.76rem;margin-top:10px}
+.halfhead{margin:0 0 13px}
+.diseasebox,.factbox{padding:20px 22px}
+.diseasebox{background:#f6eee4;border-color:#dfcdb9}
+.diseasebox .smallcap{color:var(--rust)}
+.diseasebox h3{margin:6px 0}
+.diseasebox .evid{margin-top:9px;font-size:.81rem;color:#614e40}
+.facts{list-style:none;padding:0;margin:0}
+.facts li+li{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.footer{border-top:1px solid var(--line);padding-block:22px 38px}
+.guide{padding:0;border-radius:15px;border:1px solid var(--line);background:var(--white)}
+.guide summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 18px;font-size:.96rem;font-weight:670;cursor:pointer}
+.guide summary::-webkit-details-marker{display:none}
+.guide summary::after{content:"+";font:1.4rem/1 var(--mono);color:var(--sub)}
+.guide[open] summary::after{content:"−"}
+.guidebody{padding:0 18px 10px}
+.grow{display:grid;grid-template-columns:minmax(120px,.55fr) 1.7fr;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:.83rem}
+.grow b{font-weight:650}
+.grow p{color:var(--sub)}
+.footrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;color:var(--sub);font-size:.72rem}
+@media(max-width:910px){.top nav{gap:13px}.hero{grid-template-columns:.85fr 1.15fr;gap:23px}.split{grid-template-columns:1fr 1.1fr;gap:17px}.mapseg button{padding:5px 8px}}
+@media(max-width:740px){.top nav{display:none}.hero,.split{grid-template-columns:1fr}.hero{padding-top:29px}.split{gap:27px}.subgrid{grid-template-columns:1fr}.symbol{font-size:clamp(4rem,17vw,6.1rem)}.maphead{flex-wrap:nowrap;align-items:center}.summary{max-width:68ch}}
+@media(max-width:440px){.reaction{grid-template-columns:1fr auto 1fr;gap:8px;padding-block:19px}.arrowline{width:35px}.arrowblock b{font-size:.58rem;padding:3px 6px}.molecule small{font-size:.59rem}.molecule strong{font-size:1.45rem}.topin{min-height:58px;gap:7px}.download{padding:6px 10px}.map{padding:18px}.variantcard,.cellbox,.diseasebox,.factbox{padding:15px}.grow{grid-template-columns:1fr;gap:3px}.scale{font-size:.57rem}.section{padding-block:24px}.mapfacts{column-gap:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.top nav,.download,.mapseg,.picker,.skip{display:none}.hero,.split,.subgrid{display:block}.map,.variantcard,.diseasebox,.factbox{margin:14px 0}.map{background:white;color:black;border:1px solid gray}.map .smallcap,.mapcaption,.scale,.map .sources a,.mapfacts dt,.mapfacts dd{color:#263d30}.footer{padding-bottom:2px}section,article,figure{break-inside:avoid}.guidebody{display:block}}
+.reviewdate{font:.7rem/1.4 var(--mono);color:var(--sub);margin-top:9px}
+.evidence-line{margin-top:13px;font-size:.88rem;color:#314f3c}
+.variantmark{position:absolute;top:43px;width:3px;height:25px;background:#ffa86c;z-index:2;transform:translateX(-50%)}
+.variantmark:after{content:"";position:absolute;bottom:0;width:7px;height:7px;left:-2px;background:#ffa86c;transform:rotate(45deg)}
+.variant-detail{border-top:1px solid #d6beaa;padding-top:12px;margin-top:13px}
+.variant-detail h4{margin:4px 0 5px;font:.87rem/1.4 var(--mono);overflow-wrap:anywhere}
+#count-method{margin-top:8px;color:var(--sub);font-size:.75rem}
+#count-method summary{cursor:pointer}
+#count-method p{font-size:.75rem;margin-top:4px}
+</style>
+</head>
+<body>
+<a class="skip" href="#gene">Skip to gene profile</a>
+<header class="top"><div class="shell topin">
+<a class="brand" href="#gene"><span class="brand-mark" aria-hidden="true"><i></i></span>Human Genome Atlas</a>
+<nav aria-label="Explore this profile"><a href="#location">Location</a><a href="#function">Function</a><a href="#expression">Cell activity</a><a href="#variation">Alleles</a><a href="#health">Health</a></nav>
+<button class="download" type="button" id="export">Export gene data ↓</button>
+</div></header>
+<main class="shell" id="gene">
+<section class="hero" aria-labelledby="gene-symbol">
+<div>
+<div class="crumb"><span class="dot" aria-hidden="true"></span><span id="crumb"></span></div>
+<h1 id="gene-symbol" class="symbol"></h1>
+<p id="fullname" class="fullname"></p><p id="summary" class="summary"></p>
+<div id="ids" class="ids"></div><div id="intro-refs"></div><p id="review-top" class="reviewdate"></p>
+</div>
+<figure id="location" class="map" aria-labelledby="map-title">
+<div class="maphead"><div><div class="smallcap">Genome location</div><h2 id="map-title" class="maptitle"></h2></div>
+<div class="mapseg" role="group" aria-label="Map scale"><button type="button" data-zoom="chr" aria-pressed="true">Full length</button><button type="button" data-zoom="gene" aria-pressed="false">Gene zoom</button></div></div>
+<div class="mapgraph"><div class="maptracks" aria-hidden="true"><div class="track"></div><div id="span" class="span"></div><div id="variantmark" class="variantmark" hidden></div><div id="pin" class="pin"><span id="pinlabel"></span></div></div><div class="scale" id="scale"></div><p class="mapcaption" id="mapcaption" aria-live="polite"></p></div>
+<dl id="mapfacts" class="mapfacts"></dl><div id="locus-refs"></div>
+</figure>
+</section>
+<section class="section" id="function" aria-labelledby="function-h"><div class="secthead"><h2 id="function-h">What the gene does</h2></div>
+<figure id="reaction-figure" class="reactioncard">
+<div class="reaction"><div class="molecule"><small>Starting molecule</small><strong id="react-substrate"></strong></div><div class="arrowblock" aria-hidden="true"><b id="react-enzyme"></b><i class="arrowline"></i></div><div class="molecule"><small>Products</small><strong id="react-product"></strong></div></div>
+<figcaption class="rnote" id="react-note"></figcaption>
+</figure><p id="function-evidence" class="evidence-line"></p><div id="function-refs"></div><div class="relgrid" id="relationships"></div></section>
+<div class="section split">
+<section id="expression" aria-labelledby="expression-h"><div class="secthead"><h2 id="expression-h">Where it is active</h2></div>
+<div id="picker" class="picker" role="group" aria-label="Choose a tissue or cell type"></div>
+<article class="cellbox" id="cell" aria-live="polite"></article></section>
+<section id="variation" aria-labelledby="variation-h"><div class="secthead"><h2 id="variation-h">Alleles in people</h2></div>
+<article id="variant" class="variantcard"></article></section></div>
+<div class="section subgrid"><section id="health" aria-labelledby="health-h"><div class="halfhead"><h2 id="health-h">Disease evidence</h2></div><article id="disease" class="diseasebox"></article></section>
+<section aria-labelledby="fact-h"><div class="halfhead"><h2 id="fact-h">Research notes</h2></div><div class="factbox"><ul id="facts" class="facts"></ul></div></section></div>
+</main>
+<footer class="shell footer"><details class="guide" id="guide"><summary>Field guide &amp; data sources</summary><div id="guidebody" class="guidebody"></div></details>
+<div class="footrow"><span id="review"></span><a href="#gene">Back to gene ↑</a></div></footer>
+<noscript><p>This interactive atlas needs JavaScript enabled to read its embedded gene data.</p></noscript>
+<script id="atlas-data" type="application/json">__ATLAS_JSON__</script>
+<script>
+'use strict';
+
+const data = JSON.parse(document.getElementById('atlas-data').textContent);
+const gene = data.gene;
+const byId = id => document.getElementById(id);
+const numbers = new Intl.NumberFormat('en-US');
+const format = value => numbers.format(value);
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined && text !== null) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function sources(refs) {
+  const box = element('div', null, 'sources');
+  const ids = Array.isArray(refs) ? refs : (refs ? [refs] : []);
+  for (const id of ids) {
+    const source = typeof id === 'object' ? id : data.sources[id];
+    if (!source || !/^https?:\/\//.test(source.url || '')) continue;
+    const a = element('a', source.name || 'Source');
+    a.href = source.url;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    box.append(a);
+  }
+  if (box.childElementCount) box.prepend(element('span', 'Sources', 'source-label'));
+  return box;
+}
+
+function mapFact(label, value) {
+  const entry = element('div');
+  entry.append(element('dt', label), element('dd', value));
+  byId('mapfacts').append(entry);
+}
+
+function formatScale(coordinate, chromosomeScale) {
+  if (!chromosomeScale) return format(coordinate) + ' bp';
+  if (coordinate === 1) return '1 bp';
+  return (coordinate / 1e6).toLocaleString('en-US', {maximumFractionDigits: 1}) + ' Mb';
+}
+
+function showMap(mode) {
+  const chromosomeScale = mode === 'chr';
+  const padding = 50000;
+  const start = chromosomeScale ? 1 : Math.max(1, gene.start - padding);
+  const end = chromosomeScale ? gene.chrLength : Math.min(gene.chrLength, gene.end + padding);
+  const extent = end - start + 1;
+  const percent = position => 100 * (position - start) / extent + '%';
+  byId('span').style.left = percent(gene.start);
+  byId('span').style.width = (gene.end - gene.start + 1) / extent * 100 + '%';
+  byId('pin').style.left = percent((gene.start + gene.end) / 2);
+
+  const ticks = [start, Math.round((start + end) / 2), end];
+  byId('scale').replaceChildren(...ticks.map(n => element('span', formatScale(n, chromosomeScale))));
+  const variant = data.variant;
+  const showVariant = !chromosomeScale && Number.isFinite(variant?.position)
+    && variant.position >= start && variant.position <= end;
+  byId('variantmark').hidden = !showVariant;
+  let caption = chromosomeScale
+    ? 'The marker locates the gene along the full chromosome. Zoom in to see its span.'
+    : 'The highlighted interval shows the gene span. Coordinates include both ends.';
+  if (showVariant) {
+    byId('variantmark').style.left = percent(variant.position);
+    caption += ' The orange tick marks ' + variant.id + ' at ' + format(variant.position) + ' bp.';
+  }
+  byId('mapcaption').textContent = caption;
+  for (const button of document.querySelectorAll('[data-zoom]')) {
+    button.setAttribute('aria-pressed', String(button.dataset.zoom === mode));
+  }
+}
+
+function renderGene() {
+  document.title = gene.symbol + ' · Human Genome Atlas';
+  byId('crumb').textContent = 'Chromosome ' + gene.chromosome + ' / ' + gene.band;
+  byId('gene-symbol').textContent = gene.symbol;
+  byId('fullname').textContent = gene.name;
+  byId('summary').textContent = gene.summary;
+  byId('review-top').textContent = 'Evidence reviewed ' + data.reviewed;
+  const identifiers = [['NCBI Gene', gene.geneId], ['UniProt', gene.uniprot]];
+  for (const [name, value] of identifiers) {
+    if (!value) continue;
+    const id = element('span', name + ' ');
+    id.append(element('b', value));
+    byId('ids').append(id);
+  }
+  byId('intro-refs').append(sources(data.functionRefs));
+  byId('map-title').textContent = 'Chromosome ' + gene.chromosome;
+  byId('pinlabel').textContent = gene.symbol;
+  const strands = {'+': 'Forward (+)', '−': 'Reverse (−)', '-': 'Reverse (−)'};
+  mapFact('Gene interval (bp)', format(gene.start) + '–' + format(gene.end));
+  mapFact('Strand', strands[gene.strand] || gene.strand);
+  mapFact('Reference assembly', gene.assembly);
+  mapFact('Gene span', format(gene.end - gene.start + 1) + ' bp');
+  byId('locus-refs').append(sources(data.locusRefs));
+  for (const button of document.querySelectorAll('[data-zoom]')) {
+    button.addEventListener('click', () => showMap(button.dataset.zoom));
+  }
+  showMap('chr');
+}
+
+function renderFunction() {
+  const reaction = data.reaction;
+  const figure = byId('reaction-figure');
+  if (!reaction) {
+    figure.hidden = true;
+  } else {
+    if (reaction.accessibleName) figure.setAttribute('aria-label', reaction.accessibleName);
+    byId('react-substrate').textContent = reaction.substrate;
+    byId('react-enzyme').textContent = reaction.enzyme;
+    byId('react-product').textContent = reaction.product;
+    if (reaction.byproduct) {
+      const extra = String(reaction.byproduct).replace(/^\s*\+\s*/, '');
+      byId('react-product').append(element('em', ' + ' + extra));
+    }
+    byId('react-note').textContent = reaction.explanation;
+  }
+  const evidence = data.functionEvidence;
+  const text = typeof evidence === 'string' ? evidence : evidence?.text;
+  if (text) {
+    const p = byId('function-evidence');
+    p.append(element('strong', (evidence.label || 'Evidence') + ' · '), document.createTextNode(text));
+  }
+  byId('function-refs').append(sources(evidence?.refs || data.functionRefs));
+  for (const relation of data.relationships || []) {
+    const card = element('article', null, 'relcard');
+    card.append(element('div', relation.kind, 'smallcap'), element('h3', relation.title),
+      element('p', relation.detail), sources(relation.refs));
+    byId('relationships').append(card);
+  }
+}
+
+function showCell(index) {
+  const cell = data.cells[index];
+  byId('cell').replaceChildren(element('div', cell.status, 'smallcap'), element('h3', cell.name),
+    element('p', cell.detail), element('span', cell.measurement, 'method'), sources(cell.refs));
+  byId('picker').querySelectorAll('button').forEach((button, i) => {
+    button.setAttribute('aria-pressed', String(i === index));
+  });
+}
+
+function renderCells() {
+  (data.cells || []).forEach((cell, index) => {
+    const button = element('button', cell.name);
+    button.type = 'button';
+    button.addEventListener('click', () => showCell(index));
+    byId('picker').append(button);
+  });
+  if (data.cells?.length) showCell(0);
+}
+
+function frequencyTable(variant) {
+  const table = element('table', null, 'freq');
+  const head = table.createTHead().insertRow();
+  for (const label of ['Sample group', 'Copies / called', variant.allele + ' frequency']) {
+    const th = element('th', label);
+    th.scope = 'col';
+    head.append(th);
+  }
+  const body = table.createTBody();
+  for (const group of variant.groups) {
+    const row = body.insertRow();
+    const label = element('th', group.name);
+    label.scope = 'row';
+    row.append(label);
+    const {ac, an} = group;
+    const valid = Number.isFinite(ac) && Number.isFinite(an) && an > 0 && ac >= 0 && ac <= an;
+    const count = valid ? format(ac) + ' / ' + format(an) : 'Unavailable';
+    row.append(element('td', count, 'counts'));
+    const pct = valid ? ac / an * 100 : null;
+    const result = valid ? pct.toLocaleString('en-US', {maximumSignificantDigits: 3}) + '%' : '—';
+    const cell = element('td', result, 'pct');
+    if (valid) cell.style.setProperty('--value', pct + '%');
+    row.append(cell);
+  }
+  return table;
+}
+
+function renderVariant() {
+  const variant = data.variant;
+  if (!variant) {
+    byId('variant').append(element('p', 'A population frequency example has yet to be curated.'));
+    return;
+  }
+  const panel = byId('variant');
+  const alleles = Array.isArray(variant.alleles) ? variant.alleles.join(' / ') : variant.alleles;
+  panel.append(element('div', variant.id, 'varid'), element('div', alleles, 'varmeta'),
+    element('p', variant.description), element('p', variant.cohort, 'cohort'));
+  if (variant.groups?.length) panel.append(frequencyTable(variant));
+  panel.append(element('p', variant.note, 'vnote'));
+  if (variant.countMethod) {
+    const details = element('details');
+    details.id = 'count-method';
+    details.append(element('summary', 'How the counts were obtained'), element('p', variant.countMethod));
+    panel.append(details);
+  }
+  panel.append(sources(variant.refs));
+}
+
+function renderHealth() {
+  const disease = data.disease;
+  const panel = byId('disease');
+  if (disease) {
+    panel.append(element('div', 'Gene–disease relationship', 'smallcap'), element('h3', disease.name),
+      element('p', disease.details), element('p', disease.evidence, 'evid'), sources(disease.refs));
+  } else {
+    panel.append(element('p', 'A gene–disease finding has yet to be curated.'));
+  }
+  const variant = disease?.clinicalVariant;
+  if (variant) {
+    const group = element('div', null, 'variant-detail');
+    group.append(element('div', 'Clinical variant example', 'smallcap'));
+    if (typeof variant === 'string') {
+      group.append(element('p', variant));
+    } else {
+      const label = variant.label || [variant.hgvs, variant.protein].filter(Boolean).join(' · ');
+      const status = variant.reviewStatus || variant.review;
+      group.append(element('h4', label));
+      if (variant.description || variant.details) group.append(element('p', variant.description || variant.details));
+      group.append(element('p', [variant.classification, status].filter(Boolean).join(' · '), 'evid'), sources(variant.refs));
+    }
+    panel.append(group);
+  }
+  for (const fact of data.facts || []) {
+    const item = element('li');
+    item.append(element('p', fact.text), sources(fact.refs));
+    byId('facts').append(item);
+  }
+}
+
+function renderGuide() {
+  for (const guide of data.guides || []) {
+    const row = element('div', null, 'grow');
+    const details = element('div');
+    details.append(element('p', guide.description), sources(guide.source));
+    row.append(element('b', guide.label), details);
+    byId('guidebody').append(row);
+  }
+  byId('review').textContent = 'Human Genome Atlas · ' + gene.symbol;
+}
+
+function exportRecord() {
+  const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'}));
+  const link = element('a');
+  link.href = url;
+  link.download = gene.symbol + '-atlas-record.json';
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+
+renderGene();
+renderFunction();
+renderCells();
+renderVariant();
+renderHealth();
+renderGuide();
+byId('export').addEventListener('click', exportRecord);
+</script>
+</body>
+</html>

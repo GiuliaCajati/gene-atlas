@@ -1,0 +1,395 @@
+{
+  "1": {
+    "summary": "A stretch of chromosome 1 contains genes that work together to build the skin’s outer barrier. Elsewhere on the chromosome, NGF helps nerve cells that sense pain grow and survive.",
+    "sources": [
+      {
+        "label": "The skin barrier gene cluster",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22201818/"
+      },
+      {
+        "label": "MedlinePlus · NGF",
+        "url": "https://medlineplus.gov/genetics/gene/ngf/"
+      }
+    ]
+  },
+  "2": {
+    "summary": "Chromosome 2 is the second-largest human chromosome. It formed when two chromosomes in a human ancestor fused end to end. TTN helps muscles stretch, SCN2A helps nerve cells send electrical signals, and STAT1 helps the immune system respond to infection.",
+    "sources": [
+      {
+        "label": "MedlinePlus · chromosome 2",
+        "url": "https://medlineplus.gov/genetics/chromosome/2/"
+      },
+      {
+        "label": "Evidence of ancestral chromosome fusion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1924367/"
+      },
+      {
+        "label": "MedlinePlus · TTN",
+        "url": "https://medlineplus.gov/genetics/gene/ttn/"
+      },
+      {
+        "label": "MedlinePlus · SCN2A",
+        "url": "https://medlineplus.gov/genetics/gene/scn2a/"
+      },
+      {
+        "label": "MedlinePlus · STAT1",
+        "url": "https://medlineplus.gov/genetics/gene/stat1/"
+      }
+    ]
+  },
+  "3": {
+    "summary": "A cluster of genes on chromosome 3 helps white blood cells follow chemical signals toward inflamed tissue. Elsewhere on this chromosome, RHO makes the light sensor your eyes use to see in dim light.",
+    "sources": [
+      {
+        "label": "NIH · CCR2",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/gene/729230"
+      },
+      {
+        "label": "How white blood cells follow signals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7370109/"
+      },
+      {
+        "label": "MedlinePlus · RHO",
+        "url": "https://medlineplus.gov/genetics/gene/rho/"
+      }
+    ]
+  },
+  "4": {
+    "summary": "One stretch of chromosome 4 carries a family of genes for enzymes that start breaking down alcohol. Elsewhere on the chromosome, FGFR3 helps regulate how bones grow.",
+    "sources": [
+      {
+        "label": "Alcohol-processing genes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3756590/"
+      },
+      {
+        "label": "MedlinePlus · FGFR3",
+        "url": "https://medlineplus.gov/genetics/gene/fgfr3/"
+      }
+    ]
+  },
+  "5": {
+    "summary": "Chromosome 5 has a stretch of DNA that was copied long ago. Its nearly identical genes SMN1 and SMN2 make a protein needed by the nerves that tell muscles to move. SMN1 usually supplies most of it.",
+    "sources": [
+      {
+        "label": "How the SMN genes arose",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11354640/"
+      },
+      {
+        "label": "MedlinePlus · SMN function",
+        "url": "https://medlineplus.gov/genetics/condition/spinal-muscular-atrophy/"
+      }
+    ]
+  },
+  "6": {
+    "summary": "Chromosome 6 carries the HLA region. Genes here help cells display bits of protein so immune cells can spot an infection. Another gene on this chromosome, HFE, helps control how much iron you absorb from food.",
+    "sources": [
+      {
+        "label": "HLA region and immune recognition",
+        "url": "https://www.merckmanuals.com/professional/immunology-allergic-disorders/biology-of-the-immune-system/human-leukocyte-antigen-hla-system"
+      },
+      {
+        "label": "MedlinePlus · HFE",
+        "url": "https://medlineplus.gov/genetics/gene/hfe/"
+      }
+    ]
+  },
+  "7": {
+    "summary": "The HOXA genes sit side by side on chromosome 7 and help shape the developing body. One, HOXA13, helps form hands and feet. Elsewhere on the chromosome, CFTR helps keep mucus in the lungs moist.",
+    "sources": [
+      {
+        "label": "NIH · HOXA gene cluster",
+        "url": "https://www.ncbi.nlm.nih.gov/gene/3209/"
+      },
+      {
+        "label": "MedlinePlus · HOXA13",
+        "url": "https://medlineplus.gov/genetics/gene/hoxa13/"
+      },
+      {
+        "label": "MedlinePlus · CFTR",
+        "url": "https://medlineplus.gov/genetics/gene/cftr/"
+      }
+    ]
+  },
+  "8": {
+    "summary": "People can inherit different numbers of copies of a stretch of chromosome 8. It carries instructions for defensins, small proteins that fight microbes. Another gene here, LPL, helps tissues use fat from the bloodstream.",
+    "sources": [
+      {
+        "label": "Variation in the defensin region",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12916016/"
+      },
+      {
+        "label": "MedlinePlus · LPL",
+        "url": "https://medlineplus.gov/genetics/gene/lpl/"
+      }
+    ]
+  },
+  "9": {
+    "summary": "Chromosome 9 carries a group of genes for interferons, chemical signals that alert cells to viruses. Elsewhere on the chromosome, ABO helps determine which blood group markers appear on your red blood cells.",
+    "sources": [
+      {
+        "label": "NIH · Interferon gene cluster",
+        "url": "https://www.ncbi.nlm.nih.gov/gtr/genes/3439/"
+      },
+      {
+        "label": "NIH · ABO blood groups",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK2267/"
+      }
+    ]
+  },
+  "10": {
+    "summary": "Two genes on chromosome 10 sit one inside the other and help nerves send messages. CHAT makes the enzyme that produces acetylcholine. The SLC18A3 protein packs this messenger into tiny sacs for release.",
+    "sources": [
+      {
+        "label": "The nested genes",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7616258/"
+      },
+      {
+        "label": "The chromosome 10 nerve-signaling region",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9789842/"
+      },
+      {
+        "label": "NIH · Acetylcholine transporter",
+        "url": "https://www.ncbi.nlm.nih.gov/gtr/genes/6572/"
+      }
+    ]
+  },
+  "11": {
+    "summary": "A cluster of genes on chromosome 11 makes parts of the oxygen-carrying protein hemoglobin. Developing red blood cells switch which genes they use around birth. Pancreatic cells use another gene here, INS, to make insulin.",
+    "sources": [
+      {
+        "label": "Beta-globin gene switching",
+        "url": "https://academic.oup.com/gbe/article/5/3/559/583731"
+      },
+      {
+        "label": "MedlinePlus · HBB",
+        "url": "https://medlineplus.gov/genetics/gene/hbb/"
+      },
+      {
+        "label": "MedlinePlus · INS",
+        "url": "https://medlineplus.gov/genetics/gene/ins/"
+      }
+    ]
+  },
+  "12": {
+    "summary": "Chromosome 12 has a cluster of keratin genes. Their proteins help give skin and hair strength. Elsewhere on the chromosome, PAH helps turn phenylalanine from food into tyrosine, an amino acid used to make brain messengers.",
+    "sources": [
+      {
+        "label": "Skin keratins",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4902878/"
+      },
+      {
+        "label": "MedlinePlus · PAH",
+        "url": "https://medlineplus.gov/genetics/gene/pah/"
+      }
+    ]
+  },
+  "13": {
+    "summary": "The short arm of chromosome 13 carries repeated genes for ribosomal RNA. GRCh38 has gaps in this region, so the map cannot show every copy. On the long arm, BRCA2 helps repair DNA and ATP7B helps the liver clear excess copper.",
+    "sources": [
+      {
+        "label": "Ribosomal RNA gene clusters",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8997349/"
+      },
+      {
+        "label": "MedlinePlus · BRCA2",
+        "url": "https://medlineplus.gov/genetics/gene/brca2/"
+      },
+      {
+        "label": "MedlinePlus · ATP7B",
+        "url": "https://medlineplus.gov/genetics/gene/atp7b/"
+      },
+      {
+        "label": "Complete reference reveals ribosomal DNA arrays",
+        "url": "https://doi.org/10.1126/science.abj6987"
+      }
+    ]
+  },
+  "14": {
+    "summary": "Immune cells can rearrange DNA segments on chromosome 14 to make part of an antibody. Different combinations help antibodies recognize different targets. Elsewhere on this chromosome, TSHR helps the thyroid respond to signals to make hormones.",
+    "sources": [
+      {
+        "label": "Antibody gene segments",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8234759/"
+      },
+      {
+        "label": "MedlinePlus · TSHR",
+        "url": "https://medlineplus.gov/genetics/gene/tshr/"
+      }
+    ]
+  },
+  "15": {
+    "summary": "Chromosome 15 has a region where some genes are active only on the copy inherited from a particular parent. Another feature here is a DNA switch inside HERC2 that helps control OCA2, influencing how much pigment the iris makes.",
+    "sources": [
+      {
+        "label": "MedlinePlus · Chromosome 15",
+        "url": "https://medlineplus.gov/genetics/chromosome/15/"
+      },
+      {
+        "label": "MedlinePlus · Eye color",
+        "url": "https://medlineplus.gov/genetics/understanding/traits/eyecolor/"
+      }
+    ]
+  },
+  "16": {
+    "summary": "Two nearly identical neighbors on chromosome 16, HBA1 and HBA2, make the same part of hemoglobin, which carries oxygen in red blood cells. Another gene, MC1R, helps pigment cells choose which type of melanin to make.",
+    "sources": [
+      {
+        "label": "MedlinePlus · HBA1",
+        "url": "https://medlineplus.gov/genetics/gene/hba1/"
+      },
+      {
+        "label": "MedlinePlus · MC1R",
+        "url": "https://medlineplus.gov/genetics/gene/mc1r/"
+      }
+    ]
+  },
+  "17": {
+    "summary": "Chromosome 17 packs many protein-coding genes into a relatively short stretch of DNA. Among the genes that handle DNA damage, BRCA1 helps mend broken DNA, while TP53 can stop a damaged cell from dividing.",
+    "sources": [
+      {
+        "label": "Chromosome 17 sequence study",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610434/"
+      },
+      {
+        "label": "MedlinePlus · BRCA1",
+        "url": "https://medlineplus.gov/genetics/gene/brca1/"
+      },
+      {
+        "label": "MedlinePlus · TP53",
+        "url": "https://medlineplus.gov/genetics/gene/tp53/"
+      }
+    ]
+  },
+  "18": {
+    "summary": "Chromosome 18 has relatively few protein-coding genes for its size. Among them, MBP makes part of the insulating layer around nerve fibers, and TTR makes a protein that carries thyroid hormone in the blood.",
+    "sources": [
+      {
+        "label": "Chromosome 18 sequence study",
+        "url": "https://www.nature.com/articles/nature03983"
+      },
+      {
+        "label": "NIH · MBP",
+        "url": "https://www.ncbi.nlm.nih.gov/gtr/genes/4155/"
+      },
+      {
+        "label": "MedlinePlus · TTR",
+        "url": "https://medlineplus.gov/genetics/gene/ttr/"
+      }
+    ]
+  },
+  "19": {
+    "summary": "Chromosome 19 packs an unusually large number of genes into a short stretch of DNA. Several are involved in cholesterol transport. APOE helps carry it through the blood, and LDLR helps cells take up cholesterol-carrying particles.",
+    "sources": [
+      {
+        "label": "Chromosome 19 sequencing study",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15057824/"
+      },
+      {
+        "label": "MedlinePlus · APOE",
+        "url": "https://medlineplus.gov/genetics/gene/apoe/"
+      },
+      {
+        "label": "MedlinePlus · LDLR",
+        "url": "https://medlineplus.gov/genetics/gene/ldlr/"
+      }
+    ]
+  },
+  "20": {
+    "summary": "Two neighboring genes on chromosome 20 make hormones with different destinations. AVP makes vasopressin, which tells the kidneys to save water. OXT makes oxytocin, which helps the uterus contract during labor.",
+    "sources": [
+      {
+        "label": "Endotext · Vasopressin and oxytocin",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/"
+      },
+      {
+        "label": "MedlinePlus · AVP",
+        "url": "https://medlineplus.gov/genetics/gene/avp/"
+      },
+      {
+        "label": "NCBI Gene · OXT",
+        "url": "https://www.ncbi.nlm.nih.gov/gene/5020"
+      }
+    ]
+  },
+  "21": {
+    "summary": "An extra copy of chromosome 21 causes most cases of Down syndrome. Among its genes, RUNX1 helps blood cells develop, and SOD1 helps cells break down a potentially harmful form of oxygen.",
+    "sources": [
+      {
+        "label": "MedlinePlus · chromosome 21",
+        "url": "https://medlineplus.gov/genetics/chromosome/21/"
+      },
+      {
+        "label": "MedlinePlus · SOD1",
+        "url": "https://medlineplus.gov/genetics/gene/sod1/"
+      },
+      {
+        "label": "MedlinePlus · RUNX1",
+        "url": "https://medlineplus.gov/genetics/gene/runx1/"
+      }
+    ]
+  },
+  "22": {
+    "summary": "A small region of chromosome 22 called 22q11.2 contains genes with strikingly different jobs. TBX1 helps shape the face and major arteries near the heart. COMT helps break down dopamine, a chemical messenger in the brain.",
+    "sources": [
+      {
+        "label": "MedlinePlus · The 22q11.2 region",
+        "url": "https://medlineplus.gov/genetics/condition/22q112-deletion-syndrome/"
+      },
+      {
+        "label": "MedlinePlus · TBX1",
+        "url": "https://medlineplus.gov/genetics/gene/tbx1/"
+      },
+      {
+        "label": "MedlinePlus · COMT",
+        "url": "https://medlineplus.gov/genetics/gene/comt/"
+      }
+    ]
+  },
+  "X": {
+    "summary": "Early in development, each cell with two X chromosomes usually switches off most genes on one X. Different cells can keep different copies active. Some genes on X help the eye distinguish red from green.",
+    "sources": [
+      {
+        "label": "MedlinePlus · X chromosome",
+        "url": "https://medlineplus.gov/genetics/chromosome/x/"
+      },
+      {
+        "label": "GTEx study · X inactivation across tissues",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5685192/"
+      },
+      {
+        "label": "MedlinePlus · Genes for color vision",
+        "url": "https://medlineplus.gov/genetics/condition/color-vision-deficiency/"
+      }
+    ]
+  },
+  "Y": {
+    "summary": "Long stretches of repeated DNA made the Y chromosome particularly hard to read. It carries SRY, which usually starts the development of testes in an embryo, and groups of genes that help the testes produce sperm.",
+    "sources": [
+      {
+        "label": "NHGRI · Reading the Y chromosome",
+        "url": "https://www.genome.gov/news/news-release/researchers-assemble-the-first-complete-sequence-of-a-human-y-chromosome"
+      },
+      {
+        "label": "MedlinePlus · SRY",
+        "url": "https://medlineplus.gov/genetics/gene/sry/"
+      },
+      {
+        "label": "MedlinePlus · Y genes and sperm production",
+        "url": "https://medlineplus.gov/genetics/condition/y-chromosome-infertility/"
+      }
+    ]
+  },
+  "MT": {
+    "summary": "Mitochondria carry their own small circle of DNA, usually inherited from the mother. It encodes proteins that help make ATP, a molecule cells use to power their work, and RNA molecules that help mitochondria build those proteins.",
+    "sources": [
+      {
+        "label": "NHGRI · Mitochondrial DNA",
+        "url": "https://www.genome.gov/genetics-glossary/Mitochondrial-DNA"
+      },
+      {
+        "label": "MedlinePlus · Mitochondrial genes",
+        "url": "https://medlineplus.gov/genetics/chromosome/mitochondrial-dna/"
+      }
+    ]
+  }
+}

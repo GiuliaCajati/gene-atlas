@@ -1,0 +1,2836 @@
+{
+  "groups": [
+    {
+      "id": "brain-signals",
+      "title": "How neurons send messages",
+      "proteins": [
+        {
+          "id": "ENSG00000180176",
+          "symbol": "TH",
+          "name": "Tyrosine hydroxylase",
+          "role": "Changes the amino acid tyrosine into L-DOPA. Cells can then turn L-DOPA into dopamine.",
+          "url": "https://medlineplus.gov/genetics/gene/th/",
+          "accession": "P07101"
+        },
+        {
+          "id": "ENSG00000132437",
+          "symbol": "DDC",
+          "name": "DOPA decarboxylase",
+          "role": "Finishes making dopamine from L-DOPA or serotonin from 5-HTP, depending on which ingredient the cell supplies.",
+          "url": "https://medlineplus.gov/genetics/gene/ddc/",
+          "accession": "P20711"
+        },
+        {
+          "id": "ENSG00000142319",
+          "symbol": "SLC6A3",
+          "name": "Dopamine transporter",
+          "role": "Carries dopamine from the gap between neurons back into the cell that released it, helping end the signal.",
+          "url": "https://medlineplus.gov/genetics/gene/slc6a3/",
+          "accession": "Q01959"
+        },
+        {
+          "id": "ENSG00000128683",
+          "symbol": "GAD1",
+          "name": "Glutamate decarboxylase (GAD67)",
+          "role": "Turns glutamate into GABA. In most mature brain circuits, GABA makes nearby neurons less likely to fire.",
+          "url": "https://www.uniprot.org/uniprotkb/Q99259/entry",
+          "accession": "Q99259"
+        },
+        {
+          "id": "ENSG00000022355",
+          "symbol": "GABRA1",
+          "name": "GABA-A receptor α1 subunit",
+          "role": "Helps form a channel that opens when GABA binds. In most mature neurons, opening it makes firing less likely.",
+          "url": "https://medlineplus.gov/genetics/gene/gabra1/",
+          "accession": "P14867"
+        },
+        {
+          "id": "ENSG00000157103",
+          "symbol": "SLC6A1",
+          "name": "GABA transporter 1 (GAT-1)",
+          "role": "Moves GABA out of the space between cells, which helps limit how long its message lasts.",
+          "url": "https://www.uniprot.org/uniprotkb/P30531/entry",
+          "accession": "P30531"
+        },
+        {
+          "id": "ENSG00000139287",
+          "symbol": "TPH2",
+          "name": "Tryptophan hydroxylase 2",
+          "role": "Changes tryptophan into 5-HTP, the ingredient nerve cells use for the last step in making serotonin.",
+          "url": "https://www.uniprot.org/uniprotkb/Q8IWU9/entry",
+          "accession": "Q8IWU9"
+        },
+        {
+          "id": "ENSG00000108576",
+          "symbol": "SLC6A4",
+          "name": "Serotonin transporter (SERT)",
+          "role": "Returns released serotonin to a cell, reducing the amount available to signal between cells.",
+          "url": "https://www.uniprot.org/uniprotkb/P31645/entry",
+          "accession": "P31645"
+        },
+        {
+          "id": "ENSG00000104888",
+          "symbol": "SLC17A7",
+          "name": "Vesicular glutamate transporter 1",
+          "role": "Loads glutamate into tiny sacs inside a nerve ending so it is ready to release when a signal arrives.",
+          "url": "https://www.uniprot.org/uniprotkb/Q9P2U7/entry",
+          "accession": "Q9P2U7"
+        },
+        {
+          "id": "ENSG00000176884",
+          "symbol": "GRIN1",
+          "name": "NMDA receptor subunit GluN1",
+          "role": "Forms part of an NMDA receptor. Calcium entering through this receptor can help change the strength of a connection.",
+          "url": "https://www.uniprot.org/uniprotkb/Q05586/entry",
+          "accession": "Q05586"
+        }
+      ],
+      "chooser": "Choose a chemical messenger",
+      "topics": [
+        {
+          "id": "dopamine",
+          "label": "Dopamine",
+          "summary": "Dopamine helps brain circuits control movement and learn which actions lead to rewards.",
+          "scope": "VMAT2 packs dopamine into tiny sacs before release. Dopamine receptors let other cells respond afterward.",
+          "cards": [
+            {
+              "symbol": "TH",
+              "job": "Start synthesis",
+              "role": "Changes the amino acid tyrosine into L-DOPA. Cells can then turn L-DOPA into dopamine."
+            },
+            {
+              "symbol": "DDC",
+              "job": "Finish synthesis",
+              "role": "Turns L-DOPA into dopamine, finishing the two-step route from tyrosine."
+            },
+            {
+              "symbol": "SLC6A3",
+              "job": "Take dopamine back up",
+              "role": "Carries dopamine from the gap between neurons back into the cell that released it, helping end the signal."
+            }
+          ],
+          "shown": "Two enzymes make dopamine from tyrosine. A transporter brings released dopamine back into the cell.",
+          "coverageNote": "Both steps for making dopamine from tyrosine are shown. Other proteins pack it for release and receive its message."
+        },
+        {
+          "id": "gaba",
+          "label": "GABA",
+          "summary": "In most mature brain circuits, GABA makes a receiving neuron less likely to fire. That helps keep one signal from exciting too many neighboring cells.",
+          "scope": "GAD65 is a second enzyme that makes GABA. Other proteins package it and move it to the release site.",
+          "cards": [
+            {
+              "symbol": "GAD1",
+              "job": "Make GABA",
+              "role": "Turns glutamate into GABA. In most mature brain circuits, GABA makes nearby neurons less likely to fire."
+            },
+            {
+              "symbol": "GABRA1",
+              "job": "Receive GABA",
+              "role": "Helps form a channel that opens when GABA binds. In most mature neurons, opening it makes firing less likely."
+            },
+            {
+              "symbol": "SLC6A1",
+              "job": "Clear GABA",
+              "role": "Moves GABA out of the space between cells, which helps limit how long its message lasts."
+            }
+          ],
+          "shown": "An enzyme makes GABA, one part of a receptor helps receive it, and a transporter clears it away.",
+          "coverageNote": "These are three jobs in GABA signaling. Another enzyme also makes GABA, and other proteins pack it for release."
+        },
+        {
+          "id": "serotonin",
+          "label": "Serotonin",
+          "summary": "Some brainstem neurons make serotonin and send it to other brain regions, where it helps regulate sleep and mood.",
+          "scope": "Other proteins store serotonin for release. Its receptors determine how each target cell responds.",
+          "cards": [
+            {
+              "symbol": "TPH2",
+              "job": "Start synthesis",
+              "role": "Changes tryptophan into 5-HTP, the ingredient nerve cells use for the last step in making serotonin."
+            },
+            {
+              "symbol": "DDC",
+              "job": "Finish synthesis",
+              "role": "Turns 5-HTP into serotonin, finishing the two-step route from tryptophan."
+            },
+            {
+              "symbol": "SLC6A4",
+              "job": "Take serotonin back up",
+              "role": "Returns released serotonin to a cell, reducing the amount available to signal between cells."
+            }
+          ],
+          "shown": "Two enzymes change tryptophan into serotonin. A transporter takes serotonin back up after release.",
+          "coverageNote": "Both steps for making serotonin from tryptophan are here. Other proteins store it and receive its signal."
+        },
+        {
+          "id": "glutamate",
+          "label": "Glutamate",
+          "summary": "Glutamate usually makes the next neuron more likely to fire. Some of its receptors also help a connection change strength with use.",
+          "scope": "Transporters in nearby cells remove glutamate after release, and additional receptors respond to it.",
+          "cards": [
+            {
+              "symbol": "SLC17A7",
+              "job": "Pack glutamate",
+              "role": "Loads glutamate into tiny sacs inside a nerve ending so it is ready to release when a signal arrives."
+            },
+            {
+              "symbol": "GRIN1",
+              "job": "Receive glutamate",
+              "role": "Forms part of an NMDA receptor. Calcium entering through this receptor can help change the strength of a connection."
+            }
+          ],
+          "shown": "One protein loads glutamate into release packets. Another is part of an NMDA receptor on the receiving cell.",
+          "coverageNote": "These examples cover packing and receiving glutamate. Other proteins make it and clear it away."
+        }
+      ],
+      "summary": "A neuron can release a chemical across a tiny gap. The receiving cell’s response depends on which chemical arrives and which receptor it carries.",
+      "shown": "Follow four messengers from production or packaging to their effects on the next cell.",
+      "scope": "Other proteins move the release packets to the cell surface and open them. Each messenger can act through several receptors.",
+      "coverageNote": "These examples cover four messengers. Other proteins release them or recognize them on the next cell."
+    },
+    {
+      "id": "nerves-heart",
+      "title": "How nerves adjust the heartbeat",
+      "proteins": [
+        {
+          "id": "ENSG00000070748",
+          "symbol": "CHAT",
+          "name": "Choline acetyltransferase",
+          "role": "Adds an acetyl group to choline to make acetylcholine, the signal used in the pathway that slows the heart.",
+          "url": "https://www.uniprot.org/uniprotkb/P28329/entry",
+          "accession": "P28329"
+        },
+        {
+          "id": "ENSG00000187714",
+          "symbol": "SLC18A3",
+          "name": "Vesicular acetylcholine transporter",
+          "role": "Loads acetylcholine into tiny sacs in a nerve ending so the messenger is ready for release.",
+          "url": "https://www.uniprot.org/uniprotkb/Q16572/entry",
+          "accession": "Q16572"
+        },
+        {
+          "id": "ENSG00000181072",
+          "symbol": "CHRM2",
+          "name": "M2 acetylcholine receptor",
+          "role": "Senses acetylcholine on heart pacemaker cells and starts a response that helps delay the next beat.",
+          "url": "https://doi.org/10.1093/cvr/cvaa068",
+          "accession": "P08172"
+        },
+        {
+          "id": "ENSG00000162989",
+          "symbol": "KCNJ3",
+          "name": "GIRK1 potassium channel subunit",
+          "role": "Forms part of a potassium channel. When the acetylcholine signal opens it, a pacemaker cell takes longer to fire again.",
+          "url": "https://doi.org/10.1093/cvr/cvaa068",
+          "accession": "P48549"
+        },
+        {
+          "id": "ENSG00000087085",
+          "symbol": "ACHE",
+          "name": "Acetylcholinesterase",
+          "role": "Breaks acetylcholine apart after release, limiting how long it can keep stimulating its receptor.",
+          "url": "https://www.uniprot.org/uniprotkb/P22303/entry",
+          "accession": "P22303"
+        },
+        {
+          "id": "ENSG00000138622",
+          "symbol": "HCN4",
+          "name": "HCN4 pacemaker channel",
+          "role": "Lets charged particles flow across a pacemaker cell’s membrane, helping it reach the voltage for the next beat.",
+          "url": "https://medlineplus.gov/genetics/gene/hcn4/",
+          "accession": "Q9Y3Q4"
+        },
+        {
+          "id": "ENSG00000183873",
+          "symbol": "SCN5A",
+          "name": "Cardiac sodium channel NaV1.5",
+          "role": "Lets sodium rush into working heart muscle cells, helping the electrical wave travel through the heart.",
+          "url": "https://www.uniprot.org/uniprotkb/Q14524/entry",
+          "accession": "Q14524"
+        },
+        {
+          "id": "ENSG00000198626",
+          "symbol": "RYR2",
+          "name": "Ryanodine receptor 2",
+          "role": "Opens a channel in the cell’s calcium store. The burst of calcium helps heart muscle start a squeeze.",
+          "url": "https://www.uniprot.org/uniprotkb/Q92736/entry",
+          "accession": "Q92736"
+        },
+        {
+          "id": "ENSG00000198523",
+          "symbol": "PLN",
+          "name": "Phospholamban",
+          "role": "Regulates the pump that moves calcium back into storage, helping set how quickly heart muscle relaxes.",
+          "url": "https://www.uniprot.org/uniprotkb/P26678/entry",
+          "accession": "P26678"
+        },
+        {
+          "id": "ENSG00000118194",
+          "symbol": "TNNT2",
+          "name": "Cardiac troponin T",
+          "role": "Holds the calcium-sensitive troponin switch against a muscle filament so a rise in calcium can start contraction.",
+          "url": "https://medlineplus.gov/genetics/gene/tnnt2/",
+          "accession": "P45379"
+        }
+      ],
+      "chooser": "Choose a signal or task",
+      "topics": [
+        {
+          "id": "acetylcholine",
+          "label": "Acetylcholine",
+          "summary": "When the vagus nerve signals the heart to slow down, nerve endings near the heart release acetylcholine. Pacemaker cells wait longer before the next beat.",
+          "scope": "Relay proteins connect the M2 receptor to the potassium channel on pacemaker cells.",
+          "cards": [
+            {
+              "symbol": "CHAT",
+              "job": "Make the messenger",
+              "role": "Adds an acetyl group to choline to make acetylcholine, the signal used in the pathway that slows the heart."
+            },
+            {
+              "symbol": "SLC18A3",
+              "job": "Pack the messenger",
+              "role": "Loads acetylcholine into tiny sacs in a nerve ending so the messenger is ready for release."
+            },
+            {
+              "symbol": "CHRM2",
+              "job": "Receive the signal",
+              "role": "Senses acetylcholine on heart pacemaker cells and starts a response that helps delay the next beat."
+            },
+            {
+              "symbol": "KCNJ3",
+              "job": "Slow the pacemaker",
+              "role": "Forms part of a potassium channel. When the acetylcholine signal opens it, a pacemaker cell takes longer to fire again."
+            },
+            {
+              "symbol": "ACHE",
+              "job": "End the signal",
+              "role": "Breaks acetylcholine apart after release, limiting how long it can keep stimulating its receptor."
+            }
+          ],
+          "shown": "Follow acetylcholine from its production and release to a heart receptor, a potassium channel, and the enzyme that clears the message.",
+          "coverageNote": "These proteins make, receive, or clear the signal. Other proteins relay it from the receptor to the channel."
+        },
+        {
+          "id": "electrical-beat",
+          "label": "Start and spread a heartbeat",
+          "summary": "The heartbeat begins with an electrical change in pacemaker cells. The signal then travels through the heart so its chambers squeeze in sequence.",
+          "scope": "Gap junctions form direct electrical connections between adjacent heart cells. Additional ion channels shape each impulse.",
+          "cards": [
+            {
+              "symbol": "HCN4",
+              "job": "Time the next beat",
+              "role": "Lets charged particles flow across a pacemaker cell’s membrane, helping it reach the voltage for the next beat."
+            },
+            {
+              "symbol": "SCN5A",
+              "job": "Spread the impulse",
+              "role": "Lets sodium rush into working heart muscle cells, helping the electrical wave travel through the heart."
+            }
+          ],
+          "shown": "One channel helps time the next impulse. A different channel helps spread electrical activity through working heart muscle.",
+          "coverageNote": "Two channels are featured. Other channels connect neighboring cells and help finish each electrical pulse."
+        },
+        {
+          "id": "heart-muscle",
+          "label": "Squeeze and relax",
+          "summary": "Each beat needs a brief rise in calcium inside heart muscle. When calcium falls again, the muscle can relax and the chambers can refill.",
+          "scope": "Myosin pulls the muscle fibers, and a pump returns calcium to storage after each contraction.",
+          "cards": [
+            {
+              "symbol": "RYR2",
+              "job": "Release calcium",
+              "role": "Opens a channel in the cell’s calcium store. The burst of calcium helps heart muscle start a squeeze."
+            },
+            {
+              "symbol": "TNNT2",
+              "job": "Connect the switch",
+              "role": "Holds the calcium-sensitive troponin switch against a muscle filament so a rise in calcium can start contraction."
+            },
+            {
+              "symbol": "PLN",
+              "job": "Adjust relaxation",
+              "role": "Regulates the pump that moves calcium back into storage, helping set how quickly heart muscle relaxes."
+            }
+          ],
+          "shown": "A channel releases calcium, a switch helps the muscle respond, and a regulator controls calcium storage.",
+          "coverageNote": "These examples cover calcium control. Other proteins supply the force and pump calcium back into storage."
+        }
+      ],
+      "summary": "Your heart can start a beat on its own. Signals traveling through nerves can change how soon the next beat begins.",
+      "shown": "Follow a signal that slows the heart, the electrical wave of a beat, or the calcium that makes muscle squeeze.",
+      "scope": "Other channels carry current between heart cells. Motor proteins generate the force of each contraction.",
+      "coverageNote": "Other proteins pass electrical signals between cells and provide the pulling force for each beat."
+    },
+    {
+      "id": "blood-sugar",
+      "title": "How hormones balance blood sugar",
+      "proteins": [
+        {
+          "id": "ENSG00000254647",
+          "symbol": "INS",
+          "name": "Insulin",
+          "role": "Pancreatic beta cells trim a longer protein to make insulin. Insulin signals muscle and fat cells to take up glucose from the blood.",
+          "url": "https://medlineplus.gov/genetics/gene/ins/",
+          "accession": "P01308"
+        },
+        {
+          "id": "ENSG00000171105",
+          "symbol": "INSR",
+          "name": "Insulin receptor",
+          "role": "Binds insulin at a cell’s surface and sends its message inward, helping change how the cell handles glucose.",
+          "url": "https://medlineplus.gov/genetics/gene/insr/",
+          "accession": "P06213"
+        },
+        {
+          "id": "ENSG00000106633",
+          "symbol": "GCK",
+          "name": "Glucokinase",
+          "role": "Starts processing glucose in pancreatic beta cells. This helps a cell adjust insulin release to the glucose available.",
+          "url": "https://medlineplus.gov/genetics/gene/gck/",
+          "accession": "P35557"
+        },
+        {
+          "id": "ENSG00000115263",
+          "symbol": "GCG",
+          "name": "Proglucagon",
+          "role": "Pancreatic alpha cells cut this protein to release glucagon. Certain cells in the gut cut the same protein differently to make GLP-1.",
+          "url": "https://www.uniprot.org/uniprotkb/P01275/entry",
+          "accession": "P01275"
+        },
+        {
+          "id": "ENSG00000181856",
+          "symbol": "SLC2A4",
+          "name": "Glucose transporter 4 (GLUT4)",
+          "role": "Responding to insulin, muscle and fat cells move GLUT4 carriers to their surface so more glucose can enter.",
+          "url": "https://www.uniprot.org/uniprotkb/P14672/entry",
+          "accession": "P14672"
+        },
+        {
+          "id": "ENSG00000112164",
+          "symbol": "GLP1R",
+          "name": "GLP-1 receptor",
+          "role": "Detects GLP-1 on pancreatic beta cells and strengthens insulin release when glucose is elevated.",
+          "url": "https://www.uniprot.org/uniprotkb/P43220/entry",
+          "accession": "P43220"
+        },
+        {
+          "id": "ENSG00000006071",
+          "symbol": "ABCC8",
+          "name": "Sulfonylurea receptor 1 (SUR1)",
+          "role": "Forms the regulatory part of a potassium channel that couples the cell’s fuel supply to insulin release.",
+          "url": "https://medlineplus.gov/genetics/gene/abcc8/",
+          "accession": "Q09428"
+        },
+        {
+          "id": "ENSG00000187486",
+          "symbol": "KCNJ11",
+          "name": "Potassium channel Kir6.2",
+          "role": "Forms the opening potassium moves through. Rising ATP helps close it, starting the electrical change that leads to insulin release.",
+          "url": "https://medlineplus.gov/genetics/gene/kcnj11/",
+          "accession": "Q14654"
+        },
+        {
+          "id": "ENSG00000175426",
+          "symbol": "PCSK1",
+          "name": "Prohormone convertase 1",
+          "role": "Helps cut hormone precursors into active molecules. Its products depend on which precursors the cell makes.",
+          "url": "https://www.uniprot.org/uniprotkb/P29120/entry",
+          "accession": "P29120"
+        },
+        {
+          "id": "ENSG00000121351",
+          "symbol": "IAPP",
+          "name": "Amylin",
+          "role": "Pancreatic beta cells release amylin alongside insulin. Amylin slows how quickly food leaves the stomach.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9688456/",
+          "accession": "P10997"
+        }
+      ],
+      "chooser": "Choose a hormone or task",
+      "topics": [
+        {
+          "id": "insulin",
+          "label": "Insulin",
+          "summary": "After a meal, insulin signals muscle and fat cells to bring more glucose carriers to their surface. More glucose can then leave the blood.",
+          "scope": "Relay proteins inside the cell move glucose carriers from storage to the cell surface.",
+          "cards": [
+            {
+              "symbol": "INS",
+              "job": "Signal uptake",
+              "role": "Pancreatic beta cells trim a longer protein to make insulin. Insulin signals muscle and fat cells to take up glucose from the blood."
+            },
+            {
+              "symbol": "PCSK1",
+              "job": "Cut the precursor",
+              "role": "Makes one of the cuts that turn proinsulin into mature insulin inside pancreatic cells."
+            },
+            {
+              "symbol": "INSR",
+              "job": "Receive insulin",
+              "role": "Binds insulin at a cell’s surface and sends its message inward, helping change how the cell handles glucose."
+            },
+            {
+              "symbol": "SLC2A4",
+              "job": "Bring glucose inside",
+              "role": "Responding to insulin, muscle and fat cells move GLUT4 carriers to their surface so more glucose can enter."
+            }
+          ],
+          "shown": "Follow a hormone from its starting protein to the receptor and glucose carrier that act on its message.",
+          "coverageNote": "Insulin, its receptor, and a glucose carrier are shown. Other proteins pass the message between them."
+        },
+        {
+          "id": "insulin-release",
+          "label": "Release insulin",
+          "summary": "A pancreatic beta cell uses glucose as fuel. The resulting rise in ATP helps close a channel, starting the electrical change that triggers insulin release.",
+          "scope": "Calcium channels open next. Other proteins help the cell release insulin from storage packets.",
+          "cards": [
+            {
+              "symbol": "GCK",
+              "job": "Sense glucose",
+              "role": "Starts processing glucose in pancreatic beta cells. This helps a cell adjust insulin release to the glucose available."
+            },
+            {
+              "symbol": "ABCC8",
+              "job": "Control the channel",
+              "role": "Forms the regulatory part of a potassium channel that couples the cell’s fuel supply to insulin release."
+            },
+            {
+              "symbol": "KCNJ11",
+              "job": "Form the channel opening",
+              "role": "Forms the opening potassium moves through. Rising ATP helps close it, starting the electrical change that leads to insulin release."
+            }
+          ],
+          "shown": "A glucose-processing enzyme and two parts of an ATP-sensitive potassium channel link fuel availability to a change in voltage.",
+          "coverageNote": "These examples cover sensing glucose and closing the channel. Calcium entry and release of stored insulin need other proteins."
+        },
+        {
+          "id": "glucagon",
+          "label": "Glucagon",
+          "summary": "Between meals, glucagon helps the liver release glucose so other organs still have a supply of fuel.",
+          "scope": "The enzyme PC2 makes the cut. Liver cells use a receptor and additional enzymes to release glucose.",
+          "cards": [
+            {
+              "symbol": "GCG",
+              "job": "Supply the precursor",
+              "role": "Pancreatic alpha cells cut this longer protein to release glucagon, a hormone that tells the liver to release glucose."
+            }
+          ],
+          "shown": "The GCG gene supplies the long starting protein that pancreatic alpha cells cut to produce glucagon.",
+          "coverageNote": "The starting protein is shown. Other proteins cut out the hormone and let the liver respond."
+        },
+        {
+          "id": "glp-1",
+          "label": "GLP-1",
+          "summary": "When food reaches the gut, some intestinal cells release GLP-1. It helps pancreatic cells release insulin when blood glucose is elevated.",
+          "scope": "The enzyme DPP-4 breaks down active GLP-1 soon after it enters circulation.",
+          "cards": [
+            {
+              "symbol": "GCG",
+              "job": "Supply the precursor",
+              "role": "Certain cells in the gut cut this longer protein to make GLP-1. After a meal, they release GLP-1 into the blood."
+            },
+            {
+              "symbol": "PCSK1",
+              "job": "Cut the precursor",
+              "role": "Cuts proglucagon in gut cells to help produce GLP-1."
+            },
+            {
+              "symbol": "GLP1R",
+              "job": "Receive GLP-1",
+              "role": "Detects GLP-1 on pancreatic beta cells and strengthens insulin release when glucose is elevated."
+            }
+          ],
+          "shown": "Follow the starting protein, the enzyme that cuts it, and the receptor that recognizes the finished hormone.",
+          "coverageNote": "Production and sensing are featured. Another enzyme, DPP-4, rapidly breaks down the signal."
+        },
+        {
+          "id": "amylin",
+          "label": "Amylin",
+          "summary": "The pancreas releases amylin along with insulin. Amylin slows the stomach’s emptying, spreading out the arrival of nutrients after a meal.",
+          "scope": "A combination of receptor proteins lets cells in the brain detect circulating amylin.",
+          "cards": [
+            {
+              "symbol": "IAPP",
+              "job": "Slow stomach emptying",
+              "role": "Pancreatic beta cells release amylin alongside insulin. Amylin slows how quickly food leaves the stomach."
+            }
+          ],
+          "shown": "IAPP supplies the starting protein for the hormone amylin.",
+          "coverageNote": "The hormone is featured. Its effects also require receptor proteins on other cells."
+        }
+      ],
+      "summary": "After a meal, muscle and fat cells can take glucose out of the blood. Between meals, the liver can put glucose back in. Hormones coordinate both moves.",
+      "shown": "Trace how pancreatic cells sense glucose, release a hormone, and change what another organ does.",
+      "scope": "Liver receptors and enzymes that break down stored glycogen also help keep blood glucose in range.",
+      "coverageNote": "The examples include hormones, their receptors, and a glucose carrier. Liver cells use additional proteins to free stored sugar."
+    },
+    {
+      "id": "senses",
+      "title": "How we sense the world",
+      "proteins": [
+        {
+          "id": "ENSG00000163914",
+          "symbol": "RHO",
+          "name": "Rhodopsin",
+          "role": "Absorbs light in rod cells at the back of the eye, letting them respond even in dim surroundings.",
+          "url": "https://www.uniprot.org/uniprotkb/P08100/entry",
+          "accession": "P08100"
+        },
+        {
+          "id": "ENSG00000102076",
+          "symbol": "OPN1LW",
+          "name": "Long-wavelength cone opsin",
+          "role": "Supplies a cone pigment that responds best to longer wavelengths. The brain compares cone signals to distinguish colors.",
+          "url": "https://www.uniprot.org/uniprotkb/P04000/entry",
+          "accession": "P04000"
+        },
+        {
+          "id": "ENSG00000133256",
+          "symbol": "PDE6B",
+          "name": "Rod phosphodiesterase β subunit",
+          "role": "Helps break down a chemical inside a rod cell, changing ion flow after the cell detects light.",
+          "url": "https://www.uniprot.org/uniprotkb/P35913/entry",
+          "accession": "P35913"
+        },
+        {
+          "id": "ENSG00000165091",
+          "symbol": "TMC1",
+          "name": "TMC1 hearing channel subunit",
+          "role": "Forms part of a channel that opens when sound bends a hair cell’s tiny bristles, changing its electrical charge.",
+          "url": "https://www.uniprot.org/uniprotkb/Q8TDI8/entry",
+          "accession": "Q8TDI8"
+        },
+        {
+          "id": "ENSG00000115155",
+          "symbol": "OTOF",
+          "name": "Otoferlin",
+          "role": "Helps the inner ear’s hair cells release a chemical messenger so the auditory nerve can carry sound information onward.",
+          "url": "https://www.uniprot.org/uniprotkb/Q9HC10/entry",
+          "accession": "Q9HC10"
+        },
+        {
+          "id": "ENSG00000179002",
+          "symbol": "TAS1R2",
+          "name": "Sweet taste receptor subunit T1R2",
+          "role": "Pairs with another receptor protein to detect sugars and some sweeteners on the tongue.",
+          "url": "https://www.uniprot.org/uniprotkb/Q8TE23/entry",
+          "accession": "Q8TE23"
+        },
+        {
+          "id": "ENSG00000257138",
+          "symbol": "TAS2R38",
+          "name": "Bitter taste receptor T2R38",
+          "role": "Recognizes certain bitter chemicals. Common versions of this receptor help explain why the same substance can taste different to two people.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1400547/",
+          "accession": "P59533"
+        },
+        {
+          "id": "ENSG00000183862",
+          "symbol": "CNGA2",
+          "name": "Olfactory channel subunit CNGA2",
+          "role": "Forms part of a channel in a smell-sensing cell’s membrane. An odor-triggered chemical signal opens it and changes the cell’s voltage.",
+          "url": "https://www.uniprot.org/uniprotkb/Q16280/entry",
+          "accession": "Q16280"
+        },
+        {
+          "id": "ENSG00000154864",
+          "symbol": "PIEZO2",
+          "name": "Piezo2 touch channel",
+          "role": "Opens when a cell membrane is stretched. Its signals help you feel light touch and know where your limbs are without looking.",
+          "url": "https://www.uniprot.org/uniprotkb/Q9H5I5/entry",
+          "accession": "Q9H5I5"
+        },
+        {
+          "id": "ENSG00000196689",
+          "symbol": "TRPV1",
+          "name": "Capsaicin receptor (TRPV1)",
+          "role": "Responds to painful heat and to capsaicin, which is why a chili can feel hot even when it is cool to the touch.",
+          "url": "https://www.uniprot.org/uniprotkb/Q8NER1/entry",
+          "accession": "Q8NER1"
+        }
+      ],
+      "chooser": "Choose a sense",
+      "topics": [
+        {
+          "id": "sight",
+          "label": "Sight",
+          "summary": "In a dim room, the retina’s rods can detect faint light. In brighter light, cone cells help you distinguish colors.",
+          "scope": "Other cone pigments respond best to different wavelengths. Comparing their signals supports color vision.",
+          "cards": [
+            {
+              "symbol": "RHO",
+              "job": "Detect dim light",
+              "role": "Absorbs light in rod cells at the back of the eye, letting them respond even in dim surroundings."
+            },
+            {
+              "symbol": "PDE6B",
+              "job": "Relay the light signal",
+              "role": "Helps break down a chemical inside a rod cell, changing ion flow after the cell detects light."
+            },
+            {
+              "symbol": "OPN1LW",
+              "job": "Detect longer wavelengths",
+              "role": "Supplies a cone pigment that responds best to longer wavelengths. The brain compares cone signals to distinguish colors."
+            }
+          ],
+          "shown": "Two proteins show how a rod responds to light. A third is a light-sensitive pigment in cones.",
+          "coverageNote": "These examples include rods and one cone pigment. Other cone pigments help distinguish the rest of the color range."
+        },
+        {
+          "id": "hearing",
+          "label": "Hearing",
+          "summary": "Sound bends tiny bristles on inner-ear cells. Those cells must then pass a message to the nerve that carries sound to the brain.",
+          "scope": "Small protein links between the bristles help pull the sound-sensitive channels open.",
+          "cards": [
+            {
+              "symbol": "TMC1",
+              "job": "Sense movement",
+              "role": "Forms part of a channel that opens when sound bends a hair cell’s tiny bristles, changing its electrical charge."
+            },
+            {
+              "symbol": "OTOF",
+              "job": "Signal to the auditory nerve",
+              "role": "Helps the inner ear’s hair cells release a chemical messenger so the auditory nerve can carry sound information onward."
+            }
+          ],
+          "shown": "One protein helps turn movement into an electrical change. The other helps the cell send a chemical message to the nerve.",
+          "coverageNote": "Two steps are shown. Other proteins link the bristles and transmit the tug that opens a channel."
+        },
+        {
+          "id": "taste",
+          "label": "Taste",
+          "summary": "Sugar and certain bitter compounds can reach the same tongue but activate different receptors on taste cells.",
+          "scope": "The sweet receptor has a second partner protein. Different sensors pick up sour, salty, or savory tastes.",
+          "cards": [
+            {
+              "symbol": "TAS1R2",
+              "job": "Sense sweetness",
+              "role": "Pairs with another receptor protein to detect sugars and some sweeteners on the tongue."
+            },
+            {
+              "symbol": "TAS2R38",
+              "job": "Sense bitterness",
+              "role": "Recognizes certain bitter chemicals. Common versions of this receptor help explain why the same substance can taste different to two people."
+            }
+          ],
+          "shown": "One protein helps recognize sweetness. Another detects some bitter compounds.",
+          "coverageNote": "Two taste sensors are featured. Other proteins are needed even for sweetness, and there are many other tastes."
+        },
+        {
+          "id": "smell",
+          "label": "Smell",
+          "summary": "Odor molecules bind to receptors in your nose. An internal chemical signal then opens a channel so the cell can start an electrical message.",
+          "scope": "The odor receptors themselves, and the enzymes that relay their signal to the channel, also take part.",
+          "cards": [
+            {
+              "symbol": "CNGA2",
+              "job": "Open the channel",
+              "role": "Forms part of a channel in a smell-sensing cell’s membrane. An odor-triggered chemical signal opens it and changes the cell’s voltage."
+            }
+          ],
+          "shown": "CNGA2 makes one part of the channel that opens after a smell receptor has been activated.",
+          "coverageNote": "This is the channel step. Different receptors detect the odor molecules in the first place."
+        },
+        {
+          "id": "touch",
+          "label": "Touch and heat",
+          "summary": "You can sense where your fingers are with your eyes closed. The sensor that helps you do that differs from the one that responds to a hot chili.",
+          "scope": "Other channels, including the cold sensor TRPM8, respond to a different range of sensations.",
+          "cards": [
+            {
+              "symbol": "PIEZO2",
+              "job": "Sense touch and position",
+              "role": "Opens when a cell membrane is stretched. Its signals help you feel light touch and know where your limbs are without looking."
+            },
+            {
+              "symbol": "TRPV1",
+              "job": "Sense heat and chili",
+              "role": "Responds to painful heat and to capsaicin, which is why a chili can feel hot even when it is cool to the touch."
+            }
+          ],
+          "shown": "One channel responds to mechanical force. The other responds to painful heat and capsaicin.",
+          "coverageNote": "These examples cover touch, body position, and painful heat. Other proteins detect cold and other sensations."
+        }
+      ],
+      "summary": "A sound wave, a chili pepper, and a tap on the skin can all trigger electrical signals. Each starts with a different sensor.",
+      "shown": "Explore how light, sound, tastes, odors, touch, and heat trigger changes in sensory cells.",
+      "scope": "Other sensors respond to signals such as cold and sour tastes. Brain circuits interpret the signals that arrive.",
+      "coverageNote": "These are examples from each sense. Other sensors detect cold, distinguish more colors, or respond to different tastes."
+    },
+    {
+      "id": "blood-oxygen",
+      "title": "How blood carries oxygen and clots",
+      "proteins": [
+        {
+          "id": "ENSG00000244734",
+          "symbol": "HBB",
+          "name": "Beta-globin",
+          "role": "Supplies the beta chains of adult hemoglobin. Their iron-containing heme groups can pick up oxygen in the lungs.",
+          "url": "https://medlineplus.gov/genetics/gene/hbb/",
+          "accession": "P68871"
+        },
+        {
+          "id": "ENSG00000206172",
+          "symbol": "HBA1",
+          "name": "Alpha-globin",
+          "role": "Two alpha-globin chains join two beta-globin chains to form hemoglobin A, the main oxygen carrier in adult red blood cells.",
+          "url": "https://medlineplus.gov/genetics/gene/hba1/",
+          "accession": "P69905"
+        },
+        {
+          "id": "ENSG00000172331",
+          "symbol": "BPGM",
+          "name": "Bisphosphoglycerate mutase",
+          "role": "Makes a molecule called 2,3-BPG in red blood cells. That molecule binds to hemoglobin and makes it easier to release oxygen to tissues.",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/669",
+          "accession": "P07738"
+        },
+        {
+          "id": "ENSG00000187266",
+          "symbol": "EPOR",
+          "name": "Erythropoietin receptor",
+          "role": "Receives the kidney hormone erythropoietin on developing red blood cells, helping those cells survive and mature.",
+          "url": "https://medlineplus.gov/genetics/gene/epor/",
+          "accession": "P19235"
+        },
+        {
+          "id": "ENSG00000110799",
+          "symbol": "VWF",
+          "name": "Von Willebrand factor",
+          "role": "Helps platelets attach to exposed material at a tear in a blood vessel so a plug can begin.",
+          "url": "https://medlineplus.gov/genetics/gene/vwf/",
+          "accession": "P04275"
+        },
+        {
+          "id": "ENSG00000185010",
+          "symbol": "F8",
+          "name": "Clotting factor VIII",
+          "role": "Once activated, helps factor IXa switch on factor X, passing the clotting signal to its next step.",
+          "url": "https://medlineplus.gov/genetics/gene/f8/",
+          "accession": "P00451"
+        },
+        {
+          "id": "ENSG00000101981",
+          "symbol": "F9",
+          "name": "Clotting factor IX",
+          "role": "Once switched on, works with activated factor VIII to turn factor X into a working enzyme.",
+          "url": "https://medlineplus.gov/genetics/gene/f9/",
+          "accession": "P00740"
+        },
+        {
+          "id": "ENSG00000126218",
+          "symbol": "F10",
+          "name": "Clotting factor X",
+          "role": "Once activated, helps convert prothrombin into thrombin, the enzyme needed to build fibrin strands.",
+          "url": "https://medlineplus.gov/genetics/gene/f10/",
+          "accession": "P00742"
+        },
+        {
+          "id": "ENSG00000180210",
+          "symbol": "F2",
+          "name": "Prothrombin",
+          "role": "When a clot starts forming, other clotting factors cut prothrombin to make thrombin. Thrombin cuts fibrinogen so it can form fibrin strands.",
+          "url": "https://medlineplus.gov/genetics/gene/f2/",
+          "accession": "P00734"
+        },
+        {
+          "id": "ENSG00000171560",
+          "symbol": "FGA",
+          "name": "Fibrinogen alpha chain",
+          "role": "This chain is part of fibrinogen, a protein that circulates in blood. When thrombin cuts fibrinogen, the pieces can join into fibrin strands.",
+          "url": "https://medlineplus.gov/genetics/gene/fga/",
+          "accession": "P02671"
+        }
+      ],
+      "chooser": "Choose a task",
+      "topics": [
+        {
+          "id": "carry-oxygen",
+          "label": "Carry oxygen",
+          "summary": "Hemoglobin picks up oxygen in the lungs. Conditions inside red blood cells help it let go of that oxygen once it reaches the tissues.",
+          "scope": "HBA1 and HBA2 both make the same alpha-globin protein. Other enzymes make heme, the iron-containing part that binds oxygen.",
+          "cards": [
+            {
+              "symbol": "HBA1",
+              "job": "Carry oxygen",
+              "role": "Two alpha-globin chains join two beta-globin chains to form hemoglobin A, the main oxygen carrier in adult red blood cells."
+            },
+            {
+              "symbol": "HBB",
+              "job": "Carry oxygen",
+              "role": "Supplies the beta chains of adult hemoglobin. Their iron-containing heme groups can pick up oxygen in the lungs."
+            },
+            {
+              "symbol": "BPGM",
+              "job": "Help unload oxygen",
+              "role": "Makes a molecule called 2,3-BPG in red blood cells. That molecule binds to hemoglobin and makes it easier to release oxygen to tissues."
+            }
+          ],
+          "shown": "Hemoglobin A has two alpha and two beta chains. A separate enzyme, BPGM, makes a molecule that helps hemoglobin release oxygen to tissues.",
+          "coverageNote": "Three proteins are featured. Other enzymes build the iron-containing piece that holds oxygen.",
+          "sources": [
+            {
+              "label": "Why two genes can make the same globin",
+              "url": "https://medlineplus.gov/genetics/gene/hba1/"
+            }
+          ]
+        },
+        {
+          "id": "make-red-cells",
+          "label": "Make red blood cells",
+          "summary": "When oxygen supply is low, the kidneys can send a hormone signal that helps the bone marrow make more red blood cells.",
+          "scope": "Erythropoietin carries the message from the kidneys. Other proteins pass it along inside developing cells.",
+          "cards": [
+            {
+              "symbol": "EPOR",
+              "job": "Receive the signal",
+              "role": "Receives the kidney hormone erythropoietin on developing red blood cells, helping those cells survive and mature."
+            }
+          ],
+          "shown": "The receptor for erythropoietin lets immature red blood cells respond to this signal.",
+          "coverageNote": "The receptor is featured. The hormone that reaches it and the proteins that relay the signal are additional players."
+        },
+        {
+          "id": "form-a-clot",
+          "label": "Form a blood clot",
+          "summary": "After a vessel tears, platelets gather at the injury. Strands of fibrin reinforce the plug so it can withstand flowing blood.",
+          "scope": "Activated factor XIII makes strong links between fibrin strands. Other proteins later help dissolve the clot.",
+          "cards": [
+            {
+              "symbol": "VWF",
+              "job": "Catch platelets",
+              "role": "Helps platelets attach to exposed material at a tear in a blood vessel so a plug can begin."
+            },
+            {
+              "symbol": "F8",
+              "job": "Help activate factor X",
+              "role": "Once activated, helps factor IXa switch on factor X, passing the clotting signal to its next step."
+            },
+            {
+              "symbol": "F9",
+              "job": "Activate factor X",
+              "role": "Once switched on, works with activated factor VIII to turn factor X into a working enzyme."
+            },
+            {
+              "symbol": "F10",
+              "job": "Help make thrombin",
+              "role": "Once activated, helps convert prothrombin into thrombin, the enzyme needed to build fibrin strands."
+            },
+            {
+              "symbol": "F2",
+              "job": "Build the fibrin mesh",
+              "role": "When a clot starts forming, other clotting factors cut prothrombin to make thrombin. Thrombin cuts fibrinogen so it can form fibrin strands."
+            },
+            {
+              "symbol": "FGA",
+              "job": "Supply mesh material",
+              "role": "This chain is part of fibrinogen, a protein that circulates in blood. When thrombin cuts fibrinogen, the pieces can join into fibrin strands."
+            }
+          ],
+          "shown": "A platelet-binding protein and a series of clotting factors help turn soluble fibrinogen into a mesh.",
+          "coverageNote": "These examples show how a plug forms. Other proteins strengthen the mesh or remove it during healing."
+        }
+      ],
+      "summary": "A red blood cell loads oxygen in the lungs and unloads it in tissues. When a vessel tears, platelets and clotting proteins help seal the leak.",
+      "shown": "Follow oxygen transport, a signal that stimulates red cell production, or the steps that make a clot.",
+      "scope": "Additional enzymes make heme, the part of hemoglobin that binds oxygen, and eventually dissolve a clot.",
+      "coverageNote": "The examples cover oxygen delivery and clot formation. Other proteins make the oxygen-binding material or clear a clot as the vessel heals."
+    },
+    {
+      "id": "energy",
+      "title": "Mitochondria, food and ATP",
+      "proteins": [
+        {
+          "id": "ENSG00000243480",
+          "symbol": "AMY2A",
+          "name": "Pancreatic alpha-amylase",
+          "role": "The pancreas sends this enzyme into the small intestine. It cuts starch into short chains that other enzymes finish breaking down.",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/279",
+          "accession": "P04746",
+          "mealDetail": {
+            "madeIn": "Pancreas, in cells that make digestive juice.",
+            "actsIn": "Inside the small intestine, mixed with the meal.",
+            "fact": "Starch digestion starts in your mouth. Salivary glands make their own amylases, and pancreatic amylase continues the job farther along the gut.",
+            "sources": [
+              {
+                "label": "Human pancreatic alpha-amylase (AMY2A)",
+                "url": "https://www.ncbi.nlm.nih.gov/gene/279"
+              },
+              {
+                "label": "How digestive juices reach a meal",
+                "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ENSG00000115850",
+          "symbol": "LCT",
+          "name": "Lactase",
+          "role": "Cells lining the small intestine make lactase. On their surface it splits milk sugar (lactose) into glucose and galactose, two sugars the gut can absorb.",
+          "url": "https://medlineplus.gov/genetics/gene/lct/",
+          "accession": "P09848",
+          "mealDetail": {
+            "madeIn": "Cells lining the small intestine.",
+            "actsIn": "On the brush border, the surface of those cells that faces the meal.",
+            "fact": "A DNA switch inside a neighboring gene, MCM6, helps control whether the intestine keeps making plenty of lactase after childhood.",
+            "sources": [
+              {
+                "label": "What lactase does at the intestinal surface",
+                "url": "https://medlineplus.gov/genetics/gene/lct/"
+              },
+              {
+                "label": "Lactase after childhood",
+                "url": "https://medlineplus.gov/genetics/condition/lactose-intolerance/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ENSG00000090402",
+          "symbol": "SI",
+          "name": "Sucrase-isomaltase",
+          "role": "Cells lining the small intestine make this enzyme. It splits table sugar into glucose and fructose and helps release glucose from pieces of starch.",
+          "url": "https://www.uniprot.org/uniprotkb/P14410/entry",
+          "accession": "P14410",
+          "mealDetail": {
+            "madeIn": "Cells lining the small intestine.",
+            "actsIn": "On the brush border, the surface of those cells that faces the meal.",
+            "fact": "One SI gene makes a single starting protein. It is cut into two working parts, sucrase and isomaltase, that stay together on the cell surface.",
+            "sources": [
+              {
+                "label": "Human SI · one precursor, two working parts",
+                "url": "https://www.ncbi.nlm.nih.gov/gene/6476/"
+              },
+              {
+                "label": "Human sucrase-isomaltase activities",
+                "url": "https://www.uniprot.org/uniprotkb/P14410/entry"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ENSG00000175535",
+          "symbol": "PNLIP",
+          "name": "Pancreatic lipase",
+          "role": "The pancreas sends lipase into the small intestine. It takes two fatty acids off a typical dietary fat molecule (a triglyceride), leaving a monoglyceride the intestine can absorb.",
+          "url": "https://www.uniprot.org/uniprotkb/P16233/entry",
+          "accession": "P16233",
+          "mealDetail": {
+            "madeIn": "Pancreas, in cells that make digestive juice.",
+            "actsIn": "Inside the small intestine, on fat droplets in the meal.",
+            "fact": "This enzyme works where water meets droplets of fat. A second protein called colipase helps it hold on to the droplet as it works.",
+            "sources": [
+              {
+                "label": "What pancreatic lipase releases from fat",
+                "url": "https://www.ncbi.nlm.nih.gov/books/NBK54127/"
+              },
+              {
+                "label": "How colipase helps lipase bind to fat",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/6628667/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ENSG00000134333",
+          "symbol": "LDHA",
+          "name": "Lactate dehydrogenase A",
+          "role": "By turning pyruvate into lactate, the enzyme recycles a molecule called NAD⁺ so a working cell can keep making ATP from sugar.",
+          "url": "https://medlineplus.gov/genetics/gene/ldha/",
+          "accession": "P00338"
+        },
+        {
+          "id": "ENSG00000110090",
+          "symbol": "CPT1A",
+          "name": "Carnitine palmitoyltransferase 1A",
+          "role": "In tissues such as liver, this enzyme attaches long-chain fat to carnitine so it can travel into mitochondria for use as fuel.",
+          "url": "https://medlineplus.gov/genetics/gene/cpt1a/",
+          "accession": "P50416"
+        },
+        {
+          "id": "ENSG00000131828",
+          "symbol": "PDHA1",
+          "name": "Pyruvate dehydrogenase E1 alpha",
+          "role": "Helps a mitochondrial enzyme complex turn pyruvate from sugar into acetyl-CoA, fuel for the citric acid cycle.",
+          "url": "https://medlineplus.gov/genetics/gene/pdha1/",
+          "accession": "P08559"
+        },
+        {
+          "id": "ENSG00000062485",
+          "symbol": "CS",
+          "name": "Citrate synthase",
+          "role": "Joins acetyl-CoA to another molecule to make citrate, starting a turn of the citric acid cycle.",
+          "url": "https://www.uniprot.org/uniprotkb/O75390/entry",
+          "accession": "O75390"
+        },
+        {
+          "id": "ENSG00000073578",
+          "symbol": "SDHA",
+          "name": "Succinate dehydrogenase subunit A",
+          "role": "Takes electrons from succinate during the citric acid cycle. Its enzyme complex feeds those electrons into the respiratory chain.",
+          "url": "https://medlineplus.gov/genetics/gene/sdha/",
+          "accession": "P31040"
+        },
+        {
+          "id": "ENSG00000198899",
+          "symbol": "MT-ATP6",
+          "name": "ATP synthase subunit a",
+          "role": "This part of ATP synthase guides hydrogen ions through the inner mitochondrial membrane, helping the enzyme turn.",
+          "url": "https://medlineplus.gov/genetics/gene/mt-atp6/",
+          "accession": "P00846"
+        },
+        {
+          "id": "ENSG00000198804",
+          "symbol": "MT-CO1",
+          "name": "Cytochrome c oxidase subunit 1",
+          "role": "Helps the last enzyme in the respiratory chain pass electrons to oxygen to make water and pump hydrogen ions across the membrane.",
+          "url": "https://www.uniprot.org/uniprotkb/P00395/entry",
+          "accession": "P00395"
+        },
+        {
+          "id": "ENSG00000110955",
+          "symbol": "ATP5F1B",
+          "name": "ATP synthase beta subunit",
+          "role": "Forms the working sites where ATP synthase joins ADP to a phosphate to make ATP. Its gene is on chromosome 12.",
+          "url": "https://www.uniprot.org/uniprotkb/P06576/entry",
+          "accession": "P06576"
+        }
+      ],
+      "chooser": "Choose an energy process",
+      "topics": [
+        {
+          "id": "digest-food",
+          "label": "Break down a meal",
+          "summary": "Think of toast with jam and butter, plus a glass of milk. Four enzymes in the small intestine help you digest the starch in the bread, sugar in the jam, fat in the butter, and lactose in the milk.",
+          "shown": "AMY2A and PNLIP encode enzymes that travel from the pancreas into the small intestine. LCT and SI encode enzymes that stay on the surface of its lining cells. The map measures RNA in each tissue.",
+          "coverageNote": "These four cover some carbohydrates and fats. Other enzymes digest food proteins, and bile helps the body digest fats.",
+          "scope": "Amylase in saliva starts breaking down starch. Another gut enzyme, maltase-glucoamylase, helps finish the job. The pancreas also sends enzymes that break down protein.",
+          "cards": [
+            {
+              "symbol": "AMY2A",
+              "job": "Cut starch",
+              "role": "Cuts the starch in bread or rice into shorter sugar chains. Other enzymes can then release glucose from those pieces."
+            },
+            {
+              "symbol": "LCT",
+              "job": "Split milk sugar",
+              "role": "Splits lactose, the sugar in milk, into glucose and galactose so the intestine can absorb them."
+            },
+            {
+              "symbol": "PNLIP",
+              "job": "Break down fat",
+              "role": "Cuts a triglyceride in butter or oil into two fatty acids and a monoglyceride. The gut can absorb these smaller pieces."
+            },
+            {
+              "symbol": "SI",
+              "job": "Finish digesting sugars",
+              "role": "Splits table sugar into glucose and fructose. It also releases glucose from pieces of starch that amylase leaves behind."
+            }
+          ],
+          "sources": [
+            {
+              "label": "How digestive juices reach a meal",
+              "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+            },
+            {
+              "label": "What pancreatic lipase releases from fat",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK54127/"
+            },
+            {
+              "label": "How intestinal enzymes finish starch digestion",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/36968271/"
+            }
+          ]
+        },
+        {
+          "id": "use-fuel",
+          "label": "Use sugar and fat",
+          "summary": "Cells begin breaking down glucose outside mitochondria. A product called pyruvate can then enter. Long-chain fats use a separate shuttle.",
+          "shown": "Inside mitochondria, a group of proteins including PDHA1 turns pyruvate into acetyl-CoA. CPT1A helps shuttle fat inside. LDHA helps keep glucose breakdown going outside mitochondria.",
+          "coverageNote": "Other enzymes split glucose or shorten fatty acids, releasing energy a step at a time.",
+          "scope": "One example is CPT2, which prepares long-chain fat for breakdown after it has crossed into the mitochondrion.",
+          "cards": [
+            {
+              "symbol": "LDHA",
+              "job": "Keep sugar breakdown going",
+              "role": "Turns pyruvate into lactate and restores NAD⁺, a molecule needed to keep releasing energy from sugar."
+            },
+            {
+              "symbol": "PDHA1",
+              "job": "Use fuel from sugar",
+              "role": "Helps turn pyruvate into acetyl-CoA, a small molecule mitochondria can use as fuel."
+            },
+            {
+              "symbol": "CPT1A",
+              "job": "Prepare fat for transport",
+              "role": "Attaches long-chain fatty acids to carnitine, part of the transport system that brings this fuel into mitochondria."
+            }
+          ],
+          "sources": [
+            {
+              "label": "How cells prepare fat for mitochondria",
+              "url": "https://medlineplus.gov/genetics/gene/cpt2/"
+            },
+            {
+              "label": "Where glucose breakdown begins",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470170/"
+            },
+            {
+              "label": "How mitochondria use pyruvate",
+              "url": "https://medlineplus.gov/genetics/gene/pdha1/"
+            }
+          ]
+        },
+        {
+          "id": "make-atp",
+          "label": "Make ATP in mitochondria",
+          "summary": "A tiny rotary enzyme called ATP synthase uses flowing hydrogen ions to rebuild ATP. One part comes from mitochondrial DNA and another from chromosome 12.",
+          "shown": "CS and SDHA help draw energy from fuel. MT-CO1 helps pass electrons to oxygen. MT-ATP6 and ATP5F1B work in different parts of the same ATP-making enzyme.",
+          "coverageNote": "Other proteins pump hydrogen ions across the inner mitochondrial membrane. The ions flow back through ATP synthase, powering ATP production.",
+          "scope": "ATP synthase also needs a rotating ring and central shaft. Other proteins bring ADP and phosphate into mitochondria.",
+          "cards": [
+            {
+              "symbol": "CS",
+              "job": "Start the fuel cycle",
+              "role": "Makes citrate, the first product in a cycle that extracts energy from fuel."
+            },
+            {
+              "symbol": "SDHA",
+              "job": "Feed in electrons",
+              "role": "Takes electrons from a fuel molecule called succinate and feeds them into the respiratory chain."
+            },
+            {
+              "symbol": "MT-CO1",
+              "job": "Use oxygen",
+              "role": "Helps turn oxygen into water at the end of the chain and build up hydrogen ions across the membrane."
+            },
+            {
+              "symbol": "MT-ATP6",
+              "job": "Guide hydrogen ions",
+              "role": "Encoded by mitochondrial DNA. Helps guide hydrogen ions back across the membrane as ATP synthase turns."
+            },
+            {
+              "symbol": "ATP5F1B",
+              "job": "Assemble ATP",
+              "role": "Encoded on chromosome 12. Its copies form the sites where the spinning enzyme joins ADP and phosphate to make ATP."
+            }
+          ],
+          "sources": [
+            {
+              "label": "How a hydrogen-ion gradient powers ATP synthase",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK26894/"
+            },
+            {
+              "label": "Mitochondrial and nuclear contributions to ATP synthase",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6056720/"
+            }
+          ]
+        }
+      ],
+      "summary": "A meal supplies fuel. Mitochondria use energy from that fuel to rebuild ATP, the molecule muscles spend when they pull and cells spend when they pump ions.",
+      "shown": "Follow digestion, the use of sugar and fat, and the parts of the ATP-making enzyme encoded by two different genomes.",
+      "scope": "Other proteins digest food, carry nutrients and move electrons along the respiratory chain.",
+      "coverageNote": "These examples cover three parts of the journey from food to ATP. Each part needs additional proteins."
+    },
+    {
+      "id": "movement",
+      "title": "Exercise and working muscles",
+      "proteins": [
+        {
+          "id": "ENSG00000143632",
+          "symbol": "ACTA1",
+          "name": "Skeletal muscle actin",
+          "role": "Builds the thin actin strands that myosin motors pull past thicker strands to shorten a muscle fiber.",
+          "url": "https://medlineplus.gov/genetics/gene/acta1/",
+          "accession": "P68133"
+        },
+        {
+          "id": "ENSG00000125414",
+          "symbol": "MYH2",
+          "name": "Myosin heavy chain IIa",
+          "role": "In fast muscle fibers, this part of the myosin motor uses ATP to pull against actin.",
+          "url": "https://www.uniprot.org/uniprotkb/Q9UKX2/entry",
+          "accession": "Q9UKX2"
+        },
+        {
+          "id": "ENSG00000155657",
+          "symbol": "TTN",
+          "name": "Titin",
+          "role": "A giant spring-like protein that resists excess stretch and helps a muscle fiber recoil.",
+          "url": "https://medlineplus.gov/genetics/gene/ttn/",
+          "accession": "Q8WZ42"
+        },
+        {
+          "id": "ENSG00000183091",
+          "symbol": "NEB",
+          "name": "Nebulin",
+          "role": "Runs alongside thin actin strands in skeletal muscle and helps set their length.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19346529/",
+          "accession": "P20929"
+        },
+        {
+          "id": "ENSG00000198947",
+          "symbol": "DMD",
+          "name": "Dystrophin",
+          "role": "Links the muscle cell’s inner framework to its surface so repeated pulls put less strain on the membrane.",
+          "url": "https://medlineplus.gov/genetics/gene/dmd/",
+          "accession": "P11532"
+        },
+        {
+          "id": "ENSG00000196218",
+          "symbol": "RYR1",
+          "name": "Ryanodine receptor 1",
+          "role": "Opens a channel that releases stored calcium inside a skeletal muscle cell, triggering contraction.",
+          "url": "https://medlineplus.gov/genetics/gene/ryr1/",
+          "accession": "P21817"
+        },
+        {
+          "id": "ENSG00000196296",
+          "symbol": "ATP2A1",
+          "name": "Calcium pump SERCA1",
+          "role": "Spends ATP to pump calcium back into storage so a fast muscle fiber can relax between contractions.",
+          "url": "https://medlineplus.gov/genetics/gene/atp2a1/",
+          "accession": "O14983"
+        },
+        {
+          "id": "ENSG00000130595",
+          "symbol": "TNNT3",
+          "name": "Fast skeletal troponin T",
+          "role": "Helps attach the calcium-sensitive troponin switch to thin strands in fast skeletal muscle.",
+          "url": "https://medlineplus.gov/genetics/gene/tnnt3/",
+          "accession": "P45378"
+        },
+        {
+          "id": "ENSG00000104879",
+          "symbol": "CKM",
+          "name": "Muscle creatine kinase",
+          "role": "When demand for ATP jumps, this enzyme transfers a phosphate from phosphocreatine to ADP to refill ATP quickly.",
+          "url": "https://www.uniprot.org/uniprotkb/P06732/entry",
+          "accession": "P06732"
+        },
+        {
+          "id": "ENSG00000068976",
+          "symbol": "PYGM",
+          "name": "Muscle glycogen phosphorylase",
+          "role": "Releases sugar units from glycogen stored in muscle so the working fiber can use its own fuel.",
+          "url": "https://medlineplus.gov/genetics/gene/pygm/",
+          "accession": "P11217"
+        },
+        {
+          "id": "ENSG00000109819",
+          "symbol": "PPARGC1A",
+          "name": "PGC-1α",
+          "role": "Helps switch on groups of genes that build and maintain mitochondria. Human muscle samples show a temporary rise in its RNA after endurance exercise.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2342594/",
+          "accession": "Q9UBK2"
+        }
+      ],
+      "chooser": "Choose a muscle task",
+      "topics": [
+        {
+          "id": "move-muscle",
+          "label": "Contract and relax",
+          "summary": "A brief pulse of calcium lets muscle motors pull. Clearing that calcium lets the same fiber relax in time for the next movement.",
+          "shown": "These proteins release calcium, control access to the pulling strands, provide the moving parts and pump calcium away.",
+          "coverageNote": "Other proteins pass the signal from the nerve to the muscle and help calcium switch on the pull.",
+          "scope": "Acetylcholine receptors receive the nerve’s message. Troponin C binds calcium, and tropomyosin shifts to expose the motor’s binding sites.",
+          "cards": [
+            {
+              "symbol": "RYR1",
+              "job": "Release calcium",
+              "role": "Opens a channel so calcium can leave storage and start a contraction."
+            },
+            {
+              "symbol": "TNNT3",
+              "job": "Position the switch",
+              "role": "Holds part of the calcium-sensitive switch on the thin strands of fast muscle fibers."
+            },
+            {
+              "symbol": "ACTA1",
+              "job": "Build the pulling strand",
+              "role": "Forms thin actin strands that myosin grips during each contraction."
+            },
+            {
+              "symbol": "MYH2",
+              "job": "Power the pull",
+              "role": "Uses ATP as part of a motor that pulls on actin in fast muscle fibers."
+            },
+            {
+              "symbol": "ATP2A1",
+              "job": "Reset for the next pull",
+              "role": "Uses ATP to return calcium to storage, allowing the fiber to relax."
+            }
+          ]
+        },
+        {
+          "id": "support-muscle",
+          "label": "Stretch without damage",
+          "summary": "When a muscle lengthens under load, its fibers need to stretch, stay aligned and protect the membrane around each cell.",
+          "shown": "Titin acts as a spring, nebulin helps size the thin strands and dystrophin supports the cell surface.",
+          "coverageNote": "Other structural proteins anchor these strands inside the muscle fiber.",
+          "scope": "For example, alpha-actinin anchors thin filaments where the repeating pulling units meet.",
+          "cards": [
+            {
+              "symbol": "TTN",
+              "job": "Resist stretch",
+              "role": "Spans part of each repeating muscle unit and helps it spring back after a stretch."
+            },
+            {
+              "symbol": "NEB",
+              "job": "Set strand length",
+              "role": "Runs along the thin strands and helps them grow to the right length."
+            },
+            {
+              "symbol": "DMD",
+              "job": "Protect the surface",
+              "role": "Connects the inner framework to the membrane and surrounding tissue, helping it withstand repeated pulls."
+            }
+          ]
+        },
+        {
+          "id": "fuel-muscle",
+          "label": "Fuel a working muscle",
+          "summary": "When you accelerate on a bike, your muscles need ATP immediately. They can refill it from a phosphate reserve while also drawing on stored sugar and mitochondria.",
+          "shown": "CKM rapidly transfers phosphate to ADP. PYGM releases fuel from the muscle’s glycogen stores.",
+          "coverageNote": "Mitochondria also replenish ATP during exercise. The mix of fuel sources changes with exercise intensity and duration.",
+          "scope": "Other enzymes break down the sugar released from glycogen. Mitochondrial ATP synthase makes ATP using energy from sugar and fat.",
+          "cards": [
+            {
+              "symbol": "CKM",
+              "job": "Refill ATP quickly",
+              "role": "Transfers phosphate from phosphocreatine to ADP, giving a working fiber a quick way to make ATP."
+            },
+            {
+              "symbol": "PYGM",
+              "job": "Tap the sugar reserve",
+              "role": "Breaks sugar units off glycogen, the fuel stored inside the muscle itself."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Muscle energy during exercise",
+              "url": "https://www.nature.com/articles/s42255-020-0251-4"
+            }
+          ]
+        },
+        {
+          "id": "training",
+          "label": "Adapt to endurance exercise",
+          "summary": "A workout can briefly change which genes a muscle reads. In a study of seven men, researchers measured a temporary rise in PGC-1α RNA in thigh muscle after endurance exercise.",
+          "shown": "PGC-1α works with gene-regulating proteins involved in building and maintaining mitochondria.",
+          "coverageNote": "Training involves many signals. A single muscle RNA reading cannot tell how much endurance someone will gain.",
+          "scope": "The study sampled thigh muscle before and after exercise. The atlas body map has no skeletal muscle sample.",
+          "cards": [
+            {
+              "symbol": "PPARGC1A",
+              "job": "Coordinate mitochondrial genes",
+              "role": "Its protein works with other gene switches. Researchers saw a temporary rise in this gene’s RNA in exercised human muscle."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Human muscle after endurance exercise · Pilegaard et al.",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2342594/"
+            },
+            {
+              "label": "PGC-1α in trained human muscle after endurance exercise",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/20106991/"
+            }
+          ]
+        }
+      ],
+      "summary": "With each pedal stroke, muscle fibers use ATP to pull. They also use ATP to pump calcium back into storage so they can relax.",
+      "shown": "Follow the proteins that replenish ATP, control each pull, support stretched fibers and help muscles adapt to training.",
+      "scope": "Motor nerves activate the fibers. The heart, lungs and blood help supply them with oxygen during sustained effort.",
+      "coverageNote": "These are examples from working muscle. Nerves, oxygen delivery and many other proteins also shape exercise capacity."
+    },
+    {
+      "id": "immunity",
+      "title": "How cells fight infection",
+      "proteins": [
+        {
+          "id": "ENSG00000090382",
+          "symbol": "LYZ",
+          "name": "Lysozyme",
+          "role": "Cuts chemical links in the walls of some bacteria, making their protective layer easier to break.",
+          "url": "https://www.uniprot.org/uniprotkb/P61626/entry",
+          "accession": "P61626"
+        },
+        {
+          "id": "ENSG00000125730",
+          "symbol": "C3",
+          "name": "Complement C3",
+          "role": "Once C3 is cut, one of its fragments sticks to a microbe and marks it for immune cells to engulf.",
+          "url": "https://medlineplus.gov/genetics/gene/c3/",
+          "accession": "P01024"
+        },
+        {
+          "id": "ENSG00000165471",
+          "symbol": "MBL2",
+          "name": "Mannose-binding lectin",
+          "role": "Binds repeating sugar patterns on some microbes and sets a chain of defensive proteins in motion.",
+          "url": "https://medlineplus.gov/genetics/gene/mbl2/",
+          "accession": "P11226"
+        },
+        {
+          "id": "ENSG00000136869",
+          "symbol": "TLR4",
+          "name": "Toll-like receptor 4",
+          "role": "Helps recognize a molecule on the outer surface of certain bacteria and starts a warning inside an immune cell.",
+          "url": "https://www.uniprot.org/uniprotkb/O00206/entry",
+          "accession": "O00206"
+        },
+        {
+          "id": "ENSG00000107201",
+          "symbol": "RIGI",
+          "name": "RIG-I",
+          "role": "Recognizes features of viral RNA inside a cell and signals that the cell should start antiviral defenses.",
+          "url": "https://www.uniprot.org/uniprotkb/O95786/entry",
+          "accession": "O95786"
+        },
+        {
+          "id": "ENSG00000171855",
+          "symbol": "IFNB1",
+          "name": "Interferon beta",
+          "role": "Carries a warning to cells with an interferon receptor, prompting them to switch on genes that make viral copying harder.",
+          "url": "https://www.uniprot.org/uniprotkb/P01574/entry",
+          "accession": "P01574"
+        },
+        {
+          "id": "ENSG00000166710",
+          "symbol": "B2M",
+          "name": "Beta-2-microglobulin",
+          "role": "Helps assemble a surface molecule that displays fragments from inside a cell. Some fragments can reveal a viral infection.",
+          "url": "https://www.uniprot.org/uniprotkb/P61769/entry",
+          "accession": "P61769"
+        },
+        {
+          "id": "ENSG00000204287",
+          "symbol": "HLA-DRA",
+          "name": "HLA-DR alpha chain",
+          "role": "Joins another protein chain to hold a small protein fragment on display where a helper T cell can inspect it.",
+          "url": "https://www.uniprot.org/uniprotkb/P01903/entry",
+          "accession": "P01903"
+        },
+        {
+          "id": "ENSG00000010610",
+          "symbol": "CD4",
+          "name": "CD4 co-receptor",
+          "role": "Helps a T cell stay in contact with the display molecule and respond when its own receptor recognizes the fragment.",
+          "url": "https://www.uniprot.org/uniprotkb/P01730/entry",
+          "accession": "P01730"
+        },
+        {
+          "id": "ENSG00000180644",
+          "symbol": "PRF1",
+          "name": "Perforin",
+          "role": "Makes pores that help killer immune cells deliver enzymes into a target cell, where those enzymes trigger cell death.",
+          "url": "https://medlineplus.gov/genetics/gene/prf1/",
+          "accession": "P14222"
+        }
+      ],
+      "chooser": "Choose a task",
+      "topics": [
+        {
+          "id": "fight-bacteria",
+          "label": "Fight bacteria",
+          "summary": "Some immune proteins recognize patterns on bacteria. Others coat them or weaken their walls so immune cells can clear them.",
+          "scope": "Receptors on immune cells recognize the tags and help the cells engulf the bacteria.",
+          "cards": [
+            {
+              "symbol": "TLR4",
+              "job": "Sense bacteria",
+              "role": "Helps recognize a molecule on the outer surface of certain bacteria and starts a warning inside an immune cell."
+            },
+            {
+              "symbol": "MBL2",
+              "job": "Recognize a surface",
+              "role": "Binds repeating sugar patterns on some microbes and sets a chain of defensive proteins in motion."
+            },
+            {
+              "symbol": "C3",
+              "job": "Tag a microbe",
+              "role": "Once C3 is cut, one of its fragments sticks to a microbe and marks it for immune cells to engulf."
+            },
+            {
+              "symbol": "LYZ",
+              "job": "Weaken bacterial walls",
+              "role": "Cuts chemical links in the walls of some bacteria, making their protective layer easier to break."
+            }
+          ],
+          "shown": "Explore bacterial sensing, tagging, and damage to the protective wall of some bacteria.",
+          "coverageNote": "These proteins detect or mark bacteria. Other proteins help immune cells take up and destroy them."
+        },
+        {
+          "id": "warn-about-viruses",
+          "label": "Warn nearby cells",
+          "summary": "When a cell detects viral RNA, it can send a warning that helps nearby cells prepare defenses before the virus reaches them.",
+          "scope": "An interferon receptor and signaling proteins switch on antiviral genes inside the receiving cell.",
+          "cards": [
+            {
+              "symbol": "RIGI",
+              "job": "Detect viral RNA",
+              "role": "Recognizes features of viral RNA inside a cell and signals that the cell should start antiviral defenses."
+            },
+            {
+              "symbol": "IFNB1",
+              "job": "Warn nearby cells",
+              "role": "Carries a warning to cells with an interferon receptor, prompting them to switch on genes that make viral copying harder."
+            }
+          ],
+          "shown": "RIG-I senses RNA inside a cell. Interferon beta carries a warning to other cells.",
+          "coverageNote": "A sensor and a warning signal are featured. Other proteins let the next cell receive and act on that warning."
+        },
+        {
+          "id": "alert-helper-cells",
+          "label": "Alert helper T cells",
+          "summary": "An immune cell can display a tiny piece of a germ on its surface. A helper T cell that recognizes the piece can coordinate a wider response.",
+          "scope": "The T-cell receptor recognizes a particular fragment paired with the display molecule.",
+          "cards": [
+            {
+              "symbol": "HLA-DRA",
+              "job": "Display a fragment",
+              "role": "Joins another protein chain to hold a small protein fragment on display where a helper T cell can inspect it."
+            },
+            {
+              "symbol": "CD4",
+              "job": "Help the T cell respond",
+              "role": "Helps a T cell stay in contact with the display molecule and respond when its own receptor recognizes the fragment."
+            }
+          ],
+          "shown": "One protein helps hold the fragment on display. Another helps the T cell respond to the encounter.",
+          "coverageNote": "The display and a helper protein are featured. A separate T-cell receptor recognizes the specific fragment."
+        },
+        {
+          "id": "remove-infected-cells",
+          "label": "Remove infected cells",
+          "summary": "A virus needs a living cell to make more copies. Killer immune cells can trigger the death of an infected cell and interrupt that process.",
+          "scope": "Granzymes are enzymes that enter the target cell and trigger its own cell-death machinery.",
+          "cards": [
+            {
+              "symbol": "B2M",
+              "job": "Display cell contents",
+              "role": "Helps assemble a surface molecule that displays fragments from inside a cell. Some fragments can reveal a viral infection."
+            },
+            {
+              "symbol": "PRF1",
+              "job": "Deliver the attack",
+              "role": "Makes pores that help killer immune cells deliver enzymes into a target cell, where those enzymes trigger cell death."
+            }
+          ],
+          "shown": "One protein helps display evidence of infection. Another helps deliver the enzymes that trigger cell death.",
+          "coverageNote": "Two jobs are featured. Other proteins recognize the target and trigger its death."
+        }
+      ],
+      "summary": "A cell can detect a germ, warn its neighbors, or show other immune cells a piece of what it has found.",
+      "shown": "Explore bacterial detection, antiviral warnings, and how immune cells identify or remove infected cells.",
+      "scope": "Antibodies, their receptors, and other defenses also help recognize and clear infections.",
+      "coverageNote": "These are selected defenses. Antibodies and many other immune proteins work alongside them."
+    },
+    {
+      "id": "tissue-structure",
+      "title": "What gives tissues their strength",
+      "proteins": [
+        {
+          "id": "ENSG00000108821",
+          "symbol": "COL1A1",
+          "name": "Type I collagen alpha-1 chain",
+          "role": "Usually supplies two of the three chains in type I collagen, the strong fiber framework in bones and tendons.",
+          "url": "https://medlineplus.gov/genetics/gene/col1a1/",
+          "accession": "P02452"
+        },
+        {
+          "id": "ENSG00000164692",
+          "symbol": "COL1A2",
+          "name": "Type I collagen alpha-2 chain",
+          "role": "Usually supplies the third chain in a type I collagen molecule. The chains twist together into a strong triple strand.",
+          "url": "https://medlineplus.gov/genetics/gene/col1a2/",
+          "accession": "P08123"
+        },
+        {
+          "id": "ENSG00000168542",
+          "symbol": "COL3A1",
+          "name": "Type III collagen alpha-1 chain",
+          "role": "Helps form type III collagen fibers, which give soft tissues such as blood vessel walls strength.",
+          "url": "https://medlineplus.gov/genetics/gene/col3a1/",
+          "accession": "P02461"
+        },
+        {
+          "id": "ENSG00000049540",
+          "symbol": "ELN",
+          "name": "Elastin",
+          "role": "Elastic fibers containing elastin let an artery stretch as blood enters and spring back between heartbeats.",
+          "url": "https://medlineplus.gov/genetics/gene/eln/",
+          "accession": "P15502"
+        },
+        {
+          "id": "ENSG00000166147",
+          "symbol": "FBN1",
+          "name": "Fibrillin-1",
+          "role": "Forms fine strands that support tissues and provide a scaffold on which stretchy elastin fibers can assemble.",
+          "url": "https://medlineplus.gov/genetics/gene/fbn1/",
+          "accession": "P35555"
+        },
+        {
+          "id": "ENSG00000186847",
+          "symbol": "KRT14",
+          "name": "Keratin 14",
+          "role": "Pairs with keratin 5 to form strong fibers inside cells near the base of the skin’s outer layer.",
+          "url": "https://medlineplus.gov/genetics/gene/krt14/",
+          "accession": "P02533"
+        },
+        {
+          "id": "ENSG00000143631",
+          "symbol": "FLG",
+          "name": "Filaggrin",
+          "role": "Skin cells cut a larger protein called profilaggrin into filaggrin. Filaggrin bundles keratin fibers as the outer skin barrier forms.",
+          "url": "https://medlineplus.gov/genetics/gene/flg/",
+          "accession": "P20930"
+        },
+        {
+          "id": "ENSG00000134760",
+          "symbol": "DSG1",
+          "name": "Desmoglein-1",
+          "role": "Helps attach skin cells to each other so the outer layer can resist pulling and rubbing.",
+          "url": "https://www.uniprot.org/uniprotkb/Q02413/entry",
+          "accession": "Q02413"
+        },
+        {
+          "id": "ENSG00000242252",
+          "symbol": "BGLAP",
+          "name": "Osteocalcin",
+          "role": "Binds the calcium-rich mineral in the material surrounding bone cells.",
+          "url": "https://www.uniprot.org/uniprotkb/P02818/entry",
+          "accession": "P02818"
+        },
+        {
+          "id": "ENSG00000113083",
+          "symbol": "LOX",
+          "name": "Lysyl oxidase",
+          "role": "Starts the chemical changes that link collagen or elastin molecules together, helping their fibers withstand strain.",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/4015",
+          "accession": "P28300"
+        }
+      ],
+      "chooser": "Choose a task",
+      "topics": [
+        {
+          "id": "build-bone",
+          "label": "Build strong bones",
+          "summary": "Bone needs both toughness and hardness. Collagen gives it a fibrous framework, and mineral crystals help it resist compression.",
+          "scope": "Other enzymes, including alkaline phosphatase, help new bone mineralize.",
+          "cards": [
+            {
+              "symbol": "COL1A1",
+              "job": "Build the collagen strand",
+              "role": "Usually supplies two of the three chains in type I collagen, the strong fiber framework in bones and tendons."
+            },
+            {
+              "symbol": "COL1A2",
+              "job": "Complete the triple strand",
+              "role": "Usually supplies the third chain in a type I collagen molecule. The chains twist together into a strong triple strand."
+            },
+            {
+              "symbol": "BGLAP",
+              "job": "Bind bone mineral",
+              "role": "Binds the calcium-rich mineral in the material surrounding bone cells."
+            }
+          ],
+          "shown": "Two protein chains form the main collagen in bone. A third protein binds to bone mineral.",
+          "coverageNote": "These proteins help form the framework. Additional enzymes help deposit the mineral that hardens it."
+        },
+        {
+          "id": "support-arteries",
+          "label": "Help arteries stretch",
+          "summary": "The pulse you feel at your wrist is a pressure wave traveling along an artery. Artery walls stretch with each heartbeat and recoil between beats.",
+          "scope": "Fibulin-5 is among the additional proteins needed to build elastic fibers.",
+          "cards": [
+            {
+              "symbol": "COL3A1",
+              "job": "Support vessel walls",
+              "role": "Helps form type III collagen fibers, which give soft tissues such as blood vessel walls strength."
+            },
+            {
+              "symbol": "FBN1",
+              "job": "Support elastic fibers",
+              "role": "Forms fine strands that support tissues and provide a scaffold on which stretchy elastin fibers can assemble."
+            },
+            {
+              "symbol": "ELN",
+              "job": "Allow recoil",
+              "role": "Elastic fibers containing elastin let an artery stretch as blood enters and spring back between heartbeats."
+            },
+            {
+              "symbol": "LOX",
+              "job": "Strengthen fibers",
+              "role": "Starts the chemical changes that link collagen or elastin molecules together, helping their fibers withstand strain."
+            }
+          ],
+          "shown": "Collagen provides support, elastin stretches, and two other proteins help assemble or strengthen the fibers.",
+          "coverageNote": "Four structural jobs are featured. Other proteins help assemble the elastic fibers in the wall."
+        },
+        {
+          "id": "protect-skin",
+          "label": "Protect the skin",
+          "summary": "The surface of your skin needs to withstand friction and keep water in. Fibers inside skin cells and fasteners between them help it do both.",
+          "scope": "Lipids between cells also help prevent water loss. Making those lipids requires other enzymes.",
+          "cards": [
+            {
+              "symbol": "KRT14",
+              "job": "Reinforce skin cells",
+              "role": "Pairs with keratin 5 to form strong fibers inside cells near the base of the skin’s outer layer."
+            },
+            {
+              "symbol": "DSG1",
+              "job": "Fasten cells together",
+              "role": "Helps attach skin cells to each other so the outer layer can resist pulling and rubbing."
+            },
+            {
+              "symbol": "FLG",
+              "job": "Build the barrier",
+              "role": "Skin cells cut a larger protein called profilaggrin into filaggrin. Filaggrin bundles keratin fibers as the outer skin barrier forms."
+            }
+          ],
+          "shown": "Keratin reinforces skin cells, desmoglein connects them, and filaggrin helps the outer barrier form.",
+          "coverageNote": "These examples focus on proteins. Fats between the outer skin cells also help seal in water."
+        }
+      ],
+      "summary": "Bone carries weight, an artery stretches with each beat, and skin holds in water. Different proteins give each tissue the properties it needs.",
+      "shown": "Explore the fibers in bone and arteries, and the fasteners that hold skin cells together.",
+      "scope": "Other enzymes help deposit bone mineral and make the fats that seal gaps in the skin barrier.",
+      "coverageNote": "These examples focus on structural proteins. Minerals harden bone, and fats help waterproof skin."
+    },
+    {
+      "id": "dna-repair",
+      "title": "How cells copy and repair DNA",
+      "proteins": [
+        {
+          "id": "ENSG00000132646",
+          "symbol": "PCNA",
+          "name": "DNA sliding clamp",
+          "role": "Forms a ring around DNA that keeps the copying enzyme attached as it adds more letters.",
+          "url": "https://www.uniprot.org/uniprotkb/P12004/entry",
+          "accession": "P12004"
+        },
+        {
+          "id": "ENSG00000101868",
+          "symbol": "POLA1",
+          "name": "DNA polymerase alpha catalytic subunit",
+          "role": "Adds a short stretch of DNA onto an RNA starter so another enzyme can take over and keep copying.",
+          "url": "https://www.uniprot.org/uniprotkb/P09884/entry",
+          "accession": "P09884"
+        },
+        {
+          "id": "ENSG00000062822",
+          "symbol": "POLD1",
+          "name": "DNA polymerase delta catalytic subunit",
+          "role": "Builds DNA on the strand copied in short pieces. It can also remove a wrong letter it has just added.",
+          "url": "https://www.uniprot.org/uniprotkb/P28340/entry",
+          "accession": "P28340"
+        },
+        {
+          "id": "ENSG00000105486",
+          "symbol": "LIG1",
+          "name": "DNA ligase 1",
+          "role": "Seals the join between adjacent pieces of copied DNA once all the DNA letters are in place.",
+          "url": "https://www.uniprot.org/uniprotkb/P18858/entry",
+          "accession": "P18858"
+        },
+        {
+          "id": "ENSG00000095002",
+          "symbol": "MSH2",
+          "name": "Mismatch repair protein MSH2",
+          "role": "Works with a partner to spot DNA letters paired incorrectly during copying.",
+          "url": "https://medlineplus.gov/genetics/gene/msh2/",
+          "accession": "P43246"
+        },
+        {
+          "id": "ENSG00000076242",
+          "symbol": "MLH1",
+          "name": "Mismatch repair protein MLH1",
+          "role": "Works with another protein to coordinate removal and replacement of the DNA stretch containing a mismatch.",
+          "url": "https://medlineplus.gov/genetics/gene/mlh1/",
+          "accession": "P40692"
+        },
+        {
+          "id": "ENSG00000114026",
+          "symbol": "OGG1",
+          "name": "DNA repair enzyme OGG1",
+          "role": "Cuts out a common damaged form of guanine, the letter G, leaving a site other enzymes can refill.",
+          "url": "https://www.uniprot.org/uniprotkb/O15527/entry",
+          "accession": "O15527"
+        },
+        {
+          "id": "ENSG00000154767",
+          "symbol": "XPC",
+          "name": "DNA damage sensor XPC",
+          "role": "Helps recognize distorted DNA, including damage caused by ultraviolet light, so other proteins can remove the damaged stretch.",
+          "url": "https://medlineplus.gov/genetics/gene/xpc/",
+          "accession": "Q01831"
+        },
+        {
+          "id": "ENSG00000139618",
+          "symbol": "BRCA2",
+          "name": "DNA repair protein BRCA2",
+          "role": "Helps load RAD51 onto a DNA strand at a break so the cell can search for an intact matching copy.",
+          "url": "https://medlineplus.gov/genetics/gene/brca2/",
+          "accession": "P51587"
+        },
+        {
+          "id": "ENSG00000051180",
+          "symbol": "RAD51",
+          "name": "DNA repair protein RAD51",
+          "role": "Builds a protein filament on DNA that helps a broken strand find and pair with an intact matching sequence.",
+          "url": "https://medlineplus.gov/genetics/gene/rad51/",
+          "accession": "Q06609"
+        }
+      ],
+      "chooser": "Choose a task",
+      "topics": [
+        {
+          "id": "copy-dna",
+          "label": "Copy DNA",
+          "summary": "Before a cell divides, it copies each chromosome. On one strand it has to build short stretches of DNA and then join them together.",
+          "scope": "Helicase separates the original strands, and primase makes the short RNA starters.",
+          "cards": [
+            {
+              "symbol": "POLA1",
+              "job": "Start a new DNA stretch",
+              "role": "Adds a short stretch of DNA onto an RNA starter so another enzyme can take over and keep copying."
+            },
+            {
+              "symbol": "PCNA",
+              "job": "Hold the enzyme in place",
+              "role": "Forms a ring around DNA that keeps the copying enzyme attached as it adds more letters."
+            },
+            {
+              "symbol": "POLD1",
+              "job": "Copy and proofread",
+              "role": "Builds DNA on the strand copied in short pieces. It can also remove a wrong letter it has just added."
+            },
+            {
+              "symbol": "LIG1",
+              "job": "Join DNA pieces",
+              "role": "Seals the join between adjacent pieces of copied DNA once all the DNA letters are in place."
+            }
+          ],
+          "shown": "Start a DNA stretch, hold the copying enzyme in place, extend the strand, and seal a join.",
+          "coverageNote": "Four copying jobs are featured. Other proteins open the original DNA and provide the starters.",
+          "sources": [
+            {
+              "label": "How DNA ligase joins copied DNA",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12000876/"
+            }
+          ]
+        },
+        {
+          "id": "fix-copying-errors",
+          "label": "Fix copying mistakes",
+          "summary": "If the wrong DNA letters pair up during copying, a repair team can find the mismatch and replace a stretch of the new strand.",
+          "scope": "Other enzymes remove the faulty stretch, copy the correct sequence, and seal the new strand.",
+          "cards": [
+            {
+              "symbol": "MSH2",
+              "job": "Find a mismatch",
+              "role": "Works with a partner to spot DNA letters paired incorrectly during copying."
+            },
+            {
+              "symbol": "MLH1",
+              "job": "Coordinate the repair",
+              "role": "Works with another protein to coordinate removal and replacement of the DNA stretch containing a mismatch."
+            }
+          ],
+          "shown": "MSH2 helps recognize a mismatch. MLH1 helps bring in the machinery to repair it.",
+          "coverageNote": "These examples find and coordinate repair. Other enzymes remove the error and rebuild the DNA."
+        },
+        {
+          "id": "repair-damage",
+          "label": "Repair damaged DNA",
+          "summary": "UV light can distort neighboring DNA letters. Chemical reactions in a cell can damage a single letter instead. These problems call for different repairs.",
+          "scope": "Other enzymes remove damaged stretches or fill the resulting gaps and seal the strand.",
+          "cards": [
+            {
+              "symbol": "XPC",
+              "job": "Recognize a distortion",
+              "role": "Helps recognize distorted DNA, including damage caused by ultraviolet light, so other proteins can remove the damaged stretch."
+            },
+            {
+              "symbol": "OGG1",
+              "job": "Remove a damaged letter",
+              "role": "Cuts out a common damaged form of guanine, the letter G, leaving a site other enzymes can refill."
+            }
+          ],
+          "shown": "XPC helps find a distortion. OGG1 removes one common damaged form of guanine, the DNA letter G.",
+          "coverageNote": "Two different repair routes are shown. Both need additional enzymes to finish restoring the DNA."
+        },
+        {
+          "id": "mend-a-break",
+          "label": "Mend broken DNA",
+          "summary": "A break through both DNA strands can leave missing information. A cell can sometimes rebuild it by using a matching DNA copy as a guide.",
+          "scope": "Other proteins prepare the broken ends and copy the intact sequence to restore the damaged region.",
+          "cards": [
+            {
+              "symbol": "BRCA2",
+              "job": "Prepare the broken strand",
+              "role": "Helps load RAD51 onto a DNA strand at a break so the cell can search for an intact matching copy."
+            },
+            {
+              "symbol": "RAD51",
+              "job": "Find the matching copy",
+              "role": "Builds a protein filament on DNA that helps a broken strand find and pair with an intact matching sequence."
+            }
+          ],
+          "shown": "BRCA2 helps load RAD51. RAD51 then searches for an intact DNA sequence that matches the damaged region.",
+          "coverageNote": "These examples help find a matching copy. Other proteins prepare the break and rebuild the missing DNA."
+        }
+      ],
+      "summary": "Copying a chromosome can leave two DNA letters paired incorrectly. Sunlight can also damage DNA. Cells use different repair tools for these two problems.",
+      "shown": "Follow DNA copying, correction of a copying error, repair of damaged letters, or repair of a break in both strands.",
+      "scope": "Additional enzymes open the original DNA, remove damaged stretches, and finish rebuilding them.",
+      "coverageNote": "The examples show selected jobs in copying and repair. Each repair route needs other proteins to finish the job."
+    },
+    {
+      "id": "memory",
+      "title": "Learning and memory",
+      "chooser": "Choose a change at a synapse",
+      "summary": "In a human study, some neurons that responded to a person’s photo also began responding to a place pictured alongside them. How can connections between brain cells change as we learn?",
+      "shown": "Four proteins help synapses, the contact points between neurons, grow or respond more strongly. Experiments in rodent brain tissue show how individual proteins take part.",
+      "scope": "Other proteins can weaken connections or help a change last. A memory involves many connected cells.",
+      "coverageNote": "These are examples of how connections change. An RNA reading cannot tell how well someone remembers.",
+      "proteins": [
+        {
+          "id": "ENSG00000176697",
+          "symbol": "BDNF",
+          "name": "Brain-derived neurotrophic factor (BDNF)",
+          "role": "Cells cut a precursor into mature BDNF, a signal that can help active connections grow stronger.",
+          "url": "https://medlineplus.gov/genetics/gene/bdnf/",
+          "accession": "P23560"
+        },
+        {
+          "id": "ENSG00000148053",
+          "symbol": "NTRK2",
+          "name": "BDNF receptor (TrkB)",
+          "role": "Receives the BDNF signal and triggers changes inside the neuron that can strengthen a connection.",
+          "url": "https://www.uniprot.org/uniprotkb/Q16620/entry",
+          "accession": "Q16620"
+        },
+        {
+          "id": "ENSG00000070808",
+          "symbol": "CAMK2A",
+          "name": "Calcium-sensitive enzyme (CaMKIIα)",
+          "role": "Responds to a rise in calcium inside a neuron and helps strengthen an active connection.",
+          "url": "https://www.uniprot.org/uniprotkb/Q9UQM7/entry",
+          "accession": "Q9UQM7"
+        },
+        {
+          "id": "ENSG00000155511",
+          "symbol": "GRIA1",
+          "name": "AMPA receptor subunit (GluA1)",
+          "role": "Forms part of a channel that opens when glutamate binds. Adding AMPA receptors can make the receiving neuron respond more strongly.",
+          "url": "https://www.uniprot.org/uniprotkb/P42261/entry",
+          "accession": "P42261"
+        }
+      ],
+      "topics": [
+        {
+          "id": "grow-a-connection",
+          "label": "Grow a connection",
+          "summary": "A tiny bump on a neuron’s receiving branch can grow with activity. In rodent brain slices, researchers saw BDNF activate its receptor on that same bump, called a spine.",
+          "shown": "One protein supplies a growth signal. The other is the receptor that picks it up.",
+          "scope": "Other proteins reshape the physical structure of the synapse. This experiment followed individual connections in brain tissue.",
+          "coverageNote": "Other proteins rebuild the connection after it receives the BDNF signal.",
+          "cards": [
+            {
+              "symbol": "BDNF",
+              "job": "Send a growth signal",
+              "role": "A neuron can release mature BDNF from an active connection to help it grow stronger."
+            },
+            {
+              "symbol": "NTRK2",
+              "job": "Receive BDNF",
+              "role": "Its receptor, called TrkB, senses BDNF and can trigger growth at that connection."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Rodent brain study · growth at one synapse",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27680698/"
+            },
+            {
+              "label": "MedlinePlus · BDNF",
+              "url": "https://medlineplus.gov/genetics/gene/bdnf/"
+            }
+          ]
+        },
+        {
+          "id": "strengthen-a-signal",
+          "label": "Strengthen a signal",
+          "summary": "A connection can get stronger when the receiving neuron becomes more sensitive to glutamate. In mouse studies, changes to a receptor affected how well animals remembered a location.",
+          "shown": "A calcium-sensitive enzyme and a piece of a glutamate receptor help adjust the response at an active synapse.",
+          "scope": "NMDA receptors can let calcium into the cell. Other proteins move AMPA receptors into place.",
+          "coverageNote": "NMDA receptors and proteins that move AMPA receptors into place also help a connection change strength.",
+          "cards": [
+            {
+              "symbol": "CAMK2A",
+              "job": "Respond to calcium",
+              "role": "When calcium rises inside a neuron, this enzyme helps the active synapse respond more strongly."
+            },
+            {
+              "symbol": "GRIA1",
+              "job": "Receive glutamate",
+              "role": "Forms part of an AMPA receptor. More of these receptors at a synapse can give the same glutamate signal a bigger effect."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Mouse study · remembering a location",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/12628184/"
+            },
+            {
+              "label": "Review · how synapses strengthen",
+              "url": "https://doi.org/10.1038/nrn3192"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Human study · learning picture pairs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26139375/"
+        },
+        {
+          "label": "MedlinePlus · BDNF and memory",
+          "url": "https://medlineplus.gov/genetics/gene/bdnf/"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "title": "Sleep and wakefulness",
+      "chooser": "Choose a sleep process",
+      "summary": "Your internal clock helps you feel sleepy at roughly the same time each day. A separate signal called orexin helps you stay awake once you are up.",
+      "shown": "Three clock proteins help keep daily time. Two other proteins make and receive orexin, a wakefulness signal.",
+      "scope": "Time spent awake also builds the need for sleep. Light and other signals help set the clock.",
+      "coverageNote": "The body clock and orexin are two parts of sleep biology. Time spent awake also builds the need for sleep.",
+      "proteins": [
+        {
+          "id": "ENSG00000134852",
+          "symbol": "CLOCK",
+          "name": "CLOCK protein",
+          "role": "Pairs with BMAL1 to turn on clock genes and start the next round of the daily cycle.",
+          "url": "https://www.uniprot.org/uniprotkb/O15516/entry",
+          "accession": "O15516"
+        },
+        {
+          "id": "ENSG00000133794",
+          "symbol": "BMAL1",
+          "name": "Body-clock protein BMAL1",
+          "role": "Works with CLOCK to switch on genes such as CRY1. Many tissues run this daily cycle.",
+          "url": "https://www.uniprot.org/uniprotkb/O00327/entry",
+          "accession": "O00327"
+        },
+        {
+          "id": "ENSG00000008405",
+          "symbol": "CRY1",
+          "name": "Cryptochrome 1 (CRY1)",
+          "role": "Slows the activity of CLOCK and BMAL1, delaying the next round of the cycle.",
+          "url": "https://www.uniprot.org/uniprotkb/Q16526/entry",
+          "accession": "Q16526"
+        },
+        {
+          "id": "ENSG00000161610",
+          "symbol": "HCRT",
+          "name": "Orexin precursor",
+          "role": "Neurons in the hypothalamus cut this protein into orexin A and B, two signals that help keep you awake.",
+          "url": "https://www.uniprot.org/uniprotkb/O43612/entry",
+          "accession": "O43612"
+        },
+        {
+          "id": "ENSG00000137252",
+          "symbol": "HCRTR2",
+          "name": "Orexin receptor 2",
+          "role": "Receives orexin signals that help the brain sustain wakefulness.",
+          "url": "https://www.uniprot.org/uniprotkb/O43614/entry",
+          "accession": "O43614"
+        }
+      ],
+      "topics": [
+        {
+          "id": "body-clock",
+          "label": "Set the daily rhythm",
+          "summary": "Clock proteins form a loop that takes roughly 24 hours. In some families, one CRY1 variant that lengthened the clock cycle was linked to unusually late sleep.",
+          "shown": "CLOCK and BMAL1 switch genes on. CRY1 builds up and helps slow them down again.",
+          "scope": "PER proteins also help set the pace. Light reaching the eyes helps align the body clock with the day.",
+          "coverageNote": "Other proteins, including PER2, help keep time. Light and sleep habits also influence when you sleep.",
+          "cards": [
+            {
+              "symbol": "CLOCK",
+              "job": "Start the cycle",
+              "role": "Joins BMAL1 to switch on genes that help keep daily time."
+            },
+            {
+              "symbol": "BMAL1",
+              "job": "Work with CLOCK",
+              "role": "Pairs with CLOCK to turn on genes such as CRY1. This starts building the proteins that will later slow the pair down."
+            },
+            {
+              "symbol": "CRY1",
+              "job": "Slow the cycle",
+              "role": "Turns down CLOCK and BMAL1, helping the on-and-off cycle take about a day."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Human study · a clock variant and sleep timing",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/28388406/"
+            },
+            {
+              "label": "How CRY1 slows the molecular clock",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33106415/"
+            }
+          ]
+        },
+        {
+          "id": "stay-awake",
+          "label": "Stay awake",
+          "summary": "A small group of neurons in the hypothalamus makes orexin, a signal that helps prevent unwanted shifts into sleep. Many of these neurons are lost in people with narcolepsy type 1.",
+          "shown": "The HCRT gene makes the orexin precursor. HCRTR2 makes one of the receptors that picks up the signal.",
+          "scope": "Orexin receptor 1 also responds. The map’s brain sample comes from the cerebral cortex, a different region from the hypothalamus.",
+          "coverageNote": "Orexin acts through two receptors. The map samples cerebral cortex. The orexin-producing cells are in the hypothalamus.",
+          "cards": [
+            {
+              "symbol": "HCRT",
+              "job": "Make the signal",
+              "role": "Certain neurons cut the precursor into orexin A and B and release them to signal wakefulness."
+            },
+            {
+              "symbol": "HCRTR2",
+              "job": "Receive orexin",
+              "role": "Responds to orexin. Activating this receptor helped people with narcolepsy type 1 stay awake in a clinical trial."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Human Protein Atlas · orexin in the hypothalamus",
+              "url": "https://v25.proteinatlas.org/ENSG00000161610-HCRT/brain/hypothalamus"
+            },
+            {
+              "label": "Human trial · orexin receptor 2 and wakefulness",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40367374/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "NIH · how sleep works",
+          "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf"
+        },
+        {
+          "label": "Human study · a clock variant and sleep timing",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28388406/"
+        }
+      ]
+    },
+    {
+      "id": "stress",
+      "title": "Stress hormones",
+      "chooser": "Choose a stress hormone",
+      "summary": "When a sudden demand gets your heart racing, adrenaline can act within seconds. A slower signal from the brain to the adrenal glands helps raise cortisol and make fuel available.",
+      "shown": "Follow two steps that make adrenaline and a receptor in the heart, or trace how the adrenal gland gets the signal to make cortisol.",
+      "coverageNote": "These are two parts of the stress response. The map shows RNA in tissue samples and cannot measure how stressed a person feels.",
+      "scope": "Other proteins make the starting hormones, release them into blood and deliver their signals inside cells.",
+      "proteins": [
+        {
+          "id": "ENSG00000123454",
+          "symbol": "DBH",
+          "name": "Dopamine beta-hydroxylase",
+          "role": "Turns dopamine into noradrenaline. In adrenaline-making cells, noradrenaline is then used for the final step.",
+          "url": "https://medlineplus.gov/genetics/gene/dbh/",
+          "accession": "P09172"
+        },
+        {
+          "id": "ENSG00000141744",
+          "symbol": "PNMT",
+          "name": "Phenylethanolamine N-methyltransferase",
+          "role": "Adds a small chemical group to noradrenaline to turn it into adrenaline inside the adrenal gland.",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/5409",
+          "accession": "P11086"
+        },
+        {
+          "id": "ENSG00000043591",
+          "symbol": "ADRB1",
+          "name": "Beta-1 adrenergic receptor",
+          "role": "Receives adrenaline or noradrenaline on heart cells. The signal helps the heart beat faster and more forcefully.",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK532904/",
+          "accession": "P08588"
+        },
+        {
+          "id": "ENSG00000185231",
+          "symbol": "MC2R",
+          "name": "ACTH receptor",
+          "role": "Receives the pituitary hormone ACTH at the surface of cells in the outer adrenal gland, prompting cortisol production.",
+          "url": "https://medlineplus.gov/genetics/gene/mc2r/",
+          "accession": "Q01718"
+        },
+        {
+          "id": "ENSG00000160882",
+          "symbol": "CYP11B1",
+          "name": "11-beta-hydroxylase",
+          "role": "Carries out the final step in making cortisol, converting a precursor into the finished hormone.",
+          "url": "https://medlineplus.gov/genetics/gene/cyp11b1/",
+          "accession": "P15538"
+        },
+        {
+          "id": "ENSG00000113580",
+          "symbol": "NR3C1",
+          "name": "Glucocorticoid receptor",
+          "role": "Binds cortisol inside cells and helps change which genes they read. Feedback through this receptor also helps turn down the hormonal signal.",
+          "url": "https://www.uniprot.org/uniprotkb/P04150/entry",
+          "accession": "P04150"
+        }
+      ],
+      "topics": [
+        {
+          "id": "adrenaline",
+          "label": "Adrenaline and a racing heart",
+          "summary": "A sudden fright can speed up your heart before you have time to think. Nerves trigger the adrenal glands to release stored adrenaline into the blood.",
+          "shown": "DBH and PNMT are the last two enzymes on the route from dopamine to adrenaline. The beta-1 receptor helps the heart respond.",
+          "coverageNote": "Other proteins make the starting dopamine, store adrenaline and release it when nerves signal.",
+          "scope": "Dopamine synthesis begins with TH and DDC. Adrenal cells store adrenaline in small sacs ready for release.",
+          "cards": [
+            {
+              "symbol": "DBH",
+              "job": "Make noradrenaline",
+              "role": "Adds oxygen to part of dopamine, turning it into noradrenaline."
+            },
+            {
+              "symbol": "PNMT",
+              "job": "Finish making adrenaline",
+              "role": "Turns noradrenaline into adrenaline in cells at the center of the adrenal gland."
+            },
+            {
+              "symbol": "ADRB1",
+              "job": "Receive the signal",
+              "role": "When adrenaline or noradrenaline binds this receptor on heart cells, the heart can beat faster and harder."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Adrenal glands and stress hormones",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK541120/"
+            },
+            {
+              "label": "Adrenal synthesis and storage of adrenaline",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK26/"
+            }
+          ]
+        },
+        {
+          "id": "cortisol",
+          "label": "Cortisol and the longer response",
+          "summary": "The brain can ask the adrenal glands to release cortisol. This hormone helps keep fuel available and also signals back to limit further release.",
+          "shown": "One receptor receives the pituitary signal, an enzyme finishes making cortisol and a different receptor lets cells respond to it.",
+          "coverageNote": "Other proteins make the pituitary hormone ACTH and carry out earlier steps that turn cholesterol into cortisol.",
+          "scope": "The hypothalamus releases CRH, prompting the pituitary to release ACTH. The adrenal cortex uses several enzymes to make cortisol from cholesterol.",
+          "cards": [
+            {
+              "symbol": "MC2R",
+              "job": "Receive the pituitary signal",
+              "role": "Senses ACTH on the surface of adrenal cells and triggers steps that make cortisol."
+            },
+            {
+              "symbol": "CYP11B1",
+              "job": "Finish making cortisol",
+              "role": "Converts the nearly finished hormone, 11-deoxycortisol, into cortisol."
+            },
+            {
+              "symbol": "NR3C1",
+              "job": "Respond and signal back",
+              "role": "Binds cortisol inside cells. In the brain and pituitary, this helps turn down the call for more cortisol."
+            }
+          ],
+          "sources": [
+            {
+              "label": "Human stress signals from brain to adrenal glands",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK279116/"
+            },
+            {
+              "label": "POMC and the pituitary signal",
+              "url": "https://medlineplus.gov/genetics/gene/pomc/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "topicSources": [
+    {
+      "label": "Dopamine synthesis and storage",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535451/",
+      "use": "TH and DDC carry out the two steps from tyrosine. VMAT2 packs dopamine for release."
+    },
+    {
+      "label": "DDC in two brain signals",
+      "url": "https://medlineplus.gov/genetics/gene/ddc/",
+      "use": "The same enzyme completes both dopamine and serotonin synthesis from different starting molecules."
+    },
+    {
+      "label": "GAD65 makes GABA",
+      "url": "https://www.uniprot.org/uniprotkb/Q05329/entry",
+      "use": "GAD2 encodes another enzyme, GAD65, that makes GABA."
+    },
+    {
+      "label": "Serotonin receptors",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK11124/",
+      "use": "Other proteins receive serotonin on target cells."
+    },
+    {
+      "label": "Glutamate in the brain",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK10807/",
+      "use": "How cells make and clear glutamate, a major excitatory messenger."
+    },
+    {
+      "label": "How nerves control heart rhythm",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK597441/",
+      "use": "Acetylcholine signals through M2 receptors and G proteins to help slow the heartbeat."
+    },
+    {
+      "label": "How electrical signals cross the heart",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16646585/",
+      "use": "Channels between cardiac cells allow an electrical signal to travel from cell to cell."
+    },
+    {
+      "label": "Insulin production and release",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279029/",
+      "use": "Proinsulin processing, glucose sensing, potassium channels and calcium entry in pancreatic beta cells."
+    },
+    {
+      "label": "How cells make glucagon and GLP-1",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279127/figure/glucagon-physiology.F1/",
+      "use": "PC2 releases glucagon from proglucagon in the pancreas. PC1/3 helps produce GLP-1 in gut cells."
+    },
+    {
+      "label": "How amylin works with insulin",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK570658/",
+      "use": "Amylin is released with insulin and slows stomach emptying."
+    },
+    {
+      "label": "MedlinePlus · cone color pigments",
+      "url": "https://medlineplus.gov/genetics/gene/opn1mw/",
+      "use": "Other cone pigments respond to different wavelengths of light."
+    },
+    {
+      "label": "Hair cells · links between sound-sensing bundles",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17805295/",
+      "use": "Other proteins form the links that transmit force to hearing channels."
+    },
+    {
+      "label": "NIDCD · taste",
+      "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+      "use": "Taste receptors also cover sour and savory tastes."
+    },
+    {
+      "label": "NIDCD · smell",
+      "url": "https://www.nidcd.nih.gov/health/smell-disorders",
+      "use": "Odor receptors start signaling before the electrical response."
+    },
+    {
+      "label": "UniProt · human cold sensor TRPM8",
+      "url": "https://www.uniprot.org/uniprotkb/Q7Z2W7/entry",
+      "use": "Another channel responds to cold."
+    },
+    {
+      "label": "MedlinePlus · clot stabilization",
+      "url": "https://medlineplus.gov/genetics/gene/f13b/",
+      "use": "Factor XIII strengthens the new fibrin mesh."
+    },
+    {
+      "label": "NIDDK · how digestion works",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "use": "Different digestive enzymes break down carbohydrates, fat and protein."
+    },
+    {
+      "label": "MedlinePlus · tropomyosin",
+      "url": "https://medlineplus.gov/genetics/gene/tpm3/",
+      "use": "Tropomyosin proteins control the interaction of actin and myosin in skeletal muscle."
+    },
+    {
+      "label": "NCBI Gene · ACTN2",
+      "url": "https://www.ncbi.nlm.nih.gov/datasets/gene/88/",
+      "use": "Other muscle proteins anchor thin actin strands."
+    },
+    {
+      "label": "MedlinePlus · muscle energy",
+      "url": "https://medlineplus.gov/genetics/gene/pfkm/",
+      "use": "Muscle enzymes participate in producing energy from stored sugar."
+    },
+    {
+      "label": "NCBI Bookshelf · defenses against microbes",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK26846/",
+      "use": "Complement tags microbes for uptake by immune cells."
+    },
+    {
+      "label": "NCBI Gene · interferon receptor",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/3454/",
+      "use": "Cells use a receptor to receive signals from interferon beta."
+    },
+    {
+      "label": "NCBI Bookshelf · T cells and antigen display",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK26926/",
+      "use": "Helper and killer T cells use different display molecules, and the T-cell receptor recognizes the displayed fragment."
+    },
+    {
+      "label": "Perforin and granzymes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24798013/",
+      "use": "Perforin helps deliver granzymes into a target cell."
+    },
+    {
+      "label": "MedlinePlus Genetics · bone mineralization",
+      "url": "https://medlineplus.gov/genetics/gene/alpl/",
+      "use": "Another bone enzyme helps minerals build up in developing bone."
+    },
+    {
+      "label": "MedlinePlus Genetics · fibulin-5",
+      "url": "https://medlineplus.gov/genetics/gene/fbln5/",
+      "use": "Fibulin-5 helps assemble elastic fibers."
+    },
+    {
+      "label": "NCBI Bookshelf · DNA copying",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK9940/",
+      "use": "Helicase and primase open DNA and provide RNA starters for DNA synthesis."
+    },
+    {
+      "label": "NCBI Bookshelf · DNA repair",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK9900/",
+      "use": "Additional enzymes remove damaged DNA, replace missing DNA and seal repaired strands."
+    },
+    {
+      "label": "Dopamine, movement and learning from rewards",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6358212/",
+      "use": "Dopamine signals contribute to movement and learning about actions and rewards."
+    },
+    {
+      "label": "Brain chemical messengers",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK10795/",
+      "use": "Nerve cells make, pack and release chemical messengers. Receptors receive them and other proteins clear them."
+    },
+    {
+      "label": "Glutamate in learning and memory",
+      "url": "https://my.clevelandclinic.org/health/articles/22839-glutamate",
+      "use": "Glutamate helps stimulate nerve cells and contributes to learning and memory."
+    },
+    {
+      "label": "Serotonin and the brain",
+      "url": "https://my.clevelandclinic.org/health/body/22572-serotonin",
+      "use": "Brain serotonin helps regulate mood and sleep."
+    },
+    {
+      "label": "How the heart beats",
+      "url": "https://www.nhlbi.nih.gov/health/heart/heart-beats",
+      "use": "Electrical signals coordinate the pumping beat. The nervous system adjusts the heart rate."
+    },
+    {
+      "label": "How heart muscle squeezes and relaxes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10435365/",
+      "use": "Calcium release, contractile proteins and calcium pumps play different roles in each beat."
+    },
+    {
+      "label": "How glucagon acts in the liver",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279127/",
+      "use": "The liver detects glucagon and increases glucose release, including from stored glycogen."
+    },
+    {
+      "label": "GLP-1 release and breakdown",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812410/",
+      "use": "Food triggers release of GLP-1, which supports insulin secretion. DPP-4 breaks it down."
+    },
+    {
+      "label": "Amylin and nutrient entry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16492541/",
+      "use": "Amylin slows gastric emptying and limits the rate nutrients enter circulation."
+    },
+    {
+      "label": "National Eye Institute · How the eyes work",
+      "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work",
+      "use": "Light detection in the retina and transmission of signals through the optic nerve to the brain."
+    },
+    {
+      "label": "MedlinePlus · blue-sensitive cone pigment",
+      "url": "https://medlineplus.gov/genetics/gene/opn1sw/",
+      "use": "Cone cells have pigments with different wavelength sensitivities."
+    },
+    {
+      "label": "NIDCD · How do we hear?",
+      "url": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+      "use": "Sound travels through the eardrum and middle-ear bones before inner-ear cells signal to the auditory nerve."
+    },
+    {
+      "label": "MedlinePlus · heme synthesis in red blood cells",
+      "url": "https://medlineplus.gov/genetics/gene/alas2/",
+      "use": "Enzymes in developing red blood cells make heme, the iron-containing part of hemoglobin."
+    },
+    {
+      "label": "NIDDK · the kidney signal for red blood cell production",
+      "url": "https://www.niddk.nih.gov/news/media-library/17879",
+      "use": "The kidneys produce erythropoietin, which stimulates red blood cell production in the bone marrow."
+    },
+    {
+      "label": "NHLBI · how blood clots",
+      "url": "https://www.nhlbi.nih.gov/health/clotting-disorders/how-blood-clots",
+      "use": "Platelets form a plug, fibrin reinforces it and the body breaks down the clot as the vessel heals."
+    },
+    {
+      "label": "NCBI Bookshelf · metabolic energy",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK9903/",
+      "use": "Glycolysis, fatty acid breakdown and ATP production from food-derived fuels."
+    },
+    {
+      "label": "MedlinePlus · cytochrome c oxidase",
+      "url": "https://medlineplus.gov/genetics/gene/surf1/",
+      "use": "Electrons pass to oxygen at the end of the respiratory chain."
+    },
+    {
+      "label": "MedlinePlus · ATP synthase subunit a",
+      "url": "https://medlineplus.gov/genetics/gene/mt-atp6/",
+      "use": "One segment of ATP synthase conducts protons while a different segment makes ATP."
+    },
+    {
+      "label": "MedlinePlus · how nerves signal to muscles",
+      "url": "https://medlineplus.gov/genetics/gene/chrne/",
+      "use": "The nerve releases acetylcholine. A receptor on the muscle receives the signal that triggers contraction."
+    },
+    {
+      "label": "NIAMS · what bone does",
+      "url": "https://www.niams.nih.gov/health-topics/what-bone",
+      "use": "Bone supports the body and combines a tough collagen framework with hard minerals."
+    },
+    {
+      "label": "Skin fats and water loss",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2674689/",
+      "use": "Fats between the outer skin cells form a barrier that limits water loss. Enzymes help make and process those fats."
+    },
+    {
+      "label": "Immune responses · antibodies",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK27116/",
+      "use": "Antibodies bind specific targets on germs."
+    },
+    {
+      "label": "DNA repair · copying from an intact template",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC138934/",
+      "use": "A matching intact DNA molecule can guide repair after a double-strand break."
+    },
+    {
+      "label": "How nerve cells use dopamine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11346439/",
+      "use": "Making dopamine from tyrosine, storing and releasing it, receiving the signal, and transporting dopamine back into the nerve cell."
+    },
+    {
+      "label": "Serotonin-making neurons in the human brainstem",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16192985/",
+      "use": "In human brainstem tissue, researchers measured TPH2 RNA in the dorsal and median raphe nuclei."
+    },
+    {
+      "label": "How a hydrogen-ion gradient powers ATP synthase",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK26894/",
+      "use": "Connects the respiratory chain, rotation of ATP synthase and formation of ATP from ADP and phosphate."
+    },
+    {
+      "label": "Mitochondrial and nuclear contributions to ATP synthase",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6056720/",
+      "use": "MT-ATP6 and MT-ATP8 come from mitochondrial DNA. Nuclear genes encode the remaining subunits, including the catalytic beta subunit."
+    },
+    {
+      "label": "How cells prepare fat for mitochondria",
+      "url": "https://medlineplus.gov/genetics/gene/cpt2/",
+      "use": "The carnitine shuttle helps carry long-chain fatty acids into mitochondria for breakdown."
+    },
+    {
+      "label": "Human muscle after endurance exercise · Pilegaard et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2342594/",
+      "use": "Repeated human muscle biopsies measured a transient rise in PPARGC1A transcription and RNA during recovery."
+    },
+    {
+      "label": "Muscle energy during exercise",
+      "url": "https://www.nature.com/articles/s42255-020-0251-4",
+      "use": "Reviews ATP demand, phosphocreatine, glycogen use and mitochondrial ATP production at different intensities and durations."
+    },
+    {
+      "label": "PGC-1α in trained human muscle after endurance exercise",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20106991/",
+      "use": "Human muscle samples showed increased PGC-1α protein in the nucleus after an endurance exercise bout."
+    },
+    {
+      "label": "MedlinePlus · BDNF and learning",
+      "url": "https://medlineplus.gov/genetics/gene/bdnf/",
+      "use": "How BDNF supports changes at connections between neurons in learning and memory."
+    },
+    {
+      "label": "BDNF signals at one active connection",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27680698/",
+      "use": "Images of rodent hippocampal slices showed local BDNF release and TrkB activation during lasting changes to individual dendritic spines."
+    },
+    {
+      "label": "AMPA receptors and memory for locations in mice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12628184/",
+      "use": "Altering two sites on the GluA1 receptor subunit affected synaptic plasticity and retention of spatial memories in mice."
+    },
+    {
+      "label": "Calcium, CaMKII and synaptic strengthening",
+      "url": "https://doi.org/10.1038/nrn3192",
+      "use": "How calcium entry through NMDA receptors, CaMKII signaling and changes to AMPA receptors can strengthen synapses."
+    },
+    {
+      "label": "How neurons change as people learn a face–place pairing",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26139375/",
+      "use": "Researchers recorded neurons in people as they learned picture pairs. Some neurons began to respond to the paired image. This measured cell firing and did not test the four proteins."
+    },
+    {
+      "label": "A human family study of CRY1 and delayed sleep",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28388406/",
+      "use": "A specific CRY1 variant was associated with delayed sleep timing in some families. The study also measured a longer molecular clock cycle."
+    },
+    {
+      "label": "How CLOCK, BMAL1 and CRY1 form a loop",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33106415/",
+      "use": "Binding experiments show how CRY1 inhibits the CLOCK–BMAL1 activator pair. PER and CRY proteins participate in the feedback loop."
+    },
+    {
+      "label": "NIH · the body clock and the need for sleep",
+      "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf",
+      "use": "Circadian timing, light cues and the growing need for sleep while awake."
+    },
+    {
+      "label": "Human Protein Atlas · HCRT in the hypothalamus",
+      "url": "https://v25.proteinatlas.org/ENSG00000161610-HCRT/brain/hypothalamus",
+      "use": "RNA and tissue evidence from the brain region containing orexin-producing neurons. The atlas body map uses cerebral cortex."
+    },
+    {
+      "label": "Orexin-producing cells in human narcolepsy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11055430/",
+      "use": "Postmortem human brain samples showed a marked loss of orexin-producing neurons in narcolepsy."
+    },
+    {
+      "label": "Orexin receptors and waking",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171809/",
+      "use": "Orexin A and B bind orexin receptors. The signaling system helps stabilize wakefulness."
+    },
+    {
+      "label": "Human trial of orexin receptor 2 activation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40367374/",
+      "use": "A randomized trial in narcolepsy type 1 measured improved wakefulness when a drug activated orexin receptor 2."
+    },
+    {
+      "label": "Human stress signals from brain to adrenal glands",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279116/",
+      "use": "A rapid sympathetic response and a slower ACTH–cortisol response, including cortisol feedback."
+    },
+    {
+      "label": "Adrenal glands and stress hormones",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK541120/",
+      "use": "Describes the fast nerve-driven adrenal response and the slower hormonal route involving the pituitary gland."
+    },
+    {
+      "label": "Adrenal synthesis and storage of adrenaline",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK26/",
+      "use": "Explains how the adrenal medulla converts noradrenaline to adrenaline and stores it for release."
+    },
+    {
+      "label": "POMC and the pituitary signal",
+      "url": "https://medlineplus.gov/genetics/gene/pomc/",
+      "use": "The POMC precursor gives rise to ACTH, the pituitary signal that activates MC2R on adrenal cells."
+    },
+    {
+      "label": "Where glucose breakdown begins",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470170/",
+      "use": "Glucose breakdown begins in the fluid outside mitochondria."
+    },
+    {
+      "label": "How mitochondria use pyruvate",
+      "url": "https://medlineplus.gov/genetics/gene/pdha1/",
+      "use": "The PDH complex converts pyruvate into acetyl-CoA in mitochondria."
+    },
+    {
+      "label": "Why two genes can make the same globin",
+      "url": "https://medlineplus.gov/genetics/gene/hba1/",
+      "use": "Identical alpha-globin proteins and hemoglobin A chain counts."
+    },
+    {
+      "label": "How DNA ligase joins copied DNA",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12000876/",
+      "use": "Human DNA ligase 1 seals single-strand nicks after copying."
+    },
+    {
+      "label": "How digestive juices reach a meal",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "use": "The pancreas releases enzymes into the small intestine. Salivary, gastric and intestinal digestion and bile also contribute."
+    },
+    {
+      "label": "What pancreatic lipase releases from fat",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK54127/",
+      "use": "Pancreatic lipase releases two fatty acids and leaves a monoglyceride. Colipase helps lipase work on fat droplets."
+    },
+    {
+      "label": "How intestinal enzymes finish starch digestion",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36968271/",
+      "use": "A study using human intestinal brush-border membranes examines the roles of sucrase-isomaltase and maltase-glucoamylase (MGAM)."
+    },
+    {
+      "label": "What lactase does at the intestinal surface",
+      "url": "https://medlineplus.gov/genetics/gene/lct/",
+      "use": "Where lactase is made and how it releases glucose and galactose from lactose."
+    },
+    {
+      "label": "Human sucrase-isomaltase activities",
+      "url": "https://www.uniprot.org/uniprotkb/P14410/entry",
+      "use": "The enzyme splits sucrose into glucose and fructose and can split bonds in starch fragments."
+    },
+    {
+      "label": "Human pancreatic alpha-amylase (AMY2A)",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/279",
+      "use": "The pancreatic AMY2A enzyme breaks links in starch. Related genes also encode amylases."
+    },
+    {
+      "label": "Lactase after childhood",
+      "url": "https://medlineplus.gov/genetics/condition/lactose-intolerance/",
+      "use": "A regulatory element within the neighboring MCM6 gene affects whether LCT continues to be expressed at high levels after childhood."
+    },
+    {
+      "label": "Human SI · one precursor, two working parts",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/6476/",
+      "use": "Sucrase-isomaltase is first made as a single precursor and is then cut into the sucrase and isomaltase subunits."
+    },
+    {
+      "label": "How colipase helps lipase bind to fat",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6628667/",
+      "use": "Experiments with lipid interfaces explain how colipase helps pancreatic lipase attach at the surface of fat droplets in the presence of bile salts."
+    }
+  ],
+  "serotoninRegion": {
+    "label": "Dorsal raphe",
+    "region": "Brainstem",
+    "sampleCount": 5,
+    "sourceLabel": "HPA Brain RNA-seq v25.1",
+    "genes": [
+      {
+        "id": "ENSG00000139287",
+        "symbol": "TPH2",
+        "nTPM": 397.0,
+        "url": "https://v25.proteinatlas.org/ENSG00000139287-TPH2/brain/midbrain"
+      },
+      {
+        "id": "ENSG00000132437",
+        "symbol": "DDC",
+        "nTPM": 98.3,
+        "url": "https://v25.proteinatlas.org/ENSG00000132437-DDC/tissue/midbrain"
+      },
+      {
+        "id": "ENSG00000108576",
+        "symbol": "SLC6A4",
+        "nTPM": 311.8,
+        "url": "https://v25.proteinatlas.org/ENSG00000108576-SLC6A4/brain/midbrain"
+      }
+    ]
+  }
+}
