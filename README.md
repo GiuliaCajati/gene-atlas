@@ -4,6 +4,14 @@ A human genome explorer with linked chromosome and body maps, searchable gene re
 
 The [atlas reading guide](Gene-Atlas-README.md) explains what each color, number and clinical label means, with source versions and verification scope. It is also available under **Sources** in the atlas.
 
+## Publish on GitHub Pages
+
+The repository has one branch, `main`. Every push to it runs the tests and builds the site from the data in `records/`. GitHub Pages serves the result.
+
+1. In GitHub Desktop, choose **File → Add Local Repository**, select the extracted `gene-atlas` folder and click **Publish repository**. Use `gene-atlas` as the name and uncheck **Keep this code private** to publish publicly. The folder already contains the commits.
+2. On GitHub, open the repository’s **Settings → Pages** and choose **GitHub Actions** as the source.
+3. For the first deployment, go to **Actions → Publish Gene Atlas → Run workflow** and choose `main`. When it finishes, **Settings → Pages → Visit site** opens the atlas. Future pushes publish automatically.
+
 ## Run the project
 
 The offline build uses Python 3.8 or later and the standard library. Use Python 3.11 or later to refresh the optional data imports.
