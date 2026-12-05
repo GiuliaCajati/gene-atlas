@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f7f2">
+<meta name="description" content="Explore human genes, tissue RNA, proteins and the studies that connect DNA and RNA to daily life.">
+<title>Gene Atlas · Human genome explorer</title>
+<style>__ATLAS_CSS__
+__SOURCE_CSS__</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+__STATIC_COLORS__
+<script type="application/json" id="atlas-data">__ATLAS_JSON__</script>
+<header class="bar"><div class="shell top"><a class="brand" href="#home" aria-label="Gene Atlas home"><svg aria-hidden="true" viewBox="0 0 28 30" fill="none" stroke="#255847" stroke-width="2" stroke-linecap="round"><path d="M6 2c0 10 16 13 16 25M22 2C22 12 6 16 6 28M7 5h14M9 9h10M10 21h8M7 25h14"/></svg>Gene Atlas</a><nav class="ga-mode" aria-label="Atlas sections"><a id="to-genome" href="#home">Genome explorer</a><a id="to-studies" href="#studies">Studies</a><a id="to-atlas-sources" href="#atlas-sources">Sources</a></nav></div></header>
+<main class="shell" id="main">
+<script type="application/json" id="genome-data">__GENOME_JSON__</script>
+<script type="application/json" id="ape-comparison-data">__APE_COMPARISON__</script>
+<script type="application/json" id="human-specific-data">__HUMAN_SPECIFIC__</script>
+__GENE_DETAIL_RECORDS__
+<script>__GENE_DETAIL_LOADER__</script>
+<script>__GENE_LIVE_VARIANTS__</script>
+<script type="application/json" id="featured-proteins-data">__FEATURED_PROTEINS__</script>
+<script>__SPECIES_FILTER__</script>
+<script>__TISSUE_LOGIC__</script>
+<script>__SPECIES_LINKS__</script>
+<script type="application/json" id="chromosome-overviews">__G7_OVERVIEWS__</script>
+<script>window.atlasChromosomeOverviews=JSON.parse(document.getElementById('chromosome-overviews').textContent);</script>
+<h1 class="g7-title" id="explorer-title">Human genome explorer</h1>
+<div id="species-tools">
+  <fieldset id="gene-scope">
+    <legend class="scope-accessible">Genes to show</legend>
+    <label><input type="radio" name="gene-scope" value="all" id="scope-all" checked><span>All genes</span></label>
+    <label><input type="radio" name="gene-scope" value="protein-coding" id="scope-protein-coding"><span>Protein Coding Genes</span></label>
+    <label><input type="radio" name="gene-scope" value="human-lineage" id="scope-human-lineage"><span>Human-lineage changes</span></label>
+  </fieldset>
+  __PROTEIN_SEARCH_HTML__
+  <div id="protein-tools" hidden>
+    <div class="featured-selectors">
+      <div class="featured-controls">
+        <label for="featured-group">Body process</label>
+        <div class="featured-select"><select id="featured-group"></select></div>
+      </div>
+      <nav id="featured-topics" aria-labelledby="featured-topic-label"></nav>
+      <span id="featured-topic-label" class="scope-accessible"></span>
+    </div>
+    <div id="featured-browse">
+      <p id="featured-example"></p>
+      <p id="featured-coverage-note"></p>
+      <div class="featured-map-choice">
+        <div class="featured-controls">
+          <label for="featured-protein">Show on both maps</label>
+          <div class="featured-select"><select id="featured-protein" aria-describedby="featured-coverage-note" aria-controls="g7-map genome atlas-organ-results"></select></div>
+        </div>
+        <div class="featured-actions">
+          <span id="featured-map-scope" aria-live="polite"></span>
+          <button type="button" id="featured-map" aria-controls="g7-map">View maps</button>
+          <a id="featured-back" hidden></a>
+        </div>
+      </div>
+      <section id="featured-meal-panel" aria-label="Meal genes and enzymes" hidden></section>
+    </div>
+    <div class="protein-notes">
+      <details id="featured-shelf">
+        <summary><h2 id="featured-title">How the proteins work together</h2></summary>
+        <ul id="featured-list" aria-labelledby="featured-title"></ul>
+        <dl class="featured-coverage" id="featured-coverage">
+          <div><dt>What’s shown</dt><dd id="featured-shown"></dd></div>
+          <div><dt>What’s missing</dt><dd id="featured-scope"></dd></div>
+        </dl>
+        <p id="featured-evidence" hidden></p>
+      </details>
+      <details class="featured-science">
+        <summary>About the collection <small id="featured-count"></small></summary>
+        <p>A protein-coding gene gives a cell the instructions to build a protein. The featured proteins are examples chosen to explain how a process works. Choose “All protein-coding genes” or search above to find others.</p>
+        <p><strong>Are there more than 100,000 human proteins?</strong></p>
+        <p><strong>One gene can give rise to several forms.</strong> A cell can join different pieces of the gene’s RNA before building a protein. Later, it can change the protein by adding a chemical tag. Some estimates put the number of distinct forms, called <em>proteoforms</em>, in the millions. The exact total is unknown.</p>
+        <p><strong>Where do amino acids fit in?</strong> Cells read the RNA instructions and link amino acids in a specific order. Humans use 20 standard amino acids, and a few proteins also contain a 21st, selenocysteine. The 22nd, pyrrolysine, occurs naturally in certain microbes.</p>
+        <p><strong>How much have we figured out?</strong> In its 2025 report, the Human Proteome Project found that researchers had detected 93.6% of the 19,435 reference proteins on its list. Finding a protein shows it exists. Learning what each form does in a particular cell takes separate experiments.</p>
+        <p class="featured-references"><a href="https://www.gencodegenes.org/human/stats_47" target="_blank" rel="noopener">Gene counts</a> · <a href="https://proteoforms.org/initiatives/the-human-proteoform-project/" target="_blank" rel="noopener">Protein forms</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41490290/" target="_blank" rel="noopener">2025 protein census</a></p>
+      </details>
+    </div>
+  </div>
+  <p id="species-hint" hidden>New genes and copies on our branch, plus changes in genes we share with other apes.</p>
+  <details id="species-method" hidden><summary>What counts?</summary>
+    <p id="species-definition">Each entry links to a study comparing humans with other apes. Changes can affect a gene’s protein, the way it makes RNA, or a DNA switch that controls it. Some changes also occur in extinct human relatives or vary among people alive today.</p><p id="species-sources"></p>
+  </details>
+  <a id="species-all" href="#genome?species=human-lineage" hidden>See all human-lineage changes</a>
+</div>
+<div id="atlas-page" tabindex="-1">
+__G7_MAP__
+__G7_CHROM_PANEL__
+<div id="atlas-organ-results" hidden>
+__G7_TISSUE_RESULTS__
+</div>
+<p id="atlas-empty" hidden>Pick an organ on the body or a chromosome on the chart to start exploring.</p>
+</div>
+__GAD1_GUIDE__
+__STUDIES_MARKUP__
+<section id="atlas-sources" aria-labelledby="atlas-sources-title">
+  <h1 id="atlas-sources-title" class="g7-title" tabindex="-1">Atlas sources</h1>
+  __READING_GUIDE__
+  <h2>Source directory</h2>
+  <div id="source-tools" hidden>
+    <div class="source-find"><label for="source-query">Find a source</label><input type="search" id="source-query" placeholder="Gene, dataset or study" autocomplete="off"></div>
+    <button id="source-download" type="button">Download full list</button>
+  </div>
+  <p id="source-status" role="status" aria-live="polite" hidden></p>
+  <div id="source-groups">__SOURCE_DIRECTORY__</div>
+</section>
+</main>
+<footer class="shell footer"><span>Gene Atlas · Human reference genome</span><button id="export" class="subtle" type="button">Download GAD1 data ↓</button></footer>
+<script type="application/json" id="organ-examples">__G7_EXAMPLES__</script>
+<script>__GUIDE_JS__</script>
+<script>__SELECTION_MODEL__</script>
+<script>__PROTEIN_SEARCH_JS__</script>
+<script>__G7_ROUTER__</script>
+<script>__SOURCE_JS__</script>
+</body>
+</html>

@@ -1,0 +1,663 @@
+<style>
+#g7-map{--g7-ink:#193c34;--g7-muted:#4c6257;--g7-line:#c8d7ca;--g7-accent:#9e4b2b;--g7-selected:#fff1df;--g7-hatch:repeating-linear-gradient(135deg,#f3f1e9 0 2px,#7e807e 2px 3px);font-family:var(--sans,system-ui,sans-serif);color:var(--g7-ink);background:#fffef8;border:1px solid #b9cbbf;border-radius:16px;overflow:hidden;min-width:0}
+#g7-map *{box-sizing:border-box}
+#g7-map [hidden]{display:none!important}
+#g7-map .g7-pair{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(250px,1fr)}
+#g7-map .g7-dna,#g7-map .g7-body{min-width:0;padding:clamp(12px,1.8vw,22px)}
+#g7-map .g7-dna{container-type:inline-size}
+#g7-map .g7-body{background:#f2f5eb;border-left:1px solid var(--g7-line)}
+#g7-map .g7-head{display:flex;align-items:center;justify-content:space-between;gap:5px 10px;min-height:30px;flex-wrap:wrap}
+#g7-map h2{margin:0;color:var(--g7-ink);font:normal clamp(22px,2.2vw,31px)/1.06 var(--serif,Georgia,serif);letter-spacing:-.04em}
+#g7-map .g7-clear{color:#6b4531;font-size:12px;text-decoration:underline;text-underline-offset:2px}
+#g7-map .g7-copy{color:var(--g7-muted);margin:6px 0 10px;font-size:12.5px;line-height:1.4}
+#g7-chroms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(8,auto);grid-auto-flow:column;gap:1px 7px}
+#g7-map .g7-chr{display:flex;align-items:center;gap:5px;min-width:0;min-height:26px;padding:2px 5px;border:1px solid transparent;border-radius:5px;color:#355449;font:650 12px/1 var(--sans,system-ui);font-variant-numeric:tabular-nums;text-decoration:none}
+#g7-map .g7-chr:hover{background:#edf2e8;border-color:#d1dbce}
+#g7-map .g7-chr[aria-current=true]{border-color:#b35b0a;background:#fff1cf;color:#592e08;box-shadow:inset 0 0 0 1px #b35b0a}
+#g7-map .g7-chrid{width:16px;flex:0 0 16px;text-align:right}
+#g7-map .g7-scale{flex:1;min-width:0;display:flex;align-items:center}
+#g7-map .g7-track{display:flex;flex-direction:column;gap:1px;align-items:stretch;min-width:0}
+#g7-map .g7-bands{display:block;min-width:0;height:9px;border:1px solid #76818b;border-radius:7px;background:#d9dde1;filter:grayscale(1);overflow:hidden}
+#g7-map .g7-heat{height:15px;display:flex;overflow:hidden;border-radius:7px;box-shadow:inset 0 0 0 1px #476295;outline:1px solid #7286ac;outline-offset:-1px}
+#g7-map .g7-bin{display:block;min-width:0;flex:1}
+#g7-map .g7-mt{display:flex;gap:8px 12px;align-items:center;margin:8px 0 0;padding-top:7px;border-top:1px solid #e0e6db}
+#g7-map .g7-mt .g7-chr{display:inline-flex;gap:6px}
+#g7-map .g7-mt .g7-chrid{width:auto;flex:auto;text-align:left}
+#g7-map .g7-ring{width:13px;height:13px;flex:none;border:2.5px solid #967e9e;border-radius:50%;box-shadow:inset 0 0 0 1px #fff}
+#g7-map .g7-mt-strip{width:65px}
+#g7-map .g7-small{font:normal 11px/1.35 var(--sans,system-ui);color:#53675c}
+#g7-map .g7-body .g6bp{background:transparent;border:0;border-radius:0;overflow:visible}
+#g7-map .g7-body .g6bp-inner{padding:0;grid-template-columns:minmax(0,1.3fr) minmax(112px,1fr);gap:5px;max-width:430px;margin:0 auto}
+#g7-map .g7-body .g6bp-diagram{height:clamp(210px,24vw,290px)}
+#g7-map .g7-body .g6bp-legend{display:none}
+#g7-map .g7-body .g6bp-stage{background:radial-gradient(ellipse,#fff9ec 0%,transparent 71%)}
+#g7-map .g7-body .g6bp-choice{min-height:32px;padding:4px 5px;gap:5px}
+#g7-map .g7-body .g6bp-choice .g7-organ-value{font-size:10.5px;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;font-weight:550;margin-left:auto;color:#1d397d;white-space:nowrap}
+#g7-map .g7-body .g6bp-choice[aria-current=true]{border-color:#a85d39;background:var(--g7-selected);color:#6d371f}
+#g7-map .g7-body .g6bp-organ[aria-current=true] .g6bp-tissue-shape{stroke:#91401d;stroke-width:2.8}
+#g7-map .g7-body[data-heat=true] .g6bp-organ .g6bp-tissue-shape{fill:var(--g7-organ-fill);stroke:#8c9b93;stroke-width:1.35}
+#g7-map .g7-body[data-heat=true] .g6bp-organ[data-signal="hit"] .g6bp-tissue-shape{stroke:#08675d;stroke-width:2.3}
+#g7-map .g7-body[data-heat=true] .g6bp-organ[aria-current=true] .g6bp-tissue-shape{stroke:#7b2d12;stroke-width:3.1}
+#g7-map .g7-body[data-heat=true] .g6bp-organ:focus-visible .g6bp-tissue-shape,#g7-map .g7-body[data-heat=true] .g6bp-organ:hover .g6bp-tissue-shape{stroke:#512d19;stroke-width:2.7}
+#g7-map .g7-body[data-heat=true] .g6bp-choice i{background:var(--g7-organ-swatch);border-color:#678574}
+
+#g7-map .g7-gene-key{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin:0 0 7px;font:550 12px/1.4 var(--sans,system-ui);color:#3e5a50}
+#g7-map .g7-gene-key span{display:inline-flex;align-items:center;gap:4px}
+#g7-map .g7-gene-key i{display:inline-block;width:13px;height:11px;border:1px solid #7a8a83;border-radius:2px;background:var(--g7-organ-swatch)}
+#g7-map .g7-body[data-mode="gene"] #g7-body-note{font-weight:650;color:var(--g7-ink);margin-bottom:4px}
+#g7-map .g7-th-context{margin:9px 0 0;padding:8px 10px;border-left:3px solid #358271;background:#e7f1e9;font-size:12.5px;line-height:1.4}
+#g7-map .g7-th-context a{color:#245449;text-underline-offset:2px}
+#g7-map [data-rna-level="zero"]{--g7-organ-swatch:#faf9f3;--g7-organ-fill:#faf9f3}
+#g7-map [data-rna-level="trace"]{--g7-organ-swatch:#d4dad0;--g7-organ-fill:#d4dad0}
+#g7-map [data-rna-level="detected"]{--g7-organ-swatch:#38bb9e;--g7-organ-fill:#38bb9e}
+#g7-map [data-rna-level="higher"]{--g7-organ-swatch:#187968;--g7-organ-fill:#187968}
+#g7-map [data-rna-level="missing"]{--g7-organ-swatch:var(--g7-hatch);--g7-organ-fill:url(#g7-organ-unmeasured)}
+#g7-map .g7-body[data-mode="gene"] .g6bp-choice .g7-organ-value{font-size:12px;color:#245449}
+#g7-map .g7-body .g6bp-organ[aria-current=true] :is(.g6bp-organ-line,.g6bp-gyrus){stroke:#3e503d}
+#g7-map .g7-body .g6bp-choice:focus-visible,#g7-map a:focus-visible,#g7-map summary:focus-visible{outline:2px solid #97502c;outline-offset:1px}
+#g7-map .g7-foot{display:flex;align-items:center;gap:5px 16px;flex-wrap:wrap;border-top:1px solid var(--g7-line);background:#f7f8f0;padding:8px clamp(12px,1.8vw,22px);font:normal 11.5px/1.4 var(--sans,system-ui);color:#41594d}
+#g7-map .g7-legend{display:flex;align-items:center;gap:3px 7px;flex-wrap:wrap}
+#g7-map .g7-legend strong{font-weight:650}
+#g7-map .g7-scale-key{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+#g7-map .g7-gradient{display:inline-block;width:105px;height:10px;border:1px solid #8598b2;border-radius:6px;background:var(--g8-ramp)}
+#g7-map .g7-missing{width:17px;height:12px;background:var(--g7-hatch);border:1px solid #868d94}
+#g7-map .g7-method{margin:0 0 0 auto}
+#g7-map .g7-method[open]{flex-basis:100%}
+#g7-map .g7-method summary{color:#385847;cursor:pointer;width:fit-content;text-decoration:underline;text-underline-offset:2px}
+#g7-map .g7-method p{margin:5px 0 0;max-width:90ch}
+#g7-map .g7-method a{color:#265b4b}
+#g7-zoom{margin-top:9px;padding:10px 11px;background:#edf4ff;border:1px solid #b6cdeb;border-radius:8px}
+#g7-map .g7-zoom-title{display:flex;align-items:baseline;justify-content:space-between;gap:3px 10px;flex-wrap:wrap}
+#g7-map .g7-zoom-title strong{color:#213b74;font:700 14px/1.2 var(--sans,system-ui)}
+#g7-map .g7-regionlabel{font-size:11px;color:#516458;line-height:1.3}
+#g7-map .g7-region-area{position:relative;min-width:0;padding-top:1px}
+#g7-map .g7-largeheat{height:16px;border-radius:3px}
+#g7-map .g7-gene-lane{margin-top:5px;height:15px;width:100%;display:block;background:white;box-shadow:inset 0 0 0 1px #d2e2f2;border:0}
+#g7-map .g7-region-area input{position:absolute;margin:0;inset:0;width:100%;height:100%;padding:0;cursor:crosshair;opacity:0;z-index:2}
+#g7-map .g7-region-area:focus-within{outline:2px solid #91552e;outline-offset:2px}
+#g7-map .g7-region-mark{position:absolute;top:1px;height:16px;pointer-events:none;border:2px solid #1a223a;box-shadow:inset 0 0 0 1px #fff;border-radius:2px;z-index:1}
+#g7-map .g7-gene-mark{position:absolute;top:20px;height:17px;pointer-events:none;transform:translateX(-50%);border-left:3px solid #cd5800;filter:drop-shadow(1px 0 white);z-index:1}
+#g7-map .g7-region-text{font-size:11.5px;color:#455a4e;margin:5px 0 0;line-height:1.35;font-variant-numeric:tabular-nums}
+#g7-map .g7-tick-count{margin:2px 0 0;font-size:11px;color:#52675a;line-height:1.35}
+@container(max-width:485px){#g7-chroms{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(12,auto)}}
+@media(max-width:760px){#g7-map .g7-pair{grid-template-columns:minmax(0,1.28fr) minmax(235px,1fr)}#g7-map .g7-body .g6bp-inner{grid-template-columns:minmax(0,1fr) minmax(94px,1fr)}#g7-map .g7-body .g6bp-diagram{height:202px}#g7-map .g7-body .g6bp-choice{font-size:12px;gap:3px;padding:3px 2px}#g7-map .g7-body .g6bp-choice .g7-organ-value{font-size:10px}}
+@media(max-width:600px){#g7-map .g7-pair{grid-template-columns:1fr}#g7-map .g7-body{border-left:0;border-top:1px solid var(--g7-line)}#g7-map .g7-body .g6bp-inner{grid-template-columns:minmax(0,1.3fr) minmax(113px,1fr);gap:14px;max-width:345px}#g7-map .g7-body .g6bp-diagram{height:172px}#g7-map .g7-body .g6bp-choice{min-height:26px;padding:3px 4px}#g7-map .g7-body .g6bp-nav{gap:0}#g7-map .g7-chr{min-height:24px}#g7-map .g7-mt{gap:4px;flex-wrap:wrap}#g7-map .g7-method{margin:0}#g7-map .g7-copy{margin:4px 0 6px}}
+@media(max-width:600px){@container(min-width:308px){#g7-chroms{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(8,auto);column-gap:3px}#g7-map .g7-chr{gap:3px;padding-left:2px;padding-right:2px}}}
+#g7-map .g7-chr[aria-current=true] .g7-chrid{background:#ffc161;color:#492700;border-radius:3px;text-align:center;padding-block:3px}
+#g7-map:not([data-tissue=""]) .g7-bands{display:none}
+#g7-map:not([data-tissue=""]) .g7-ring{border-color:#414ec6}
+#g7-map .g8-status{margin:9px 0 8px;display:grid;gap:2px;color:#304a43}
+#g7-map .g8-status[role=status]:not([data-show-heat=true]){font-size:12.5px;line-height:1.4}
+#g7-map .g8-status[data-show-heat=true]{padding:7px 10px 8px 12px;border-left:4px solid #2667ef;border-radius:2px 7px 7px 2px;background:#edf3ff;color:#173f80}
+#g8-selection{font-size:14px;font-weight:700;line-height:1.22}
+#g7-map .g8-status[data-show-heat=true] #g8-selection{font-size:clamp(16px,2vw,20px);color:#153575}
+#g8-count{font-size:12.5px;line-height:1.35;font-variant-numeric:tabular-nums}
+#g8-count b{font-size:14px;color:#173a80;font-weight:740}
+#g7-map .g8-legend-slot:empty{display:none}
+#g7-map .g8-legend-slot .g7-legend{margin:5px 0 9px;gap:4px 9px;font-size:11.5px;line-height:1.25;color:#354762}
+#g7-map .g8-gradient-labels{display:flex;justify-content:space-between;font-size:10.5px;line-height:1.15;font-variant-numeric:tabular-nums}
+#g7-map .g8-temperature{display:inline-grid;gap:1px}
+#g7-map .g8-lanes{display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:start;gap:6px;margin:7px 0 0}
+#g7-map .g8-lane-labels{color:#31496e;display:grid;grid-template-rows:18px 20px;align-items:center;font-size:10.5px;line-height:1.15}
+
+#g7-map .g7-body .g6bp-choice[data-signal="hit"]{color:#124a3e;background:#e0f2e9;border-color:#a4d2c0}
+#g7-map .g7-body .g6bp-choice[aria-current=true]{border:2px solid #a85010;box-shadow:none;color:#4c311e}
+#g7-map .g7-body .g6bp-choice i{width:14px;height:14px;flex-basis:14px}
+#g7-map .g7-body .g6bp-choice i::after{content:none}
+#g7-map .g7-body .g6bp-choice[data-signal="hit"] i,.g7-signal-mark{display:inline-grid;place-items:center;background:#07695b;border:1px solid #07695b;border-radius:50%;width:14px;height:14px;color:#fff}
+#g7-map .g7-body .g6bp-choice[data-signal="hit"] i::after,.g7-signal-mark::after{content:"+";font:700 12px/1 var(--sans,system-ui);width:auto;height:auto;border:0;transform:none}
+#g7-map .g7-tissue-key{display:flex;align-items:center;gap:5px 8px;flex-wrap:wrap;margin:5px 0 7px;font:550 12px/1.4 var(--sans,system-ui);color:#31584e}
+#g7-map .g7-tissue-key span{display:inline-flex;align-items:center;gap:4px}
+#g7-map .g7-selection-swatch{width:12px;height:12px;border:2px solid #a85010;border-radius:3px}
+#g7-map .g7-body #g7-body-note{font-weight:600;color:#274e42;margin-bottom:4px}
+#g7-map .g7-tissue-details{margin-top:6px;color:#344d42;font-size:12.5px;line-height:1.45}
+#g7-map .g7-tissue-details summary{font-weight:650;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#g7-map .g7-tissue-details p{margin:7px 0}
+#g7-map .g7-tissue-details table{width:100%;border-collapse:collapse;margin:7px 0;font-variant-numeric:tabular-nums}
+#g7-map .g7-tissue-details :is(td,th){padding:4px;text-align:left;border-bottom:1px solid #c8d7ca;font-size:12px}
+#g7-map .g7-tissue-details th[scope=row]{font-weight:550}
+#g7-map #raphe-evidence{margin:8px 0;padding:7px 10px;border:1px solid #a2ccbe;border-radius:7px;background:#eaf6ee}
+#g7-map #raphe-evidence summary{color:#164c41;text-decoration:none}
+#g7-map #raphe-evidence summary span{font-weight:450;text-decoration:underline;text-underline-offset:2px}
+#g7-map #raphe-evidence table{table-layout:fixed}
+#g7-map #raphe-evidence th:first-child{width:22%}
+#g7-map #raphe-evidence table a{color:#075e51;text-underline-offset:2px}
+#g7-map .g31-nerve-key{width:14px;height:14px;display:inline-grid;place-items:center;background:#275887;border:1px solid #204c76;color:white;border-radius:4px}
+#g7-map .g31-nerve-key::after{content:"+";font:700 12px/1 var(--sans,system-ui)}
+#g7-map .g7-body .g31-nerve-choice i{border-radius:4px}
+#g7-map .g7-body .g31-nerve-choice[data-signal="hit"]{color:#204e70;background:#e7f1f8;border-color:#afc5d4}
+#g7-map .g7-body .g31-nerve-choice[aria-current=true]{border-color:#a85010}
+#g7-map .g7-body .g31-nerve-choice[data-signal="hit"] i{border-color:#234f76;background:#275887}
+#g7-map .g7-body[data-heat=true] .g31-vagus[data-signal="hit"] .g6bp-tissue-shape{fill:#275887;stroke:white;stroke-width:1.3}
+#g7-map .g7-body .g31-vagus[data-signal="hit"] .g31-vagus-tag{fill:#e7f1f8;stroke:#275887}
+#g7-map .g7-body .g31-vagus[aria-current=true] .g31-vagus-tag{stroke:#a85010;stroke-width:2.7}
+#g7-map .g7-body[data-heat=true] .g31-vagus[aria-current=true] .g6bp-tissue-shape{stroke:#a85010;stroke-width:2}
+#g7-map .g7-nerve-method{margin:6px 0 9px;font-size:12px;line-height:1.4;color:#354e61}
+#g7-map .g7-nerve-method a{text-underline-offset:2px;color:#245070}
+@media(forced-colors:active){#g7-map .g7-body .g6bp-choice[aria-current=true]{outline:2px solid Highlight}#g7-map .g6bp-choice[data-signal="hit"] i::after{color:CanvasText}}
+
+@media(max-width:600px){#g7-map .g7-heat{height:13px}#g7-map .g7-largeheat{height:16px}#g7-map .g8-legend-slot .g7-legend{gap:3px 7px}}
+#g7-map[data-species-mode="loci"] .g7-bands{display:none}
+#g7-map .g9-count{font-size:10.5px;line-height:1.15;flex:none;min-width:1em;text-align:right;color:#542987}
+#g7-map .g9-swatch{display:inline-block;width:16px;height:10px;background:#a025b5;border-radius:2px}
+#g7-map[data-species-mode="loci"] .g7-heat{box-shadow:none;outline-color:#918a9b}
+#g7-map .g9-empty{width:15px;height:11px;background:#e3e6ea;border:1px solid #a8afb5}
+#g7-map .g9-loci-key{display:flex;gap:5px;align-items:center;margin:5px 0 8px;font:600 12px/1.4 var(--sans,system-ui);color:#663380}
+#g7-map[data-featured="true"] .g7-chr[data-hit="true"]{background:#f5eafa;border-color:#c995d9;color:#542276}
+#g7-map[data-featured="true"] .g7-chr[data-hit="true"] .g9-count{background:#713692;color:#fff;border-radius:4px;padding:2px 4px}
+#g7-map[data-featured="true"]:not([data-tissue=""]) .g7-chr[data-hit="true"]{background:#e3eeff;border-color:#7a9fde;color:#163a79}
+#g7-map[data-featured="true"]:not([data-tissue=""]) .g7-chr[data-hit="true"] .g9-count{background:#214c9c}
+#g7-map[data-featured="true"] .g7-chr[aria-current=true]{box-shadow:inset 0 0 0 2px #a95007}
+#g7-map[data-featured="true"] .g7-chr[data-hit="false"] .g9-count{color:#626d67}
+#g7-map .g26-map-actions{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:5px 0 9px}
+#g7-map .g26-map-actions a,#g7-map .g26-map-actions button{color:#345446;font:650 12px/1.4 var(--sans,system-ui);border:0;background:none;padding:3px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+</style>
+<section id="g7-map" aria-label="Linked human chromosome and tissue maps">
+  <div class="g7-pair">
+    <div class="g7-body" id="g7-body">
+      <div class="g7-head"><h2 id="g7-body-title">Body tissues</h2><a class="g7-clear" id="g7-cleartissue" href="#genome" hidden>Clear tissue</a></div>
+      <p class="g7-copy" id="g7-body-note" aria-live="polite">Choose a tissue to see its genes on the chromosomes.</p>
+      <div class="g7-tissue-key" id="g7-tissue-key" hidden>
+        <span><i class="g7-signal-mark" aria-hidden="true"></i> Organ RNA ≥1 nTPM</span>
+        <span><i class="g31-nerve-key" aria-hidden="true"></i><span id="g7-nerve-key-label">Vagus nerve RNA</span></span>
+        <span id="g7-tissue-selected-key" hidden><i class="g7-selection-swatch" aria-hidden="true"></i> Selected tissue</span>
+      </div>
+      __G7_BODY_PICKER__
+      <p class="g7-copy" id="g7-adrenal-note" hidden>The adrenal glands sit above the kidneys and release <a href="https://medlineplus.gov/lab-tests/catecholamine-tests/" target="_blank" rel="noopener">adrenaline during stress</a>.</p>
+      <p class="g7-copy" id="g7-thyroid-note" hidden>The thyroid sits at the front of the neck. Its hormones help set <a href="https://www.niddk.nih.gov/health-information/diagnostic-tests/thyroid" target="_blank" rel="noopener">how quickly the body uses energy</a>.</p>
+      <p class="g7-nerve-method" id="g7-nerve-method" hidden>The dots mark the part of the vagus nerve sampled in the neck. The lines trace its approximate course to the stomach. RNA comes from a separate study of human nerve tissue. <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE233732" target="_blank" rel="noopener" id="g7-nerve-source">Vagus nerve study</a></p>
+      <details class="g7-tissue-details" id="raphe-evidence" hidden>
+        <summary>Brainstem highlighted <span>· Compare with cerebral cortex</span></summary>
+        <p>Some brainstem neurons make serotonin in a small area called the dorsal raphe. The dot marks that area. The large brain outline shows RNA in the cerebral cortex.</p>
+        <table aria-label="RNA in two brain regions, in normalized transcripts per million">
+          <thead><tr><th scope="col">Gene</th><th scope="col">Dorsal raphe (brainstem)</th><th scope="col">Cerebral cortex</th></tr></thead>
+          <tbody id="raphe-readings"></tbody>
+        </table>
+        <p id="raphe-sources"></p>
+      </details>
+      <details class="g7-tissue-details" id="g7-tissue-measurements" hidden><summary>Tissue measurements</summary>
+        <p id="g7-rna-units" hidden>The organ samples use normalized transcripts per million (nTPM). Teal marks 1 nTPM or higher. <span id="g7-nerve-units"></span></p>
+        <p id="g7-share-units">Organ samples use 1 nTPM as their cutoff. Darker teal means a larger share of the measured genes reaches it. The blue mark for the vagus nerve means at least one selected gene reaches the nerve study cutoff.</p>
+        <table><thead><tr><th scope="col">Sampled tissue</th><th scope="col" id="g7-tissue-value-label">Genes meeting cutoff / measured</th></tr></thead><tbody id="g7-tissue-readings"></tbody></table>
+      <div class="g7-gene-key" id="g7-gene-key" hidden aria-label="Organ RNA color key in normalized transcripts per million">
+        <span><i data-rna-level="zero"></i>0.0</span><span><i data-rna-level="trace"></i>Trace (&gt;0 to &lt;1)</span><span><i data-rna-level="detected"></i>1 to &lt;10</span><span><i data-rna-level="higher"></i>10+ nTPM</span><span><i data-rna-level="missing"></i>No data</span>
+      </div>
+        <p>These samples contain several cell types. RNA measurements alone cannot tell us how much protein or chemical messenger a tissue makes.</p>
+      <p class="g7-th-context" id="g7-th-context" hidden><strong>What about dopamine?</strong> TH gives cells instructions for an enzyme that helps make dopamine. Measuring dopamine itself takes a separate test. In another brain region, the substantia nigra, GTEx measured an average of 129.8 nTPM of TH RNA. <a href="https://v25.proteinatlas.org/ENSG00000180176-TH/brain/midbrain" target="_blank" rel="noopener">See the brain measurements</a>.</p>
+      </details>
+    </div>
+    <div class="g7-dna">
+      <div class="g7-head"><h2>Chromosomes</h2><a class="g7-clear" id="g7-clearchr" href="#genome" hidden>Clear chromosome</a></div>
+      <div class="g8-status" id="g7-dna-note" role="status" aria-live="polite" aria-atomic="true"><strong id="g8-selection">Choose a chromosome or tissue</strong><span id="g8-count">Select a tissue to color the chromosome map.</span></div>
+      <div id="g26-map-actions" class="g26-map-actions" hidden><button type="button" id="g26-gene-details" aria-controls="gb-card">Gene details</button><a id="g26-back-topic" href="#genome">Back to featured genes</a></div>
+      <div class="g8-legend-slot" id="g8-chrom-legend"><div class="g7-legend" id="g7-color-legend" hidden><strong id="g8-legend-label">Genes active in each region</strong><span class="g8-temperature"><i class="g7-gradient" aria-hidden="true"></i><span class="g8-gradient-labels"><span>0%</span><span>50%</span><span>100%</span></span></span><span class="g7-scale-key" id="g9-no-matches" hidden><i class="g9-empty" aria-hidden="true"></i> No matching genes</span><span class="g7-scale-key"><i class="g7-missing" aria-hidden="true"></i> Unmeasured</span></div></div>
+      <div class="g9-loci-key" id="g9-loci-key" hidden><i class="g9-swatch" aria-hidden="true"></i> Purple marks regions with matching genes.</div>
+      <nav id="g7-chroms" aria-label="Choose a nuclear chromosome"></nav>
+      <div class="g7-mt" id="g7-mt"></div>
+      <div id="g7-zoom" hidden>
+        <div class="g7-zoom-title"><strong id="g7-zoom-name"></strong><label for="g7-region" class="g7-regionlabel">Explore a region</label></div>
+        <div class="g8-lanes"><div class="g8-lane-labels" aria-hidden="true"><span>Regions</span><span id="g7-tick-label">Active genes</span></div><div class="g7-region-area">
+          <div class="g7-heat g7-largeheat" id="g7-largeheat" aria-hidden="true"></div>
+          <canvas class="g7-gene-lane" id="g7-gene-lane" aria-hidden="true"></canvas>
+          <i class="g7-region-mark" id="g7-region-mark" aria-hidden="true"></i><i class="g7-gene-mark" id="g7-gene-mark" aria-hidden="true" hidden></i>
+          <input id="g7-region" type="range" min="1" max="36" value="1" step="1" aria-describedby="g7-ticks">
+        </div></div>
+        <p id="g7-region-text" class="g7-region-text"></p><p id="g7-ticks" class="g7-tick-count"></p>
+      </div>
+    </div>
+  </div>
+  <div class="g7-foot">
+
+    <span id="g7-neutral-legend">Banding and length shown for 24 nuclear chromosome types.</span>
+    <details class="g7-method"><summary>How the map works</summary><p>The gray bands show the microscope band pattern, and bar lengths follow chromosome length. Selecting a tissue colors 36 equal stretches of each chromosome. Darker blue means a larger share of measured genes reached the cutoff in the selected sample. Each study’s cutoff appears above the body map. Each gene counts once at its midpoint. Hatching means there were no measurements in that stretch. A featured protein selection limits both maps to its listed genes. In Human-lineage changes, the map counts the listed gene locations from both groups. With no tissue selected, purple marks regions containing a matching gene. Mitochondrial DNA has its own scale.</p><p>On the body map, teal means one or more selected genes reached the RNA cutoff in that tissue. The measurements table gives the count out of all measured genes. Opening a gene switches the organ colors to that gene’s RNA levels. These tissue samples contain multiple cell types. Protein production and a role in an organ need separate evidence. Brain uses cerebral cortex and heart uses heart muscle. For the vagus nerve, the blue dots show the sampled region in the neck. Its RNA levels come from a separate study and use a different scale. <a href="https://v25.proteinatlas.org/humanproteome/tissue/data" target="_blank" rel="noopener">Human Protein Atlas tissue RNA</a> · <a href="https://www.gencodegenes.org/human/release_47.html" target="_blank" rel="noopener">GENCODE v47 genes</a> · <a href="https://genome.ucsc.edu/cgi-bin/hgTables?db=hg38&amp;hgta_track=cytoBandIdeo" target="_blank" rel="noopener">UCSC chromosome bands</a> · <a href="#atlas-sources">Atlas data guide</a></p></details>
+  </div>
+</section>
+<script>
+(() => {
+  'use strict';
+  const root=document.getElementById('g7-map');
+  if(!root)return;
+  const byId=id=>document.getElementById(id);
+  const N=36, nf=new Intl.NumberFormat('en-US'), pf=new Intl.NumberFormat('en-US',{minimumFractionDigits:1,maximumFractionDigits:1});
+  const percentage=(active,measured)=>measured?pf.format(active*100/measured)+'%':'—';
+  const chromosomeLabel=c=>c.id==='MT'?'Mitochondrial DNA':'Chromosome '+c.id;
+  function url(chr,tissue,selectedProtein=null){
+    const hash=chr?'#chromosome/'+encodeURIComponent(chr)+(tissue?'/'+encodeURIComponent(tissue):''):tissue?'#tissue/'+encodeURIComponent(tissue):'#genome';
+    return window.atlasSpecies.withFilter(hash,species,group,topic,selectedProtein);
+  }
+  function tissueFilterUrl(tissue){
+    const ordinaryGene=!featured&&(selGene||pinnedGene);
+    const featuredGene=protein&&selChr?.id===window.atlasFindGene(protein)?.[0].id?protein:null;
+    const gene=ordinaryGene||featuredGene;
+    if(!gene)return url(selChr?.id,tissue,protein);
+    const path='#gene/'+encodeURIComponent(gene)+(tissue?'/'+encodeURIComponent(tissue):'');
+    const focus=tissue?ordinaryGene:pinnedGene;
+    return window.atlasSpecies.withFilter(path,species,group,topic,featuredGene,focus,listChr);
+  }
+  const create=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(txt!==undefined)node.textContent=txt;return node};
+  const hatch='var(--g7-hatch)';
+  // Evenly spaced in measured active share. The legend uses the same color stops.
+  const spectrum=[[241,248,253],[163,232,254],[34,190,243],[42,98,232],[45,40,155]];
+  const rgb=components=>'rgb('+components.join(',')+')';
+  root.style.setProperty('--g8-ramp','linear-gradient(to right,'+spectrum.map(rgb).join(',')+')');
+  function shade(active,measured,matching){
+    if((selectedGenes||species!=='all')&&matching===0)return '#e3e6ea';
+    if(!measured)return hatch;
+    const position=(spectrum.length-1)*active/measured;
+    const i=Math.min(spectrum.length-2,Math.floor(position)),amount=position-i;
+    return rgb(spectrum[i].map((v,k)=>Math.round(v+(spectrum[i+1][k]-v)*amount)));
+  }
+  let genome=null,fields={},chromosomes=new Map(),tissues=new Map(),dataCache=new Map(),links=new Map();
+  let selChr=null,selTissue=null,selGene=null,zoom=null,viewKey='',species='all',group=null,topic=null,protein=null,listChr=null,pinnedGene=null,featured=null,selectedGenes=null,scopeKey='all';
+  const ids=byId('g7-chroms'),mtPanel=byId('g7-mt'),slider=byId('g7-region'),canvas=byId('g7-gene-lane');
+  const body=root.querySelector('.g7-body'),bodyLinks=Array.from(body.querySelectorAll('.g6bp-organ,.g6bp-choice'));
+  const baseLabels=new Map(bodyLinks.map(a=>[a,a.getAttribute('aria-label')||a.querySelector('title')?.textContent||a.textContent.trim()]));
+  const svg=body.querySelector('.g6bp-diagram');
+  const rapheMarker=byId('raphe-marker'),rapheEvidence=byId('raphe-evidence');
+  function openRapheEvidence(event){
+    event.preventDefault();
+    rapheEvidence.open=true;
+    rapheEvidence.querySelector('summary').focus();
+  }
+  rapheMarker.addEventListener('click',openRapheEvidence);
+  rapheMarker.addEventListener('keydown',event=>{
+    if(event.key===' ')openRapheEvidence(event);
+  });
+  rapheEvidence.addEventListener('toggle',()=>rapheMarker.setAttribute('aria-expanded',String(rapheEvidence.open)));
+  if(svg){
+    const ns='http://www.w3.org/2000/svg',defs=svg.querySelector('defs')||svg.insertBefore(document.createElementNS(ns,'defs'),svg.firstChild);
+    const pat=document.createElementNS(ns,'pattern');pat.id='g7-organ-unmeasured';pat.setAttribute('width','4');pat.setAttribute('height','4');pat.setAttribute('patternUnits','userSpaceOnUse');
+    const base=document.createElementNS(ns,'rect');base.setAttribute('width','4');base.setAttribute('height','4');base.setAttribute('fill','#e4e8e1');
+    const hatchLine=document.createElementNS(ns,'path');hatchLine.setAttribute('d','M-1 1L1 -1 M0 4L4 0 M3 5L5 3');hatchLine.setAttribute('stroke','#aab8ae');hatchLine.setAttribute('stroke-width','1');
+    pat.append(base,hatchLine);defs.append(pat);
+  }
+  function midpoint(row){return Math.floor((row[fields.start]+row[fields.end])/2)}
+  function ensureData(c){
+    if(dataCache.has(c.id))return dataCache.get(c.id);
+    const data=genome.tissues.map(()=>({measured:0,active:0,bins:Array.from({length:N},()=>({measured:0,active:0})),points:[]}));
+    const matchingByBin=Array(N).fill(0),locations=[];
+    const reader=window.atlasTissueExplorer;
+    let matching=0;
+    for(const row of c.genes){
+      if(selectedGenes ? !selectedGenes.ids.has(row[fields.id]) : species!=='all'&&!window.atlasSpecies.matches(row,species))continue;
+      const bp=midpoint(row),bin=Math.max(0,Math.min(N-1,Math.floor((bp-1)*N/c.length)));
+      matching++;matchingByBin[bin]++;
+      if(selectedGenes)locations.push({bp,bin,symbol:row[fields.symbol]});
+      for(let i=0;i<data.length;i++){
+        const key=genome.tissues[i].key;
+        if(reader.measuredValue(row,key)===null)continue;
+        const t=data[i],b=t.bins[bin];
+        t.measured++;b.measured++;
+        if(reader.isActive(row,key)){t.active++;b.active++;t.points.push(bp)}
+      }
+    }
+    const scoped={data,matching,matchingByBin,locations};
+    dataCache.set(c.id,scoped);
+    return scoped;
+  }
+  function limits(c,i){return [1+Math.ceil(i*c.length/N),Math.ceil((i+1)*c.length/N)]}
+  function binText(c,i,b){
+    const [start,end]=limits(c,i);
+    const empty=(selectedGenes||species!=='all')&&!ensureData(c).matchingByBin[i]?'No matching genes':'No matching genes with RNA measurements';
+    const counts=b.measured?nf.format(b.active)+' of '+nf.format(b.measured)+' measured genes active ('+percentage(b.active,b.measured)+')':empty;
+    return nf.format(start)+'–'+nf.format(end)+' bp · '+counts;
+  }
+  function locusText(c,i){
+    const [start,end]=limits(c,i),scoped=ensureData(c),count=scoped.matchingByBin[i];
+    const names=scoped.locations.filter(item=>item.bin===i).map(item=>item.symbol);
+    return nf.format(start)+'–'+nf.format(end)+' bp · '+(names.length?names.join(', '):nf.format(count)+' matching '+(count===1?'gene':'genes'));
+  }
+  function paintBins(lane,c,stats){
+    const fragment=document.createDocumentFragment();
+    const matchingByBin=ensureData(c).matchingByBin;
+    matchingByBin.forEach((matching,i)=>{
+      const cell=create('i','g7-bin');
+      cell.dataset.matching=matching;
+      if(stats){
+        const bin=stats.bins[i];
+        cell.style.background=shade(bin.active,bin.measured,matching);
+        cell.dataset.active=bin.active;cell.dataset.measured=bin.measured;cell.title=binText(c,i,bin);
+      }else{
+        cell.style.background=matching?'#a025b5':'#e3e6ea';
+        cell.title=locusText(c,i);
+      }
+      fragment.append(cell);
+    });
+    lane.replaceChildren(fragment);
+  }
+  function makeLink(c,maximum,paint){
+    const mt=c.id==='MT',a=create('a','g7-chr'),name=create('span','g7-chrid',mt?'Mitochondrial DNA':c.id);
+    a.dataset.chr=c.id;a.href=url(c.id,null);
+    const lane=create('span','g7-heat');lane.setAttribute('aria-hidden','true');lane.hidden=true;
+    if(mt){
+      const ring=create('i','g7-ring');ring.setAttribute('aria-hidden','true');a.append(ring,name);
+      lane.classList.add('g7-mt-strip');a.append(lane);mtPanel.append(a,create('span','g7-small',nf.format(c.length)+' bp · separate scale'));
+    }else{
+      const scale=create('span','g7-scale'),track=create('span','g7-track'),bands=create('span','g7-bands');
+      track.style.width=(100*c.length/maximum).toFixed(4)+'%';
+      const band=paint?.(c);if(band)bands.style.backgroundImage=band;
+      track.append(bands,lane);scale.append(track);a.append(name,scale);ids.append(a);
+    }
+    const count=create('span','g9-count');count.hidden=true;count.setAttribute('aria-hidden','true');a.append(count);
+    return {a,lane,count,heatKey:null};
+  }
+  function setGenome(input,paint){
+    genome=input;
+    fields=Object.fromEntries(input.geneFields.map((k,i)=>[k,i]));
+    chromosomes=new Map(input.chromosomes.map(c=>[c.id,c]));
+    tissues=new Map(input.tissues.map((t,i)=>[t.key,{t,i}]));
+    const nerve=tissues.get('vagus')?.t;
+    if(nerve){
+      const measurement=nerve.statistic||nerve.unit;
+      byId('g7-nerve-key-label').textContent='Vagus RNA ≥'+nerve.threshold+' '+measurement.replace(/^Median /i,'median ');
+      byId('g7-nerve-units').textContent='The cervical vagus nerve has a separate RNA study. Blue neck dots mark '+measurement+' readings of '+nerve.threshold+' or more.';
+      if(nerve.sourceUrl)byId('g7-nerve-source').href=nerve.sourceUrl;
+    }
+    dataCache=new Map();links=new Map();viewKey='';
+    ids.replaceChildren();mtPanel.replaceChildren();
+    const longest=Math.max(...input.chromosomes.filter(c=>c.id!=='MT').map(c=>c.length));
+    for(const c of input.chromosomes)links.set(c.id,makeLink(c,longest,paint));
+  }
+  function sampleName(t){
+    const s=t?.sample;
+    return s?s.charAt(0).toUpperCase()+s.slice(1):t?.label||'';
+  }
+  function updateChromosomes(){
+    const total={active:0,measured:0,matching:0,chromosomes:0,data:genome.tissues.map(()=>({active:0,measured:0}))};
+    const filterOn=Boolean(selectedGenes)||species!=='all',trackKey=(selTissue?.t.key||'loci')+'/'+scopeKey;
+    for(const [id,{a,lane,count,heatKey}] of links){
+      const c=chromosomes.get(id);a.href=url(id,selTissue?.t.key);
+      if(c===selChr)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
+      let label=chromosomeLabel(c)+' · '+nf.format(c.length)+' base pairs';
+      count.hidden=!filterOn||Boolean(selTissue&&!selectedGenes);
+      lane.hidden=!filterOn&&!selTissue;
+      delete a.dataset.matching;delete a.dataset.active;delete a.dataset.measured;delete a.dataset.hit;
+      if(!lane.hidden){
+        const scoped=ensureData(c),stats=selTissue?scoped.data[selTissue.i]:null;
+        if(filterOn){
+          a.dataset.matching=scoped.matching;
+          a.dataset.hit=String(Boolean(stats?stats.active:scoped.matching));
+          count.textContent=stats&&scoped.matching&&!stats.measured?'—':nf.format(stats?stats.active:scoped.matching);
+          label+=' · '+(selectedGenes?.label||window.atlasSpecies.label(species))+' · '+nf.format(scoped.matching)+' matching '+(scoped.matching===1?'gene':'genes');
+          if(selectedGenes&&scoped.locations.length)label+=' ('+scoped.locations.map(item=>item.symbol).join(', ')+')';
+        }
+        total.matching+=scoped.matching;
+        if(scoped.matching)total.chromosomes++;
+        if(!selChr)scoped.data.forEach((t,i)=>{total.data[i].active+=t.active;total.data[i].measured+=t.measured});
+        if(heatKey!==trackKey){paintBins(lane,c,stats);links.get(id).heatKey=trackKey}
+        if(stats){
+          total.active+=stats.active;total.measured+=stats.measured;
+          a.dataset.active=stats.active;a.dataset.measured=stats.measured;
+          label+=' · '+sampleName(selTissue.t)+' · '+(stats.measured?nf.format(stats.active)+' of '+nf.format(stats.measured)+' measured genes active ('+percentage(stats.active,stats.measured)+')':scoped.matching?'No tissue measurements':'No matching genes');
+        }
+      }
+      a.setAttribute('aria-label',label);a.title=label;
+    }
+    return total;
+  }
+  function aggregateColor(active,measured){
+    if(!active)return '#e8ece6';
+    const share=active/measured;
+    // Even one qualifying gene is visible, including in a large group.
+    return rgb([67,190,164].map((v,i)=>Math.round(v+([7,101,87][i]-v)*share)));
+  }
+  function bodySummary(readings,gene,scoped){
+    if(!scoped&&!gene)return 'Choose a tissue to see its genes on the chromosomes.';
+    if(!gene&&!scoped.matching)return 'No genes from this selection map to this chromosome.';
+    const measured=readings.filter(r=>r.measured);
+    if(!measured.length)return 'No organ RNA readings are available for this selection in the Human Protein Atlas.';
+    const hits=measured.filter(r=>r.active);
+    const subject=gene?gene[fields.symbol]+' RNA':'RNA from at least one selected gene';
+    if(!hits.length)return measured.length===1?'The available reference tissue reading falls below the RNA cutoff.':'All '+measured.length+' available reference tissue readings fall below the RNA cutoff.';
+    let where;
+    if(hits.length<=2){
+      const samples=hits.map(r=>sampleName(r.t).toLowerCase()).join(' and ');
+      where='the '+samples+(hits.length===1?' sample':' samples');
+    }else{
+      where=(hits.length===measured.length?'all '+measured.length:hits.length+' of '+measured.length)+' measured organ tissues';
+    }
+    return subject+' reaches the cutoff in '+where+'.';
+  }
+  function rnaSourceCell(value,url,label){
+    const cell=create('td');
+    if(value===null){cell.textContent='No data';return cell}
+    const link=create('a','',value.toFixed(1));
+    link.href=url;link.target='_blank';link.rel='noopener';
+    link.setAttribute('aria-label',label+', '+value.toFixed(1)+' nTPM. View source.');
+    cell.append(link);
+    return cell;
+  }
+  function updateRapheEvidence(gene,reader){
+    const region=window.atlasSpecies.serotoninRegion;
+    const serotoninTopic=featured?.topic?.id==='serotonin';
+    const focus=selGene||protein||pinnedGene;
+    const rows=[];
+    for(const entry of region?.genes||[]){
+      if(focus&&gene?.[fields.id]!==entry.id)continue;
+      if(!serotoninTopic&&(!focus||(featured&&entry.symbol==='DDC')))continue;
+      if(featured&&!featured.ids.has(entry.id))continue;
+      const found=window.atlasFindGene(entry.id);
+      if(!found||(selChr&&found[0].id!==selChr.id))continue;
+      const row=create('tr'),name=create('th','',entry.symbol);
+      row.dataset.gene=entry.symbol;name.scope='row';
+      const cortexUrl='https://v25.proteinatlas.org/'+entry.id+'-'+entry.symbol+'/tissue/cerebral%2Bcortex';
+      row.append(name,rnaSourceCell(entry.nTPM,entry.url,entry.symbol+' in '+region.label),
+        rnaSourceCell(reader.measuredValue(found[1],'brain'),cortexUrl,entry.symbol+' in cerebral cortex'));
+      rows.push(row);
+    }
+    byId('raphe-readings').replaceChildren(...rows);
+    rapheMarker.toggleAttribute('hidden',!rows.length);
+    rapheEvidence.hidden=!rows.length;
+    if(!rows.length){rapheEvidence.open=false;return}
+    byId('raphe-sources').textContent='Values show RNA in normalized transcripts per million (nTPM). The dorsal raphe reading comes from '+region.sourceLabel+' ('+region.sampleCount+' samples). The cerebral cortex reading comes from the HPA v25.1 tissue consensus and is used for the cortex on this map.';
+  }
+  function updateBody(gene,reader,total){
+    const scoped=gene?null:selChr?ensureData(selChr):species!=='all'||selTissue?total:null;
+    const heat=Boolean(gene||scoped);
+    const readings=genome.tissues.map((t,i)=>{
+      const value=gene?reader.measuredValue(gene,t.key):null;
+      const counts=scoped?.data[i];
+      const measured=gene?Number(value!==null):counts?.measured||0;
+      const active=gene?Number(reader.isActive(gene,t.key)):counts?.active||0;
+      const signal=active?'hit':measured?'below':scoped?.matching===0?'empty':'missing';
+      return {t,value,active,measured,signal};
+    });
+    body.dataset.mode=gene?'gene':selChr?'chromosome':'filter';
+    body.dataset.heat=String(heat);
+    updateRapheEvidence(gene,reader);
+    const organReadings=readings.filter(r=>r.t.key!=='vagus');
+    const nerve=readings.find(r=>r.t.key==='vagus');
+    let note=bodySummary(organReadings,gene,scoped);
+    if(gene&&selTissue){
+      const key=selTissue.t.key,value=reader.measuredValue(gene,key);
+      note=sampleName(selTissue.t)+' · '+gene[fields.symbol]+' RNA · '+reader.readingLabel(value,key)+'.';
+    }else if(heat&&nerve?.active){
+      note+=' RNA met the cutoff in the separate vagus nerve study.';
+    }
+    byId('g7-body-note').textContent=note;
+    byId('g7-nerve-method').hidden=selTissue?.t.key!=='vagus';
+    byId('g7-adrenal-note').hidden=selTissue?.t.key!=='adrenal';
+    byId('g7-thyroid-note').hidden=selTissue?.t.key!=='thyroid';
+    byId('g7-tissue-measurements').hidden=!heat;
+    byId('g7-tissue-key').hidden=!heat;
+    byId('g7-tissue-selected-key').hidden=!selTissue;
+    byId('g7-gene-key').hidden=!gene;
+    byId('g7-rna-units').hidden=!gene;
+    byId('g7-share-units').hidden=Boolean(gene);
+    byId('g7-th-context').hidden=gene?.[fields.id]!=='ENSG00000180176';
+    byId('g7-body-title').textContent=gene?gene[fields.symbol]+' RNA by tissue':'Body tissues';
+    byId('g7-tissue-value-label').textContent=gene?'RNA level':'Genes meeting cutoff / measured';
+    const featuredRows=featured&&!gene?[...featured.ids].map(id=>window.atlasFindGene(id))
+      .filter(match=>match&&(!selChr||selChr===match[0])).map(match=>match[1]):[];
+    const table=byId('g7-tissue-readings');
+    table.replaceChildren();
+    for(const r of readings){
+      if(!heat)break;
+      const tr=create('tr'),name=create('th','',sampleName(r.t));
+      name.setAttribute('scope','row');
+      const symbols=featuredRows.filter(row=>reader.isActive(row,r.t.key)).map(row=>row[fields.symbol]);
+      const result=r.signal==='empty'?'No matching genes':!r.measured?'No data':
+        gene?reader.formatValue(r.value,r.t.key)+' '+reader.measure(r.t.key).unit:nf.format(r.active)+' / '+nf.format(r.measured)+(symbols.length?' · '+symbols.join(', '):'');
+      tr.append(name,create('td','',result));table.append(tr);
+    }
+    for(const a of bodyLinks){
+      const key=a.dataset.g6bpKey,entry=tissues.get(key);if(!entry)continue;
+      const {active,measured,signal,value}=readings[entry.i];
+      // On an individual gene, keep its RNA readings visible after choosing a tissue.
+      a.setAttribute('href',tissueFilterUrl(key));
+      if(selTissue?.t.key===key){
+        const group=a.closest('.g6bp-glands');
+        if(group&&!a.hasAttribute('aria-current'))group.open=true;
+        a.setAttribute('aria-current','true');
+      }else a.removeAttribute('aria-current');
+      let title=baseLabels.get(a);
+      if(a.classList.contains('g6bp-choice')&&!a.querySelector('.g7-organ-value')){
+        const valueLabel=create('span','g7-organ-value');valueLabel.setAttribute('aria-hidden','true');a.append(valueLabel);
+      }
+      const number=a.querySelector('.g7-organ-value');
+      for(const field of ['signal','rnaLevel','rna','active','measured'])delete a.dataset[field];
+      a.style.removeProperty('--g7-organ-fill');a.style.removeProperty('--g7-organ-swatch');
+      if(heat)a.dataset.signal=signal;
+      if(gene){
+        a.dataset.rnaLevel=reader.readingLevel(value,key);
+        if(value!==null)a.dataset.rna=value;
+        title=sampleName(entry.t)+' · '+gene[fields.symbol]+' · '+reader.readingLabel(value,key)+'. Select to filter by this tissue.';
+      }else if(scoped){
+        a.dataset.active=active;a.dataset.measured=measured;
+        const color=signal==='empty'?'#d6dbd6':measured?aggregateColor(active,measured):hatch;
+        a.style.setProperty('--g7-organ-fill',signal==='missing'?'url(#g7-organ-unmeasured)':color);
+        a.style.setProperty('--g7-organ-swatch',color);
+        title+=(selChr?' · '+chromosomeLabel(selChr):'')+(species==='all'?'':' · '+(selectedGenes?.label||window.atlasSpecies.label(species)))+' · '+(measured?nf.format(active)+' of '+nf.format(measured)+' measured genes active ('+percentage(active,measured)+')':signal==='empty'?'No matching genes':'No tissue measurements');
+      }
+      if(number){
+        number.hidden=!heat||signal==='hit'||signal==='below';
+        number.textContent=signal==='missing'?'No data':signal==='empty'?'—':'';
+      }
+      a.setAttribute('aria-label',title);
+      const svgTitle=a.querySelector('title');
+      if(svgTitle)svgTitle.textContent=title;else a.setAttribute('title',title);
+    }
+  }
+  function drawTicks(){
+    if(!zoom)return;
+    const width=canvas.getBoundingClientRect().width;
+    if(width<=0)return;
+    const dpr=Math.min(window.devicePixelRatio||1,3),height=15;
+    canvas.width=Math.max(1,Math.round(width*dpr));canvas.height=Math.round(height*dpr);
+    const ctx=canvas.getContext('2d');if(!ctx)return;
+    ctx.scale(dpr,dpr);ctx.fillStyle=zoom.stats?'#2549cf':'#9221aa';
+    for(const bp of zoom.points)ctx.fillRect(Math.min(width-1,(bp-1)*width/zoom.c.length),1,1,13);
+  }
+  function showInterval(){
+    if(!zoom)return;
+    const index=Number(slider.value)-1,text=zoom.stats?binText(zoom.c,index,zoom.stats.bins[index]):locusText(zoom.c,index);
+    const mark=byId('g7-region-mark');mark.style.left=(100*index/N)+'%';mark.style.width=(100/N)+'%';
+    slider.setAttribute('aria-valuetext','Region '+(index+1)+' of '+N+'. '+text);
+    byId('g7-region-text').textContent=text;
+  }
+  function updateZoom(){
+    const c=selChr;
+    if(!c||(!selTissue&&(!selectedGenes||!ensureData(c).matching))){zoom=null;viewKey='';canvas.removeAttribute('data-count');byId('g7-zoom').hidden=true;return}
+    const scoped=ensureData(c),stats=selTissue?scoped.data[selTissue.i]:null;
+    const points=stats?stats.points:scoped.locations.map(item=>item.bp);
+    const next=c.id+'/'+(selTissue?.t.key||'loci')+'/'+scopeKey;
+    zoom={c,stats,points};byId('g7-zoom').hidden=false;
+    if(viewKey!==next){
+      viewKey=next;paintBins(byId('g7-largeheat'),c,stats);
+      slider.value=String(selectedGenes&&points.length?1+Math.floor((points[0]-1)*N/c.length):1);
+      byId('g7-zoom-name').textContent=chromosomeLabel(c)+' in detail';
+      byId('g7-tick-label').textContent=stats?'Active genes':'Gene locations';
+    }
+    const focus=selGene||protein||pinnedGene,selected=focus?c.genes.find(row=>row[fields.id]===focus&&(!selTissue||window.atlasTissueExplorer.isActive(row,selTissue.t.key))):null,mark=byId('g7-gene-mark');
+    let note=stats?'Each blue tick marks one active gene. Nearby genes can overlap.':'Each purple tick marks a featured gene.';
+    mark.hidden=!selected;
+    if(selected){
+      mark.dataset.gene=selected[fields.id];mark.style.left=(100*(midpoint(selected)-1)/c.length)+'%';
+      note+=' The orange marker shows '+selected[fields.symbol]+'.';
+    }else{delete mark.dataset.gene}
+    byId('g7-ticks').textContent=note;canvas.dataset.count=points.length;
+    showInterval();drawTicks();
+  }
+  function updateStatus(total){
+    const state=byId('g7-dna-note'),title=byId('g8-selection'),count=byId('g8-count');
+    const legend=byId('g7-color-legend');
+    state.dataset.showHeat=String(Boolean(selTissue));
+    const scope=selChr?chromosomeLabel(selChr):'All chromosomes';
+    const filtered=Boolean(selectedGenes)||species!=='all',filterLabel=selectedGenes?.label||(filtered?window.atlasSpecies.label(species):'');
+    byId('g9-loci-key').hidden=!filtered||Boolean(selTissue);
+    byId('g9-no-matches').hidden=!filtered;
+    if(selTissue){
+      const measured=selChr?ensureData(selChr).data[selTissue.i]:total;
+      title.textContent=sampleName(selTissue.t)+' · '+scope+(filtered?' · '+filterLabel:'');
+      if(measured.measured){
+        count.replaceChildren(create('b','',nf.format(measured.active)),document.createTextNode(' of '+nf.format(measured.measured)+' measured '+(measured.measured===1?'gene':'genes')+' active ('+percentage(measured.active,measured.measured)+').'));
+        const missing=selectedGenes?(selChr?ensureData(selChr).matching:total.matching)-measured.measured:0;
+        if(missing)count.append(document.createTextNode(' No reading for '+missing+' more.'));
+      }else{
+        const matching=selChr?ensureData(selChr).matching:total.matching;
+        count.textContent=filtered&&!matching?'No genes match this selection.':'No genes with RNA measurements in this selection.';
+      }
+      byId('g8-legend-label').textContent='Darker blue = a higher % of measured genes active';
+    }else{
+      title.textContent=filtered?scope+' · '+filterLabel:selChr?scope:'Choose a chromosome or a tissue';
+      if(filtered){
+        const matching=selChr?ensureData(selChr).matching:total.matching;
+        if(featured){
+          count.textContent=selChr?
+            (matching?nf.format(matching)+' of '+featured.ids.size+' featured '+(featured.ids.size===1?'gene maps':'genes map')+' here.':'This chromosome has none of the selected genes.'):
+            nf.format(matching)+' featured '+(matching===1?'gene on ':'genes on ')+nf.format(total.chromosomes)+' '+(total.chromosomes===1?'chromosome':'chromosomes')+'.';
+        }else{
+          count.textContent=nf.format(matching)+' matching '+(matching===1?'gene':'genes')+(selChr?' on '+scope.toLowerCase(): ' across the genome')+'.';
+        }
+      }else{
+        count.textContent=selChr?'Choose a tissue to filter the genes on this chromosome.':'Select a tissue to color every chromosome by gene activity.';
+      }
+    }
+    legend.hidden=!selTissue;
+  }
+  byId('g26-gene-details').addEventListener('click',()=>{
+    const card=byId('gb-card');
+    if(!card||card.hidden)return;
+    card.tabIndex=-1;
+    card.scrollIntoView({block:'start',behavior:'instant'});
+    card.focus({preventScroll:true});
+  });
+  slider.addEventListener('input',showInterval);
+  if(typeof ResizeObserver==='function')new ResizeObserver(drawTicks).observe(canvas);
+  else window.addEventListener('resize',drawTicks);
+  document.addEventListener('atlas-explore-change',event=>{
+    const state=event.detail;
+    if(!state?.genome||!Array.isArray(state.genome.chromosomes)||!Array.isArray(state.genome.geneFields))return;
+    if(state.genome!==genome)setGenome(state.genome,state.bandPaint);
+    group=state.group||null;
+    topic=state.topic||null;
+    protein=state.protein||null;listChr=state.listChr||null;species=state.species||'all';
+    featured=window.atlasSpecies.proteinSelection(state);
+    pinnedGene=state.focus||null;
+    selectedGenes=window.atlasSpecies.geneSelection(state);
+    const nextScopeKey=species+(selectedGenes?'/'+Array.from(selectedGenes.ids).join(','):'');
+    if(nextScopeKey!==scopeKey){scopeKey=nextScopeKey;dataCache.clear()}
+    root.dataset.featured=String(Boolean(selectedGenes));
+    selChr=chromosomes.get(String(state.chr))||null;selTissue=tissues.get(state.tissue)||null;selGene=state.gene||null;
+    root.dataset.chr=selChr?.id||'';root.dataset.tissue=selTissue?.t.key||'';
+    root.dataset.species=state.species||'all';root.dataset.speciesMode=(selectedGenes||species!=='all')&&!selTissue?'loci':'rna';
+    const tissueKey=selTissue?.t.key,hasColor=Boolean(selChr||selTissue);
+    const actions=byId('g26-map-actions'),back=byId('g26-back-topic');
+    const ordinaryGene=!featured&&(selGene||pinnedGene);
+    actions.hidden=!protein&&!ordinaryGene;
+    if(!actions.hidden){
+      byId('g26-gene-details').hidden=!selGene;
+      back.textContent=ordinaryGene?'Clear gene':'Back to '+(featured.topic?.label||featured.group.title);
+      back.href=ordinaryGene?url(selChr.id,tissueKey):url(listChr,tissueKey);
+    }
+    const clearChr=byId('g7-clearchr'),clearTissue=byId('g7-cleartissue');
+    clearChr.hidden=!selChr;clearChr.href=url(null,tissueKey);
+    clearTissue.hidden=!selTissue;
+    clearTissue.href=tissueFilterUrl(null);
+    const focus=selGene||protein||pinnedGene,found=focus?window.atlasFindGene(focus):null;
+    const gene=found&&(!selChr||selChr.id===found[0].id)?found[1]:null;
+    byId('g7-neutral-legend').hidden=hasColor||species!=='all';
+    const total=updateChromosomes();updateStatus(total);updateBody(gene,state.tissueExplorer,total);updateZoom();
+  });
+})();
+</script>

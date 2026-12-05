@@ -17,6 +17,39 @@ Visit `http://localhost:8000` or open `dist/index.html` directly in a browser. T
 
 To rebuild a custom application filename, run `python3 build.py records/GAD1.json Gene-Atlas-GAD1.html`. To check clinical records, the map, the selection model and pinned tissue counts, run `node --test tests/*.test.cjs` with Node.js 18 or later.
 
+## Explore
+
+- **Choose a chromosome.** Read its size, protein-coding count, total number of annotated gene locations, and a source-linked overview. The tissue map shows the fraction of measured genes on this chromosome that reach each tissue’s RNA cutoff.
+- **Choose a tissue.** Click an organ or its name. The outline marks your choice. A darker blue chromosome region has a higher share of measured genes reaching the RNA cutoff in that tissue. Hatching marks regions without measurements. The HPA choices are cerebral cortex, heart muscle, lung, liver, pancreas, kidney, stomach, small intestine, thyroid gland and adrenal gland. Open **Thyroid & adrenal glands** or click a gland on the diagram. The neck marker selects the separately measured cervical vagus nerve.
+- **Choose both.** The list below the maps contains only genes on the selected chromosome that reach the cutoff in the chosen tissue (1 HPA nTPM or 1 median nerve TPM). It opens with the highest readings first. Search and additional filters work within these matches. The enlarged chromosome marks each matching gene at its midpoint. Nearby genes can overlap on the map and have separate rows in the list.
+- **Start across the genome.** Clear the chromosome to see the selected tissue’s leading genes and chromosome comparisons. “Stands out here” compares all ten HPA tissues. A gene must reach four times the maximum of 1 nTPM and its nine other readings. The vagus nerve has a within-study RNA ranking. “Highest RNA” sorts by normalized RNA abundance in the chosen tissue.
+- **Open a gene.** The Overview names its protein or RNA and explains its role where evidence is available. For a protein, the amino-acid count belongs to the linked reference sequence. Other isoforms and mature proteins can differ.
+- **Choose Alleles & health.** Read the selected gene symbol, pick a site, then choose a DNA sequence at that position. The alternatives describe variants at one site. A gene can contain many such sites. A population frequency counts how often a version was observed in the study. A ClinVar entry describes how that particular change was classified for a specific condition. The separate ClinGen list evaluates gene-level associations and inheritance. The atlas links to additional variants for every gene.
+- **Explore featured proteins.** Choose **Protein Coding Genes**, a body process, then a signal or task. The chromosome map shows where those genes sit. A tissue lights up if any of them reaches that tissue’s RNA cutoff. Choose one protein to focus both maps and open its record. The **Featured genes** list keeps the other genes in the same topic available, within any chromosome or tissue filter you selected. In **Break down a meal**, all four comparison cards stay visible. Open any card to see where its enzyme is made, where it works, and the research behind the explanation.
+- **Broaden the view.** The first topic button includes every topic in the chosen group. For example, **Show all chemicals** includes the featured proteins for dopamine, GABA, serotonin and glutamate. **All protein-coding genes** includes 20,092 GENCODE v47 locations. The full-atlas search covers all gene types and accepts gene symbols, full gene names, identifiers and indexed protein names.
+- **Switch gene sets.** Select **Human-lineage changes** for one combined list. Each example is identified as a new gene or copy on our branch, or a change to a gene shared with other apes. Search, tissue measurements, chromosome maps, and region counts use both groups. Historical links to either list open the combined view.
+- **Find the data behind a result.** Open **Sources** and search for a gene, database, or study. Download the full list as Markdown.
+- **Explore Studies.** Swipe through the stories or use the previous and next buttons. Search by gene, exposure or tissue to narrow the carousel. Each card explains why its finding might matter. Open a story for its limits, measured results, papers and gene records. The GAD1 gene record also links to the original guide.
+
+The HPA tissue consensus combines reference RNA measurements for a tissue. A high reading or percentage cannot by itself establish how much a gene affects organ function. Tissue samples include multiple cell types. Genes without matched expression data are excluded from percentage denominators.
+
+## Project structure
+
+| Path | Purpose |
+| --- | --- |
+| `build.py` | Validates the input gene record and builds one complete offline HTML page. |
+| `src/atlas.html`, `src/atlas.css` | Page structure and shared styles. |
+| `src/explorer-map.html`, `src/tissue-picker.html` | Linked chromosome maps, anatomical diagram, and selection controls. |
+| `src/chromosome-panel.html` | Chromosome overview, gene search, regions, and explicit gene selection. |
+| `src/selection.js`, `src/explorer.js` | Shared URL selection, history, and synchronization of the two maps. |
+| `src/tissue-rankings.js`, `src/tissue-results.html` | Tissue-level comparisons and reference measurements. |
+| `src/gad1-guide.html`, `src/gad1-guide.js`, `src/species-links.js` | Curated GAD1 guide and linked species records. |
+| `src/studies.*`, `records/exercise-studies.json`, `assets/studies/`, `scripts/study_pages.py` | Study pages, sourced comparisons, original editorial illustrations, and image packaging for hosted and offline use. |
+| `records/` | Frozen catalog, chromosome overviews, curated tissue examples, GAD1 record, and source links. |
+| `src/gene-details.js`, `src/gene-data-loader.js` | Protein, RNA, allele and health views and per-chromosome data access. |
+| `scripts/gene_detail_data.py` | Packages the same records as compressed offline data or as local web assets. |
+| `tests/` | Regression tests for selection and scientific counts. |
+
 ## Data and attribution
 
 Tissue RNA data are adapted from the Human Protein Atlas v25.1. The atlas matches the source gene IDs to its reference catalog and applies the thresholds described below. [HPA data](https://v25.proteinatlas.org/about/download) · [Uhlén et al., *Tissue-based map of the human proteome*](https://doi.org/10.1126/science.1260419) · [Source credit and license](https://www.proteinatlas.org/about/licence)

@@ -1,0 +1,227 @@
+<style>
+#g6-body-results{--g6-ink:#193b35;--g6-muted:#4c625a;--g6-border:#ccdcd2;--g6-green:#176a59;--g6-rust:#9b492c;min-width:0;color:var(--g6-ink);background:#fffef9;border:1px solid var(--g6-border);border-radius:14px;padding:clamp(13px,2.0vw,24px);font-family:var(--sans,system-ui,sans-serif);container-type:inline-size}
+#g6-body-results *{box-sizing:border-box}
+#g6-body-results [hidden]{display:none!important}
+#g6-body-results .g6-header{display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap}
+#g6-body-results h3{font:normal clamp(27px,3.2vw,38px)/1.03 var(--serif,Georgia,serif);letter-spacing:-.045em;margin:0;color:var(--g6-ink)}
+#g6-body-results .g6-sample{color:#456c60;font-size:13px;line-height:1.2}
+#g6-body-results .g6-stats{font-size:13px;line-height:1.4;color:var(--g6-muted);margin:6px 0 0}
+#g6-featured-gene:empty{display:none}
+#g6-featured-gene{margin:9px 0 0;padding:7px 10px;background:#edf2e9;border-left:3px solid #7c9f83;border-radius:0 5px 5px 0;font-size:13px;color:#365749}
+#g6-featured-gene p{margin:0}
+#g6-body-results .g6-switch{display:flex;gap:4px;padding:3px;margin:12px 0 11px;background:#edf0e8;border-radius:8px;width:fit-content;max-width:100%}
+#g6-body-results button{touch-action:manipulation}
+#g6-body-results .g6-switch button{border:1px solid transparent;border-radius:6px;background:transparent;color:#3f5d4e;font-size:13px;font-weight:650;padding:5px 13px;min-height:32px}
+#g6-body-results .g6-switch button[aria-selected=true]{background:#245c4e;color:#fff;border-color:#245c4e}
+#g6-body-results .g6-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 10px}
+#g6-body-results .g6-controls.g6-single{grid-template-columns:minmax(160px,265px)}
+#g6-body-results .g6-lab{display:block;color:#3d584b;font-size:11.5px;line-height:1.3;font-weight:650}
+#g6-body-results select,#g6-body-results input[type=search]{display:block;min-width:0;width:100%;max-width:100%;margin-top:3px;padding:7px 8px;border:1px solid #adc4b5;border-radius:6px;background:#fffefb;color:#26483b;font:550 13px/1.2 var(--sans,system-ui);min-height:34px}
+#g6-body-results input[type=search]{font-weight:400}
+#g6-body-results select{appearance:none;padding-right:24px;background-color:#fffefb;background-image:linear-gradient(45deg,transparent 50%,#456b57 50%),linear-gradient(135deg,#456b57 50%,transparent 50%);background-position:calc(100% - 13px) 50%,calc(100% - 9px) 50%;background-size:4px 4px;background-repeat:no-repeat}
+@media(forced-colors:active){#g6-body-results select{appearance:auto;background-image:none}}
+#g6-body-results .g6-rule{font-size:12px;line-height:1.4;color:#4b6255;margin:7px 0 7px}
+#g6-body-results table{width:100%;border-collapse:collapse;font:13px/1.35 var(--sans,system-ui);font-variant-numeric:tabular-nums;table-layout:fixed}
+#g6-body-results th,#g6-body-results td{vertical-align:middle;border-bottom:1px solid #dce4da;text-align:left;overflow-wrap:anywhere}
+#g6-body-results thead th{font-size:10.7px;font-weight:650;line-height:1.2;color:#556a5c;border-top:1px solid #d6e1d6;padding:6px 3px}
+#g6-body-results tbody th{font-size:13px;font-weight:620;padding:5px 3px}
+#g6-body-results tbody td{font-size:13px;padding:5px 3px}
+#g6-body-results th.g6-value,#g6-body-results td.g6-value{text-align:right}
+#g6-body-results th.g6-id{width:52%}
+#g6-body-results th.g6-split-id{width:44%}
+#g6-body-results th.g6-chr-id{width:33%}
+#g6-body-results .g6-gene{color:#195f51;font-weight:700;text-decoration:underline;text-decoration-color:#a4beb0;text-underline-offset:2px}
+#g6-body-results .g6-genelabel{display:block;font-size:10.5px;line-height:1.25;font-weight:420;color:#627064;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:1px}
+#g6-body-results .g6-number{font-variant-numeric:tabular-nums}
+#g6-body-results .g6-meter{display:block;width:min(88px,100%);height:3px;border-radius:3px;background:#e8eee7;margin:3px 0 0 auto;overflow:hidden}
+#g6-body-results .g6-meter i{display:block;height:100%;border-radius:3px;background:#539984}
+#g6-body-results .g6-enrich .g6-meter i{background:#ac765b}
+#g6-body-results .g6-note{color:var(--g6-muted);font-size:12px;margin:7px 0}
+#g6-body-results .g6-pager{display:flex;align-items:center;gap:5px 8px;margin-top:7px;flex-wrap:wrap;font-size:11.5px;color:var(--g6-muted)}
+#g6-body-results .g6-pager [aria-live]{margin-right:auto}
+#g6-body-results .g6-pager button{background:#fffdf6;border:1px solid #bfd0c0;color:#345446;border-radius:5px;font:600 12px var(--sans,system-ui);padding:3px 7px;min-height:26px}
+#g6-body-results .g6-pager button:disabled{opacity:.42;cursor:default}
+#g6-body-results .g6-mt{border-radius:5px;background:#f3eee2;padding:6px 8px;margin:8px 0 0;font-size:12px;line-height:1.35;color:#554e3e}
+#g6-body-results .g6-mt a{color:#645136;font-weight:600}
+#g6-body-results .g6-method{font-size:12px;color:#4a6054;margin-top:10px}
+#g6-body-results .g6-method summary{color:#345d4d;cursor:pointer;width:fit-content;list-style:none;font-weight:640}
+#g6-body-results .g6-method summary::after{content:' +'}
+#g6-body-results .g6-method[open] summary::after{content:' −'}
+#g6-body-results .g6-method p{margin:5px 0;line-height:1.45}
+#g6-body-results :focus-visible{outline:2px solid #9b5628;outline-offset:2px}
+@container(max-width:340px){#g6-body-results .g6-controls{gap:5px}#g6-body-results .g6-lab{font-size:11px}#g6-body-results select,#g6-body-results input[type=search]{font-size:12px}#g6-body-results .g6-readme{font-size:11px}}
+</style>
+<section id="g6-body-results" aria-labelledby="g6-selected-organ">
+  <div class="g6-header"><h3 id="g6-selected-organ">Tissue results</h3><span class="g6-sample" id="g6-sample" hidden></span></div>
+  <p class="g6-stats" id="g6-stats" aria-live="polite"></p>
+  <div id="g6-featured-gene"></div>
+  <div id="g6-results-content" hidden>
+    <div class="g6-switch" role="tablist" aria-label="Explore the selected tissue">
+      <button id="g6-genes-tab" type="button" role="tab" aria-selected="true" aria-controls="g6-genes-panel">Genes</button>
+      <button id="g6-chr-tab" type="button" role="tab" aria-selected="false" aria-controls="g6-chr-panel" tabindex="-1">Chromosomes</button>
+    </div>
+    <div id="g6-genes-panel" role="tabpanel" aria-labelledby="g6-genes-tab">
+      <div class="g6-controls">
+        <label id="g6-sort-genes" class="g6-lab" for="g6-gene-order">Rank genes by<select id="g6-gene-order"><option value="specific">Stands out here</option><option value="high">Highest RNA</option></select></label>
+        <label class="g6-lab" for="g6-gene-search">Find a gene<input id="g6-gene-search" type="search" placeholder="Symbol, name or ID" autocomplete="off" spellcheck="false"></label>
+      </div>
+      <p class="g6-rule" id="g6-gene-rule"></p>
+      <table aria-label="Genes ranked in the selected tissue"><thead><tr><th scope="col" id="g6-gene-col" class="g6-id">Gene</th><th scope="col" id="g6-rna-col" class="g6-value">RNA (nTPM)</th><th scope="col" class="g6-value" id="g6-ratio-col" hidden>Fold difference</th></tr></thead><tbody id="g6-gene-rows"></tbody></table>
+      <p class="g6-note" id="g6-gene-empty" hidden></p>
+      <div class="g6-pager" id="g6-gene-pager"><span id="g6-gene-page" aria-live="polite"></span><button type="button" id="g6-gene-prev" aria-label="Previous page of genes">Previous</button><button type="button" id="g6-gene-next" aria-label="Next page of genes">Next</button></div>
+    </div>
+    <div id="g6-chr-panel" role="tabpanel" aria-labelledby="g6-chr-tab" hidden>
+      <div class="g6-controls g6-single"><label class="g6-lab" for="g6-chr-order">Rank chromosomes by<select id="g6-chr-order"><option value="count">Number of active genes</option><option value="share">Share of measured genes</option></select></label></div>
+      <p class="g6-rule" id="g6-chr-rule"></p>
+      <table aria-label="Nuclear chromosomes ranked in the selected tissue"><thead><tr><th class="g6-chr-id" scope="col">Chromosome</th><th scope="col" class="g6-value">Active genes</th><th scope="col" class="g6-value">Share of measured</th></tr></thead><tbody id="g6-chr-rows"></tbody></table>
+      <div class="g6-pager"><span id="g6-chr-page" aria-live="polite"></span><button type="button" id="g6-chr-prev" aria-label="Previous page of chromosomes">Previous</button><button type="button" id="g6-chr-next" aria-label="Next page of chromosomes">Next</button></div>
+      <p class="g6-mt" id="g6-mt" hidden></p>
+    </div>
+    <details class="g6-method"><summary>How to read these numbers</summary><p id="g6-method-rna"></p><p id="g6-method-rank"></p><p><a id="g6-method-source" target="_blank" rel="noopener"></a></p></details>
+  </div>
+</section>
+<script>
+(()=>{
+  'use strict';
+  const byId=id=>document.getElementById(id);
+  const root=byId('g6-body-results');
+  if(!root)return;
+  const numberFormat=new Intl.NumberFormat('en-US',{maximumFractionDigits:0});
+  const decimalFormat=new Intl.NumberFormat('en-US',{minimumFractionDigits:1,maximumFractionDigits:1});
+  const n=value=>numberFormat.format(value);
+  const decimal=value=>decimalFormat.format(value);
+  const percentage=value=>Number.isFinite(value)?decimal(100*value)+'%':'—';
+  const PAGE=5;
+  const tabs={genes:byId('g6-genes-tab'),chr:byId('g6-chr-tab')};
+  const panels={genes:byId('g6-genes-panel'),chr:byId('g6-chr-panel')};
+  let key='',species='all',group=null,topic=null,protein=null,featured=null,summary=null,tissue=null,mode='genes',genePage=0,chrPage=0,engine=null;
+  const search=byId('g6-gene-search'),geneSort=byId('g6-gene-order'),chrSort=byId('g6-chr-order');
+  const el=(tag,className,text)=>{const a=document.createElement(tag);if(className)a.className=className;if(text!==undefined)a.textContent=text;return a};
+  const link=(label,href,focus=protein)=>{const a=el('a','g6-gene',label);a.href=window.atlasSpecies.withFilter(href,species,group,topic,focus);return a};
+  const chrUrl=id=>'#chromosome/'+encodeURIComponent(id)+'/'+encodeURIComponent(key);
+  function metricCell(text,fraction,tooltip,extra){
+    const td=el('td','g6-value'+(extra?' '+extra:''));
+    td.append(el('span','g6-number',text));
+    if(tooltip)td.title=tooltip;
+    if(Number.isFinite(fraction)){
+      const meter=el('span','g6-meter'),fill=el('i');
+      meter.setAttribute('aria-hidden','true');fill.style.width=Math.max(0,Math.min(100,fraction*100)).toFixed(3)+'%';
+      meter.append(fill);td.append(meter);
+    }
+    return td;
+  }
+  function pager(prefix,page,length){
+    const start=page*PAGE,end=Math.min(start+PAGE,length);
+    byId('g6-'+prefix+'-page').textContent=length?n(start+1)+'–'+n(end)+' of '+n(length):'0 matches';
+    byId('g6-'+prefix+'-prev').disabled=page===0;
+    byId('g6-'+prefix+'-next').disabled=end>=length;
+  }
+  function renderGenes(){
+    const specific=summary.comparableTissues>0 && geneSort.value==='specific';
+    const ranked=specific?summary.distinctiveGenes:summary.genes;
+    const q=search.value.trim().toLowerCase();
+    const result=q?ranked.filter(g=>[g.symbol,g.name,g.id].some(v=>String(v||'').toLowerCase().includes(q))):ranked;
+    genePage=Math.min(genePage,Math.max(0,Math.ceil(result.length/PAGE)-1));
+    byId('g6-ratio-col').hidden=!specific;byId('g6-gene-col').className=specific?'g6-split-id':'g6-id';
+    byId('g6-gene-rule').textContent=specific?'Genes with at least 4× as much RNA here as in each of the '+summary.comparableTissues+' other HPA tissues shown.':
+      tissue.sourceGroup==='human-vagus'?'Genes with the highest median RNA in the study’s cervical vagus nerve samples.':
+      'Genes with the most RNA in this tissue, including genes that are also active elsewhere.';
+    const rows=byId('g6-gene-rows');rows.replaceChildren();
+    const max=specific?ranked[0]?.ratio:ranked[0]?.value;
+    for(const g of result.slice(genePage*PAGE,(genePage+1)*PAGE)){
+      const tr=document.createElement('tr'),heading=el('th');heading.scope='row';
+      const a=link(g.symbol||g.id,'#gene/'+encodeURIComponent(g.id)+'/'+encodeURIComponent(key),featured?g.id:protein);a.title=(g.name||g.symbol||g.id)+' · '+g.id;heading.append(a);
+      const sub=g.name&&g.name.toLowerCase()!==String(g.symbol).toLowerCase()?g.name:(g.chr==='MT'?'Mitochondrial DNA':'Chromosome '+g.chr);
+      const sublabel=el('span','g6-genelabel',sub);sublabel.title=sub;heading.append(sublabel);
+      tr.append(heading,metricCell(engine.formatValue(g.value,key),specific||!max?null:g.value/max));
+      if(specific)tr.append(metricCell(decimal(g.ratio)+'×',max?g.ratio/max:null,'Highest other-tissue reading '+decimal(g.otherMax)+' nTPM. Comparison floor 1 nTPM.','g6-enrich'));
+      rows.append(tr);
+    }
+    byId('g6-gene-empty').hidden=result.length>0;
+    byId('g6-gene-empty').textContent=q?'No matching gene in this ranking. Try a different search or ranking.':'No genes meet this ranking’s criteria.';
+    pager('gene',genePage,result.length);
+  }
+  function renderChromosomes(){
+    const byShare=chrSort.value==='share';
+    const score=c=>byShare?(Number.isFinite(c.share)?c.share:-1):c.active;
+    // Stable input order (1–22, X, Y) breaks ties without putting chromosome 10 before 2.
+    const ranked=summary.chromosomes.filter(c=>String(c.id).toUpperCase()!=='MT'&&(species==='all'||c.total>0)).slice().sort((a,b)=>score(b)-score(a));
+    chrPage=Math.min(chrPage,Math.max(0,Math.ceil(ranked.length/PAGE)-1));
+    byId('g6-chr-rule').textContent=byShare?'Share = active genes divided by genes with a tissue measurement on that chromosome.':'This counts genes reaching '+tissue.threshold+' '+tissue.unit+'. A chromosome with more genes can have a larger count.';
+    const rows=byId('g6-chr-rows');rows.replaceChildren();
+    const highest=ranked[0]?.active;
+    for(const c of ranked.slice(chrPage*PAGE,(chrPage+1)*PAGE)){
+      const tr=el('tr'),heading=el('th');heading.scope='row';
+      const a=link('Chr '+c.id,chrUrl(c.id));a.setAttribute('aria-label','Explore active genes on chromosome '+c.id+' in '+tissue.label);heading.append(a);
+      tr.append(heading,metricCell(n(c.active),!byShare&&highest?c.active/highest:null),metricCell(percentage(c.share),byShare?c.share:null,n(c.active)+' of '+n(c.measured)+' measured genes.'));
+      if(Number.isFinite(c.share)){const base=el('span','g6-genelabel',n(c.measured)+' measured');tr.lastElementChild.append(base);}
+      rows.append(tr);
+    }
+    pager('chr',chrPage,ranked.length);
+    const mt=summary.chromosomes.find(c=>String(c.id).toUpperCase()==='MT'),badge=byId('g6-mt');badge.hidden=!mt||(species!=='all'&&!mt.total);badge.replaceChildren();
+    if(!badge.hidden){
+      badge.append(link('Mitochondrial DNA',chrUrl(mt.id)),document.createTextNode(mt.measured?' · '+n(mt.active)+' of '+n(mt.measured)+' measured genes active ('+percentage(mt.share)+').':' · No matching tissue measurements.'));
+    }
+  }
+  function render(){
+    if(!summary)return;
+    if(mode==='genes')renderGenes();else renderChromosomes();
+  }
+  function activate(k){
+    mode=k;
+    for(const [tag,tab] of Object.entries(tabs)){
+      const selected=tag===k;tab.tabIndex=selected?0:-1;tab.setAttribute('aria-selected',String(selected));panels[tag].hidden=!selected;
+    }
+    render();
+  }
+  for(const [k,tab] of Object.entries(tabs)){
+    tab.addEventListener('click',()=>activate(k));
+    tab.addEventListener('keydown',ev=>{
+      let target;
+      if(ev.key==='ArrowLeft'||ev.key==='ArrowRight')target=k==='genes'?'chr':'genes';
+      else if(ev.key==='Home')target='genes';else if(ev.key==='End')target='chr';else return;
+      ev.preventDefault();tabs[target].focus();activate(target);
+    });
+  }
+  geneSort.addEventListener('change',()=>{genePage=0;render();});
+  chrSort.addEventListener('change',()=>{chrPage=0;render();});
+  search.addEventListener('input',()=>{genePage=0;render();});
+  for(const [prefix,op] of [['gene',()=>renderGenes()],['chr',()=>renderChromosomes()]]){
+    for(const [direction,step] of [['prev',-1],['next',1]]){
+      byId('g6-'+prefix+'-'+direction).addEventListener('click',()=>{if(!summary)return;if(prefix==='gene')genePage=Math.max(0,genePage+step);else chrPage=Math.max(0,chrPage+step);op();});
+    }
+  }
+  document.addEventListener('atlas-tissue-change',event=>{
+    const next=event.detail?.key;
+    engine=event.detail?.explorer||window.atlasTissueExplorer||engine;
+    if(!engine&&window.atlasGenomeData&&window.createTissueExplorer)engine=window.createTissueExplorer(window.atlasGenomeData);
+    if(!engine)return;
+    const nextTissue=engine.measure(next);if(!nextTissue.key)return;
+    group=event.detail.group||null;
+    topic=event.detail.topic||null;
+    const filter=event.detail.species||'all';
+    protein=event.detail.protein||null;
+    featured=window.atlasSpecies.proteinSelection(event.detail);
+    const incoming=engine.summary(next,filter,featured);if(!incoming)return;
+    if(summary!==incoming){genePage=0;chrPage=0;search.value='';}
+    if((species!==filter&&filter!=='all')||(featured&&summary!==incoming))geneSort.value='high';
+    key=next;species=filter;summary=incoming;tissue=nextTissue;
+    const {label,sample,threshold,unit}=tissue;
+    const nerve=tissue.sourceGroup==='human-vagus';
+    byId('g6-selected-organ').textContent=label;
+    byId('g6-sample').textContent=sample.charAt(0).toUpperCase()+sample.slice(1);byId('g6-sample').hidden=sample.toLowerCase()===label.toLowerCase();
+    byId('g6-rna-col').textContent=nerve?'Median RNA (TPM)':'RNA ('+unit+')';
+    byId('g6-sort-genes').hidden=!summary.comparableTissues;
+    const source=byId('g6-method-source');
+    source.href=nerve?tissue.sourceUrl:'https://v25.proteinatlas.org/humanproteome/tissue/method/transcriptomics';
+    source.textContent=nerve?'Study and data · NCBI GEO GSE233732':'Human Protein Atlas v25.1 methods';
+    byId('g6-method-rna').textContent=nerve?'The study measured RNA in whole vagus nerve samples taken from the neck after death. The atlas lists genes whose median RNA level across the '+(tissue.sampleCount?tissue.sampleCount+' ':'')+'control samples reaches '+threshold+' transcripts per million (TPM). Each sample contains a mix of cells.':
+      'Normalized transcripts per million (nTPM) measures relative RNA abundance in a tissue sample. A gene counts here when its RNA reaches '+threshold+' '+unit+'. Missing measurements stay outside the comparison.';
+    byId('g6-method-rank').textContent=nerve?'The other tissues use a separate Human Protein Atlas dataset and scale. Fold differences are available within that dataset.':
+      '“Stands out here” compares RNA across the '+(summary.comparableTissues+1)+' tissues from the same Human Protein Atlas dataset. The fold calculation uses a floor of 1 nTPM for the highest other tissue.';
+    const prefix=species==='all'?'':(featured?.label||window.atlasSpecies.label(species))+' · ';
+    byId('g6-stats').textContent=prefix+(summary.measured?n(summary.active)+' of '+n(summary.measured)+' measured genes reached '+threshold+' '+unit+(nerve?' (median in the study controls).':'.'):summary.total?'No tissue RNA measurements for the matching genes.':'No genes match this selection.');
+    byId('g6-results-content').hidden=false;render();
+  });
+})();
+</script>

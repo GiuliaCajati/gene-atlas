@@ -1,0 +1,187 @@
+
+:root{color-scheme:light;--ink:#173c35;--text:#344a43;--mute:#50645c;--pine:#155244;--line:#cbd4c8;--paper:#f8f7f2;--white:#fffefa;--sand:#eaece1;--active:#086755;--orange:#ac542e;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 var(--sans);-webkit-font-smoothing:antialiased}a{color:#145c4b;text-underline-offset:3px}button,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #ab531f;outline-offset:3px}button{touch-action:manipulation}[hidden]{display:none!important}.skip{position:absolute;left:10px;top:-90px;z-index:8;background:white;padding:8px}.skip:focus{top:5px}.shell{width:min(1100px,calc(100% - 84px));margin:0 auto}.bar{border-bottom:1px solid var(--line)}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}.brand{display:inline-flex;gap:9px;align-items:center;color:var(--ink);font:700 25px/1 var(--serif);letter-spacing:-1.3px;text-decoration:none}.brand svg{width:24px;height:28px}.top nav{display:flex;align-items:center;gap:29px}.top nav a{text-decoration:none;color:var(--text);font-size:13px;font-weight:600}.top nav a:hover,.subtle:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:4%;padding:36px 0 34px}.crumb,.eyebrow{font:650 10.5px/1.5 var(--sans);text-transform:uppercase;letter-spacing:1.65px;color:var(--mute)}.crumb{display:flex;align-items:center;gap:10px}.crumb a{color:inherit;text-decoration:none}.crumb a:hover{text-decoration:underline}.crumb .sep{height:1px;width:18px;background:#7d9588}h1,h2,h3,p,figure{margin:0}h1{font:normal clamp(64px,6.8vw,96px)/.99 var(--serif);letter-spacing:-.072em;margin:12px 0 8px}h2{font:normal clamp(31px,3.35vw,45px)/1.09 var(--serif);letter-spacing:-.045em}h3{font:normal 25px/1.1 var(--serif);letter-spacing:-.025em}.lede{font-size:clamp(19px,2.05vw,27px);line-height:1.22;letter-spacing:-.026em;font-weight:560}.plain{max-width:458px;font-size:16px;color:var(--text);margin-top:8px}.synapse-plate{background:#e6ece1;border:1px solid #cbd7c6;border-radius:14px;overflow:hidden}.synapse-plate>svg{width:100%;height:auto;display:block}.hero-more{max-width:460px;margin-top:13px}.hero-more>summary{font-weight:650;font-size:13px;color:var(--pine);list-style:none;width:fit-content}.hero-more>summary:after{content:' +';margin-left:4px}.hero-more[open]>summary:after{content:' −'}.hero-more p{margin-top:8px;font-size:14px;color:var(--text)}summary::-webkit-details-marker{display:none}
+.section{border-top:1px solid var(--line);padding:32px 0 34px}.heading{margin-bottom:17px}.heading p{font-size:15px;color:var(--text);margin-top:7px}.body-frame{border:1px solid var(--line);border-radius:15px;display:grid;grid-template-columns:1.13fr .87fr;overflow:hidden;background:var(--white)}.anatomy-plate{background:radial-gradient(ellipse at 50% 36%,#f6f7ee,#e7ecdf);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;min-width:0;padding:8px 12px 10px}.artwrap{width:100%;max-width:515px;line-height:0}.map-svg{display:block;width:100%;height:auto;max-height:416px}.map-svg [data-tissue]{cursor:pointer;outline:none}.map-svg g[data-tissue]:focus-visible .tissue-shape{stroke:#ad592b;stroke-width:2.7}.map-svg g[data-active="true"] .tissue-shape,.map-svg g[data-tissue]:hover .tissue-shape{stroke:#124c40;stroke-width:2}.map-svg .tissue-shape{fill:var(--organ-color,#b7cfc0)}.map-svg .label-btn{cursor:pointer}.map-svg .label-btn .label-bg{fill:#fbfcf6;fill-opacity:.95;stroke:#a9bdad;stroke-width:.9}.map-svg .label-btn text{font:600 13.5px var(--sans);fill:#294b40;pointer-events:none}.map-svg .label-btn .leader{stroke:#8b9f90;stroke-width:1.1;fill:none;pointer-events:none}.map-svg .label-btn .pin{fill:#496b5c}.map-svg .label-btn[data-active="true"] .label-bg,.map-svg .label-btn:hover .label-bg{fill:#195649;stroke:#195649}.map-svg .label-btn[data-active="true"] text,.map-svg .label-btn:hover text{fill:#fff}.map-svg .label-btn[data-active="true"] .leader{stroke:#195649;stroke-width:1.5}.map-svg .label-btn:focus-visible .label-bg{stroke:#ad592b;stroke-width:3}
+.scale{display:flex;justify-content:center;gap:10px 15px;font-size:11px;line-height:1.4;color:var(--text);align-items:center;flex-wrap:wrap}.scale strong{font-weight:650}.scale span{display:inline-flex;align-items:center;gap:4px}.sw{display:inline-block;width:10px;height:10px;border-radius:3px;border:1px solid #87998b}.detailbox{display:flex;flex-direction:column;justify-content:center;border-left:1px solid var(--line);padding:clamp(21px,3.4vw,47px);min-width:0}.detailbox>label{margin-bottom:6px}.selwrap{position:relative;max-width:100%;align-self:flex-start}.selwrap select{appearance:none;border:0;border-bottom:1px solid #9fb3a5;border-radius:0;padding:1px 27px 5px 0;background:transparent;font:normal clamp(29px,3vw,38px)/1.15 var(--serif);letter-spacing:-.04em;max-width:100%}.selwrap:after{content:"";position:absolute;right:6px;top:40%;width:7px;height:7px;border:solid var(--pine);border-width:0 1.8px 1.8px 0;transform:rotate(45deg);pointer-events:none}.selwrap option{font:16px var(--sans)}.measurement{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 6px;margin:20px 0 0}.measurement strong{font:normal clamp(39px,4.2vw,57px)/1 var(--serif);letter-spacing:-.062em;color:var(--pine);font-variant-numeric:lining-nums tabular-nums}.measurement small{font-size:13px;color:var(--mute);font-weight:600}.measured{font-size:12.5px;color:var(--mute);margin:4px 0 14px}.detailtext{line-height:1.49;color:var(--text);font-size:15px;max-width:36ch}.sourceline{display:flex;gap:6px 15px;flex-wrap:wrap;margin-top:15px;font-size:12px}.sourceline a{color:#325e4e}.body-notes,.more-list{margin-top:9px}.fold{border-bottom:1px solid var(--line)}.fold>summary{font-weight:600;font-size:14px;padding:13px 2px;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px}.fold>summary:after{content:'+';font-size:19px;line-height:1;font-weight:450;color:var(--pine)}.fold[open]>summary:after{content:'−'}.foldbody{max-width:800px;padding:0 2px 14px;font-size:14px;color:var(--text)}.foldbody p+p{margin-top:7px}.foldbody a{overflow-wrap:anywhere}.more-list{border-top:1px solid var(--line)}.more-list .fold>summary{padding:16px 2px;font-size:16px}.subtle{color:var(--pine);font-size:13px;font-weight:620;background:none;border:none;padding:0;text-decoration:underline;text-underline-offset:3px}.footer{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;padding:10px 0 32px;color:var(--mute);font-size:12px}.gene-pair{display:grid;grid-template-columns:90px 1fr;gap:8px 12px}.gene-pair dt{font-weight:700;color:var(--pine)}.gene-pair dd{margin:0}.src-grid{display:flex;flex-wrap:wrap;gap:10px 22px}.detailsection{padding-bottom:22px}.body-notes .fold{border:0}.body-notes summary{width:fit-content;gap:10px;font-size:12.5px;color:var(--mute);padding:5px 1px}.body-notes .foldbody{padding-top:6px}
+@media(max-width:790px){.shell{width:calc(100% - 48px)}.hero{gap:3%;padding:28px 0}.detailbox{padding:22px}.map-svg{max-height:365px}.body-frame{grid-template-columns:1.12fr .88fr}.scale{gap:6px 9px}}@media(max-width:620px){.shell{width:calc(100% - 32px)}.top{min-height:55px}.brand{font-size:21px;gap:6px}.brand svg{width:20px;height:24px}.top nav{gap:13px}.top nav a{font-size:12px}.hero{grid-template-columns:1fr;padding:24px 0;gap:17px}.hero h1{font-size:65px;margin-top:8px;margin-bottom:5px}.plain{font-size:15px}.hero-more{margin-top:9px}.synapse-plate{width:100%;max-width:500px;justify-self:center}.synapse-plate>svg{height:clamp(138px,37vw,185px)}.section{padding:23px 0 22px}.heading{margin-bottom:13px}.heading p{font-size:14px}.body-frame{grid-template-columns:1fr}.anatomy-plate{padding:3px 5px 10px}.map-svg{max-height:322px;min-height:274px}.detailbox{padding:14px 18px 18px;border-left:0;border-top:1px solid var(--line)}.measurement{margin:9px 0 0}.measurement strong{font-size:34px}.measured{margin:1px 0 7px}.detailtext{max-width:none}.selwrap select{font-size:27px}.scale{font-size:10.5px}.sourceline{margin-top:8px}.footer{padding-bottom:20px}.body-notes .foldbody{font-size:13px}}@media(max-width:365px){.shell{width:calc(100% - 24px)}.top nav{gap:9px}.top nav a{font-size:11px}.brand{font-size:19px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.bar nav,.skip,.footer button{display:none}.shell{width:100%}.section,.body-frame,.synapse-plate{break-inside:avoid}body{background:white}}
+
+.synapse-plate{background:#f4eff9;border-color:#d8ccea}.hero-more.timing{margin-top:12px}.hero-more.timing + .hero-more{margin-top:6px}.hero-more.timing p+p{margin-top:8px}
+.anatomy-plate{background:radial-gradient(ellipse at 50% 38%,#fcfcf5 10%,#e9f6f3 64%,#d7efeb)}.unit-key{border-top:1px solid #d5e2d9;margin-top:20px;padding-top:12px;max-width:43ch;font-size:13px;line-height:1.48;color:#39564c}.unit-key b{font-weight:650}
+@media(max-width:620px){.unit-key{margin-top:11px;padding-top:10px;max-width:none}.hero-more.timing{margin-top:10px}}
+
+
+.top{min-height:50px}.top .brand{font-size:23px}.top .crumb{font-size:10px;letter-spacing:1.35px}.top .crumb a:hover{text-decoration:underline}
+.gene-heading{display:flex;gap:clamp(16px,2.35vw,34px);align-items:center;padding:16px 0 18px}
+.gene-heading h1{font:normal clamp(48px,5.8vw,76px)/.96 var(--serif);color:var(--ink);letter-spacing:-.075em;margin:0}
+.gene-heading .lede{font:550 clamp(16px,1.65vw,22px)/1.3 var(--sans);letter-spacing:-.025em;margin:0;color:#355247;max-width:18em}
+.gene-views{position:sticky;top:0;z-index:4;background:var(--paper);padding:5px 0 7px;border-bottom:1px solid var(--line)}
+.gene-tabs{display:flex;align-items:center;flex-wrap:wrap;gap:3px}
+.gene-tabs a{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:6px clamp(9px,1.2vw,17px);border:1px solid transparent;border-radius:7px;font-weight:650;font-size:13px;line-height:1.2;white-space:nowrap;text-decoration:none;color:#425b50}
+.gene-tabs a:hover{background:#e8eee3}.gene-tabs a[aria-selected=true]{color:#fff;background:#1b5648;border-color:#1b5648}.gene-tabs svg{width:17px;height:17px;flex:none}.gene-tabs .tab-short{display:none}
+[data-gene-panel]{scroll-margin-top:60px}[data-gene-panel][role=tabpanel]{border-top:0}
+section[data-gene-panel].section{padding-top:clamp(17px,2vw,25px)}
+[data-gene-panel] .heading{margin-bottom:13px}[data-gene-panel] h2{font-size:clamp(29px,3vw,40px)}
+section#location.chr3{scroll-margin-top:60px}
+#overview .overview-inner{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,4vw,62px);align-items:center}
+#overview .plain{margin:8px 0 13px;max-width:49ch}
+#overview .synapse-plate{width:100%;max-width:550px;justify-self:end}
+#overview .synapse-plate>svg{display:block;width:100%;height:auto}
+@media(max-width:620px){
+  .top{min-height:45px}.top .brand{font-size:21px}.top .crumb{gap:6px;font-size:9px;letter-spacing:.6px}.top .crumb .sep{width:10px}
+  .gene-heading{padding:13px 0 10px;gap:16px}.gene-heading h1{font-size:47px}.gene-heading .lede{font-size:15px;max-width:16em}
+  .gene-views{padding:3px 0 5px}.gene-tabs{gap:1px}.gene-tabs a{padding:5px 7px;font-size:12px;min-height:39px;gap:0}.gene-tabs svg{display:none}
+  #overview .overview-inner{grid-template-columns:1fr;gap:15px}#overview .synapse-plate{max-width:480px;justify-self:start}#overview .synapse-plate>svg{max-height:210px}
+}
+@media(max-width:480px){.gene-tabs .tab-long{display:none}.gene-tabs .tab-short{display:inline}}
+@media(max-width:370px){
+  .gene-tabs a{font-size:11.4px;padding-left:4px;padding-right:4px}.gene-tabs{justify-content:space-between}
+  .gene-heading{gap:14px}.gene-heading .lede{font-size:14px}
+}
+@media print{.gene-views{display:none!important}section[data-gene-panel][hidden]{display:block!important}#overview .overview-inner{display:block}}
+
+
+.bar{position:sticky;top:0;z-index:7;background:var(--paper)}
+.top .ga-mode{display:flex;align-items:center;gap:4px;padding:3px;border:1px solid #cbd7cc;border-radius:9px;background:#edf1e9}
+.top .ga-mode a{display:inline-flex;align-items:center;padding:5px 13px;color:#395749;text-decoration:none;font:650 13px/1.5 var(--sans);border:1px solid transparent;border-radius:6px;white-space:nowrap}
+.top .ga-mode a:hover{color:#144c3e;text-decoration:underline}.top .ga-mode a[aria-current="page"]{background:#fffef9;border-color:#bacabb;color:#1e4c3f;box-shadow:0 1px 2px #193b2a12}
+.gene-views{top:50px}#genome,.gene-heading,[data-gene-panel],section#location.chr3{scroll-margin-top:110px}
+#gb-card{scroll-margin-top:76px}#g7-map{scroll-margin-top:55px}#genome-browser .gb-filter select{font-family:Arial,sans-serif}#genome-browser .g5-ortho-sm>summary{color:#24594c;display:block;list-style:none}#genome-browser .g5-ortho-sm>summary::after{content:" +"}#genome-browser .g5-ortho-sm[open]>summary::after{content:" −"}#genome{outline:0}#curated-gene .gene-heading h1{margin:0}#curated-gene .gene-heading{justify-content:flex-start}
+#ga-species{margin:17px 0 0;border-top:1px solid var(--line);padding:16px 0 2px}#ga-species h3{font-size:24px}
+#g5-ortholinks{display:flex;gap:5px 22px;flex-wrap:wrap;margin:8px 0}.ga-organism{font-size:14px;line-height:1.55;white-space:nowrap}
+.ga-organism b{font-weight:600}#ga-species p{font-size:14px;color:var(--text);margin-top:4px}.g5-familylinks{display:flex;align-items:center;gap:8px 15px;flex-wrap:wrap;font:600 13px var(--sans);margin:12px 0}
+.g5-ortho-sm{margin:8px 0 0;font-size:13px;color:#36554a}.g5-ortho-sm summary{cursor:pointer;font-weight:650}.g5-ortho-sm p{font-size:13px;margin:4px 0}.g5-ortho-sm a,.ga-organism a{display:inline-block;line-height:1.55;white-space:normal}
+@media(max-width:620px){.gene-views{top:45px}.top .ga-mode{gap:0;padding:2px}.top .ga-mode a{font-size:12px;padding:5px 8px}#genome,[data-gene-panel],section#location.chr3{scroll-margin-top:96px}#ga-species{margin-top:10px}}
+@media print{.bar{position:static}.ga-mode{display:none!important}}
+
+
+
+#atlas-page:focus{outline:none}
+#atlas-organ-results{margin:16px 0 0;scroll-margin-top:60px}
+#atlas-organ-results[hidden]{display:none!important}
+#atlas-organ-results #g6-body-results{max-width:none}
+#atlas-empty{margin:14px 0;color:var(--mute);font-size:15px}
+#atlas-page #g6-featured-gene:not(:empty){padding:9px 13px;border-left:3px solid #bc7652;background:#f5f1e7}
+#atlas-page #g6-featured-gene a:first-child{font-weight:700}
+#atlas-page #g6-featured-gene a:last-child{font-size:12px;margin-left:.45em}
+@media(max-width:420px){.top{gap:5px}.top .ga-mode a{font-size:12px;padding:5px 7px}.top .brand{font-size:18px;gap:4px}.top .brand svg{width:18px}}
+
+.g7-title{font:normal clamp(29px,3.2vw,43px)/1.1 var(--serif);letter-spacing:-.045em;margin:12px 0 12px}
+@media(max-width:600px){.g7-title{font-size:29px;margin:9px 0}}
+
+
+#species-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;padding:12px 16px;margin:8px 0 14px;background:#f0f3ec;border:1px solid #cfdace;border-radius:12px;color:#2f493d}
+#gene-scope{position:relative;display:inline-flex;flex-wrap:wrap;max-width:100%;box-sizing:border-box;gap:2px;padding:3px;margin:0;min-width:0;border:1px solid #adbeae;border-radius:24px;background:#fffef9}
+#gene-scope label{position:relative;cursor:pointer}
+#gene-scope input,.scope-accessible{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+#gene-scope label span{display:block;padding:6px 14px;border:1px solid transparent;border-radius:20px;font:650 14px/1.4 var(--sans);color:#365848;white-space:nowrap}
+#gene-scope input:checked+span{background:#265844;color:#fff;border-color:#265844}
+#gene-scope input:focus-visible+span{outline:3px solid #a6531e;outline-offset:2px}
+#species-hint{font-size:14px;line-height:1.4;margin:0;flex:1;min-width:17ch}
+#species-method,#species-all{font-size:13px}
+#species-method summary{cursor:pointer;color:#245d4a;text-decoration:underline;text-underline-offset:3px}
+#species-method[open]{flex-basis:100%}
+#species-method p{max-width:82ch;line-height:1.5;margin:8px 0}
+#species-all,#species-method a{color:#245d4a;text-underline-offset:3px}
+#species-all[hidden]{display:none}
+@media(max-width:700px){#gene-scope{border-radius:14px}#gene-scope label span{white-space:normal;border-radius:11px;padding:6px 10px}#species-tools{gap:6px 12px;padding:10px 12px}#species-hint{min-width:60%}}
+
+.ga-mode a[hidden]{display:none!important}
+
+#protein-tools{flex:1 1 100%;min-width:0;margin-top:3px}
+#protein-tools[hidden],#featured-shelf[hidden],#species-tools[hidden]{display:none}
+#protein-tools{border-top:1px solid #d1ddcf;padding-top:12px}
+.featured-selectors,.featured-map-choice{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap}
+.featured-map-choice{padding:8px 0 2px}
+.featured-controls{display:flex;min-width:0;max-width:100%;align-items:center;gap:5px 8px;flex-wrap:wrap}
+.featured-controls label{color:#344d40;font:650 14px/1.4 var(--sans)}
+.protein-notes{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 20px;margin-top:10px;border-top:1px solid #d8e1d5;padding-top:7px;color:#345446}
+.protein-notes details[open]{flex-basis:100%;min-width:0}
+.protein-notes summary{cursor:pointer;width:fit-content;max-width:100%;color:#315d4b;font:600 13px/1.5 var(--sans)}
+.protein-notes summary small{font:400 12px/1.5 var(--sans);color:#4a6254;margin-left:4px}
+#featured-title{display:inline;font:inherit}
+.featured-science p{max-width:78ch;margin:8px 0;font:400 14px/1.45 var(--sans)}
+.featured-science a{color:#275843}
+.featured-select{position:relative;display:inline-flex;max-width:100%}
+.featured-select select{box-sizing:border-box;max-width:100%;appearance:none;background:#f0f5ef;color:#244b3b;border:1px solid #a7baab;border-radius:7px;padding:6px 32px 6px 11px;font:600 15px/1.4 var(--sans);cursor:pointer}
+.featured-select:after{position:absolute;right:12px;top:35%;pointer-events:none}
+#featured-topics{display:flex;flex-wrap:wrap;gap:5px;margin:0}#featured-topics[hidden]{display:none}
+#featured-topics a{padding:5px 10px;border:1px solid #a8b8a7;border-radius:16px;color:#24513e;font:550 14px/1.4 var(--sans);text-decoration:none}
+#featured-topics a:hover,#featured-topics a:focus-visible{border-color:#345e46}
+#featured-topics a[aria-current="true"]{background:#275a47;color:white;border-color:#275a47}
+#featured-coverage-note{margin:0 0 4px;color:#40584a;font:400 14px/1.45 var(--sans)}
+#featured-example{max-width:72ch;margin:8px 0;color:#284b3d;font:550 16px/1.4 var(--sans)}
+.featured-coverage{margin:0;max-width:85ch;font:400 15px/1.45 var(--sans);color:#354b40}
+.featured-coverage>div{display:grid;grid-template-columns:8em minmax(0,1fr);gap:0 8px;padding:5px 0;border-top:1px solid #dae3d7}
+.featured-coverage dt{font-weight:650;color:#2f513e}
+.featured-coverage dd{margin:0}
+#featured-evidence{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 12px;margin:8px 0 0;color:#344d40;font:400 14px/1.5 var(--sans)}
+#featured-evidence[hidden]{display:none}
+#featured-evidence a{color:#245d4a;text-underline-offset:3px}
+
+.featured-actions{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;color:#344d40;font:400 13px/1.45 var(--sans)}
+.featured-actions button,.featured-actions a{border:0;padding:2px 0;background:none;color:#155244;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font:650 14px/1.4 var(--sans)}
+#featured-map-scope{font-weight:600;letter-spacing:.015em}
+.featured-actions button:focus-visible,.featured-actions a:focus-visible{outline:2px solid #8f572d;outline-offset:2px}
+#featured-list,.featured-coverage{margin-top:8px}
+#species-tools #protein-search{flex:1 1 19rem;margin:3px 0;max-width:32rem}
+@media(max-width:700px){#species-tools #protein-search{flex-basis:100%;max-width:none}}
+#featured-browse[hidden],#featured-back[hidden]{display:none}
+@media(max-width:520px){.featured-coverage>div{display:block}.featured-coverage dt{margin-bottom:1px}}
+#featured-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;list-style:none;margin:9px 0;padding:0}
+#featured-list li{display:flex;min-width:0}
+.featured-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:5px;width:100%;padding:10px 23px 10px 12px;background:#f5f7ef;color:#283d31;border:1px solid #d9e3d4;border-radius:7px;text-decoration:none}
+.featured-card::after{content:"";position:absolute;right:10px;top:14px;width:6px;height:6px;border:solid #52735e;border-width:1.5px 1.5px 0 0;transform:rotate(45deg)}
+.featured-card:hover,.featured-card:focus-visible,.featured-card[aria-current=true]{border-color:#48725c;background:#edf4e9}
+.featured-card strong{color:#1e4a37;font:650 15px/1.3 var(--sans);overflow-wrap:anywhere}
+.featured-card .featured-job{color:#864121;font:650 13px/1.35 var(--sans)}
+.featured-card .featured-gene{color:#4a6254;font:550 13px/1.3 var(--sans)}
+.featured-card .featured-role{font:400 14px/1.4 var(--sans)}
+.featured-card .featured-filter-note{color:#435f4e;font:500 12px/1.35 var(--sans)}
+#gb-featured-match{border-left:3px solid #5e8571;padding:6px 10px;font:500 14px/1.45 var(--sans);background:#edf4ed;color:#28503d}
+#gb-featured-match a{color:#245d4a;text-underline-offset:2px}
+@media(max-width:700px){#featured-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){#featured-list{grid-template-columns:1fr}.featured-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 8px}.featured-card .featured-gene{grid-column:2;grid-row:1;align-self:start}.featured-card .featured-job{grid-column:1;grid-row:1}.featured-card strong,.featured-card .featured-role,.featured-card .featured-filter-note{grid-column:1/-1}}
+#featured-meal-panel[hidden],.meal-details[hidden]{display:none}
+#featured-meal-panel #featured-list{grid-template-columns:1fr;gap:5px}
+#featured-meal-panel li{display:block;overflow:hidden;border:1px solid #d2dece;border-radius:7px;background:#fafbf6}
+#featured-meal-panel li:focus-within{outline:2px solid #47765a;outline-offset:1px}
+#featured-meal-panel .featured-card{box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) auto;align-items:center;gap:4px 14px;width:100%;padding:9px 28px 9px 12px;border:0;border-radius:0}
+#featured-meal-panel .featured-card{scroll-margin-top:65px}
+#featured-meal-panel .featured-card::after{top:15px;right:12px;transform:rotate(135deg)}
+#featured-meal-panel .featured-card[aria-expanded=true]::after{top:18px;transform:rotate(-45deg)}
+#featured-meal-panel .featured-job,#featured-meal-panel .featured-gene,#featured-meal-panel .featured-card strong{grid-column:auto;grid-row:auto}
+#featured-meal-panel .featured-filter-note{grid-column:1/-1}
+.meal-details{display:grid;gap:8px;padding:12px;border-top:1px solid #d2dece;color:#354b40;font:400 14px/1.45 var(--sans)}
+.meal-details p,.meal-details dl,.meal-details dd{margin:0}
+.meal-details dl{display:grid;grid-template-columns:5.25em 1fr;gap:3px 8px}
+.meal-details dt{color:#294d38;font-weight:650}
+.meal-details a{color:#245d4a;text-underline-offset:2px}
+.meal-details>a{justify-self:start;font-weight:600}
+.meal-sources{font-size:13px}
+@media(max-width:650px){
+  #featured-meal-panel .featured-card{grid-template-columns:minmax(0,1fr) auto;gap:2px 6px}
+  #featured-meal-panel .featured-job{grid-row:1;grid-column:1}
+  #featured-meal-panel .featured-gene{grid-row:1;grid-column:2}
+  #featured-meal-panel .featured-card strong{grid-row:2;grid-column:1/-1}
+}
+@media(forced-colors:active){.featured-select select{appearance:auto}.featured-select:after{display:none}}
+
+/* Both views share the selection above. Keep the body first
+   on small screens as well as when the maps fit beside one another. */
+#atlas-page #g7-map .g7-pair{grid-template-columns:minmax(295px,1fr) minmax(0,1.4fr)}
+#atlas-page #g7-map .g7-body{border:0;border-right:1px solid var(--g7-line)}
+@media(max-width:720px){
+  #atlas-page #g7-map .g7-pair{grid-template-columns:1fr}
+  #atlas-page #g7-map .g7-body{border:0;border-bottom:1px solid var(--g7-line)}
+  .featured-selectors,.featured-map-choice{gap:7px 12px}
+  .protein-notes{gap:3px 16px}
+}
+@media(max-width:480px){
+  .featured-map-choice .featured-controls{display:grid;grid-template-columns:1fr;gap:3px;width:100%}
+  .featured-select,.featured-select select{min-width:0;max-width:100%}
+  #featured-protein{width:100%;text-overflow:ellipsis}
+  .featured-actions{gap:4px 9px}
+}
+
+#gb-view-maps{display:inline-block;margin:3px 0 7px;padding:3px 0;border:0;background:none;color:var(--pine);text-decoration:underline;text-underline-offset:3px;font:650 13px/1.4 var(--sans)}

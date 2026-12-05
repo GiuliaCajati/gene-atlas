@@ -1,0 +1,673 @@
+<div id="genome" tabindex="-1"><noscript>__GENOME_FALLBACK__</noscript><style>#genome-browser{--gb-ink:#203a36;--gb-mute:#4f655e;--gb-rule:#cedbd3;--gb-lilac:#715e9c;--gb-teal:#198372;color:var(--gb-ink);margin:0 0 20px;scroll-margin:56px}
+#genome-browser h1,#genome-browser h2,#genome-browser h3,#genome-browser h4{margin:0}
+#genome-browser .gb-intro{display:grid;grid-template-columns:1.15fr 1fr;gap:12px 25px;align-items:center;margin:13px 0 10px}
+#genome-browser .gb-title-line{display:flex;flex-wrap:wrap;gap:5px 10px;align-items:baseline}
+#genome-browser .gb-title-line h2,#genome-browser .gb-card h3{font:normal clamp(23px,2.6vw,34px)/1.12 var(--serif,Georgia,serif);letter-spacing:-.045em}
+#genome-browser .gb-total{white-space:nowrap;font-size:13px;font-weight:650;color:#405c52}
+#genome-browser .gb-example{font-size:13px;color:var(--gb-mute);margin:4px 0 0}
+#genome-browser .gb-types{display:flex;align-items:stretch;min-height:8px;width:100%;border-radius:5px;overflow:hidden;background:#e2e8df}
+#genome-browser .gb-type-key{margin:5px 0 0;display:flex;gap:1px 10px;flex-wrap:wrap}
+#genome-browser .gb-type-key span{display:inline-flex;align-items:center;gap:3px;font-size:10.75px;line-height:1.45;color:#394c46}
+#genome-browser .gb-type-key i{width:7px;height:7px;border-radius:2px;display:inline-block}
+#genome-browser .gb-candidates:not([hidden]){display:grid;align-items:start}
+#genome-browser .gb-candidate-group h3{display:flex;align-items:baseline;gap:8px;margin:0;padding:12px 16px;font:650 17px/1.3 var(--sans,system-ui);color:#284b3d;background:#eaf1e9}
+#genome-browser .gb-candidate-group[data-group=shared] h3{background:#efebf5;color:#564068}
+#genome-browser .gb-candidate-group h3 small{white-space:nowrap;font-size:12px;font-weight:500}
+#genome-browser .gb-candidate-group ul{list-style:none;margin:0;padding:0}
+#genome-browser .gb-row-category{display:block;font-size:12px;color:#516858;margin-top:3px}
+#genome-browser #genome-species-slot .gb-evidence-kind{font-size:13px;color:#503965;font-weight:650;margin:0 0 8px}
+@media(min-width:880px){#genome-browser .gb-candidates:not([hidden]){grid-template-columns:repeat(2,minmax(0,1fr))}#genome-browser .gb-candidate-group+.gb-candidate-group{border-left:1px solid var(--gb-rule)}}
+#genome-browser .gb-candidate{padding:0 16px}
+#genome-browser .gb-candidate+.gb-candidate{border-top:1px solid var(--gb-rule)}
+#genome-browser .gb-candidate-link{display:grid;grid-template-columns:minmax(0,1fr) max-content;align-items:center;gap:2px 14px;padding:11px 0;color:#245e49;text-decoration:none}
+#genome-browser .gb-candidate-link strong{font-size:16px;line-height:1.3}
+#genome-browser .gb-candidate-link:hover strong,#genome-browser .gb-candidate-link:focus-visible strong{text-decoration:underline;text-underline-offset:3px}
+#genome-browser .gb-candidate-type{margin-left:8px;color:#5c6e63;font-size:12px;font-weight:500}
+#genome-browser .gb-candidate-caption{grid-column:1;font-size:13px;line-height:1.4;color:#465b51}
+#genome-browser .gb-candidate-place{grid-column:2;grid-row:1 / span 2;color:#53685e;font-size:12px}
+#genome-browser .gb-candidate-loci{font-size:12px;margin:-3px 0 10px;color:#325d4d}
+#genome-browser .gb-candidate-loci summary{width:fit-content;cursor:pointer}
+#genome-browser .gb-candidate-loci div{display:flex;flex-wrap:wrap;gap:5px 14px;padding:6px 0 2px}
+#genome-browser .gb-candidate-loci a{color:#285f4f;text-underline-offset:2px}
+#genome-browser .gb-work{border:1px solid var(--gb-rule);border-radius:12px;overflow:hidden;background:#fffef9}
+#genome-browser .gb-toolbar{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:7px 12px;background:#eef4ed;padding:12px 16px 8px}
+#genome-browser label,#genome-browser .gb-fieldhead{display:block;font-size:11px;font-weight:660;color:#42594f;margin-bottom:4px}
+#genome-browser input{max-width:100%;min-width:0;font:500 14px/1.2 var(--sans,system-ui);color:#243e36;background:#fffefb;border:1px solid #b2c5b8;border-radius:6px;padding:7px 9px;min-height:34px}
+#genome-browser .gb-roles{align-self:flex-end;max-width:100%;font-size:12px}
+#genome-browser .gb-roles>summary,#genome-browser .gb-src>summary,#genome-browser .gb-tissue-values>summary{cursor:pointer;list-style:none;color:#24594c;font-weight:600}
+#genome-browser .gb-roles>summary::after,#genome-browser .gb-src>summary::after,#genome-browser .gb-tissue-values>summary::after{content:' +';margin-left:3px}
+#genome-browser details[open]>summary::after{content:' −'}
+#genome-browser .gb-roles[open]{flex-basis:100%}
+#genome-browser .gb-rolelist{display:flex;align-items:stretch;flex-wrap:wrap;gap:5px;margin:6px 0}
+#genome-browser .gb-rolelist button{background:#fffefb;color:#34594f;border:1px solid #adc4b5;border-radius:6px;padding:4px 8px;font-size:12px}
+#genome-browser .gb-rolelist button[aria-pressed=true]{background:#266854;border-color:#266854;color:white}
+#genome-browser .gb-rolenote,#genome-browser .gb-notes{margin:4px 0;color:#4c655b;font-size:12px}
+#genome-browser .gb-graph{padding:0 16px 9px;background:#eef4ed;border-bottom:1px solid var(--gb-rule)}
+#genome-browser .gb-chart-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 4px;padding-top:4px}
+#genome-browser .gb-chart-title strong{font-size:12px}
+#genome-browser .gb-chart-title span{color:#4f665c;font-size:11px}
+#genome-browser .gb-bins{height:23px;display:grid;gap:1px;align-items:end;border-bottom:1px solid #abbbb0}
+#genome-browser .gb-bin{min-width:0;width:100%;height:100%;border:0;border-radius:0;background:transparent;padding:0;display:flex;align-items:flex-end;position:relative}
+#genome-browser .gb-bin i{display:block;width:100%;min-width:0;background:var(--gb-lilac);opacity:.85;border-radius:2px 2px 0 0;pointer-events:none}
+#genome-browser .gb-bins[data-filtered=true] .gb-bin i{background:var(--gb-teal)}
+#genome-browser .gb-bin:hover,#genome-browser .gb-bin[aria-pressed=true],#genome-browser .gb-bin:focus-visible{outline:2px solid #ba6639;outline-offset:-2px}
+#genome-browser .gb-trackwrap{position:relative;margin:4px 0 0;padding:0}
+#genome-browser .gb-axis{height:8px;display:block;border:1px solid #968a9c;border-radius:5px;background:#dfd6ea}
+#genome-browser .gb-marker{position:absolute;height:14px;width:3px;transform:translateX(-50%);background:#b14a24;outline:1px solid #fff4df;top:-3px;pointer-events:none}
+#genome-browser .gb-chrange{display:flex;justify-content:space-between;gap:8px;color:#51655b;margin:3px 0 0;font:500 10px/1.3 var(--sans,system-ui)}
+#genome-browser .gb-binreset{font:600 11px var(--sans,system-ui);color:#7a4020;background:#fcf0dc;border:1px solid #c88b60;border-radius:4px;padding:3px 6px}
+#genome-browser .gb-bottom{display:grid;grid-template-columns:1fr 1fr;min-width:0}
+#genome-browser .gb-find{padding:10px 16px 12px;min-width:0}
+#genome-browser .gb-searchline{display:flex;gap:8px;align-items:center}
+#genome-browser .gb-searchline input{width:100%}
+#genome-browser .gb-pageline{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:3px 8px;margin:7px 0}
+#genome-browser .gb-pageline span{color:#4e665b;font-size:12px}
+#genome-browser .gb-step{display:flex;gap:4px}
+#genome-browser .gb-step button{border:1px solid #c4cfc4;background:#fffefa;color:#355348;border-radius:4px;min-width:28px;min-height:24px;font-size:13px;line-height:1}
+#genome-browser button:disabled{cursor:default;opacity:.4}
+#genome-browser .gb-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+#genome-browser .gb-list a{font:600 12px/1.2 var(--sans,system-ui);text-align:left;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:6px 8px;min-height:29px;border-radius:4px;border:1px solid #d5dfd5;color:#334d44;background:#fafbf5}
+#genome-browser .gb-list a small{color:#526657;font-size:10px;font-weight:450;margin-left:.5em}
+#genome-browser .gb-list a[aria-current=true]{background:#e2f0e7;color:#175d48;border-color:#6b9b82}
+#genome-browser .gb-empty{font-size:13px;color:#56675c;margin:6px 0}
+#genome-browser .gb-card{padding:13px 16px 12px;border-left:1px solid var(--gb-rule);background:#faf8ee;min-width:0;align-content:start;overflow-wrap:anywhere}
+#genome-browser .gb-card h3{color:#423754;font-size:25px}
+#genome-browser .gb-card p{margin:4px 0;color:#4e5b4d;font-size:12.5px}
+#genome-browser .gb-card .gb-name{font-size:13.5px;color:#34483b}
+#genome-browser .gb-card .gb-cardrole{line-height:1.45}
+#genome-browser #genome-species-slot:not(:empty){margin:12px 0;padding:10px 12px;border-left:3px solid #7d5097;background:#f4f0f7}
+#genome-browser #genome-species-slot h4{margin:0;color:#49335c;font:650 14px/1.35 var(--sans,system-ui)}
+#genome-browser #genome-species-slot p{margin:4px 0;font-size:14px;line-height:1.45}
+#genome-browser #genome-species-slot p+h4{margin-top:12px}
+#genome-browser #genome-species-slot details{font-size:14px}
+#genome-browser #genome-species-slot details summary{cursor:pointer;color:#3c5446}
+#genome-browser #genome-species-slot details p{font-size:13px}
+#genome-browser #genome-species-slot details:not(:first-child){margin-top:10px}
+#genome-browser #genome-species-slot .gb-evidence-links{font-size:13px;color:#4c3860}
+#genome-browser .gb-links{display:flex;gap:5px 14px;flex-wrap:wrap;margin-top:7px;font-size:12px}
+#genome-browser .gb-links a{color:#2d6351;font-weight:650}
+#genome-browser .gb-tissue-values{margin-top:6px;font-size:12px}
+#genome-browser .gb-tissue-values dl{display:grid;grid-template-columns:fit-content(50%) minmax(0,1fr);gap:2px 12px;margin:7px 0;color:#4a6051}
+#genome-browser .gb-tissue-values dd{font-variant-numeric:tabular-nums;margin:0}
+#genome-browser .gb-tissue-context{margin:9px 0;padding:9px 12px;border-left:3px solid #588b79;background:#eff5ee}
+#genome-browser .gb-tissue-context p{font-size:.9rem;line-height:1.45}
+#genome-browser .gb-tissue-context a,#genome-browser .gb-tissue-values a{color:#275c4b;text-underline-offset:2px}
+#genome-browser .gb-tissue-context h4{margin:0 0 3px;color:#315946;font:650 .92rem/1.4 var(--sans,system-ui)}
+#genome-browser .gb-src{margin-top:7px;font-size:12px;color:#4c6157}
+#genome-browser .gb-src p{margin:5px 0;max-width:90ch}
+#genome-browser [hidden]{display:none!important}
+
+#genome[hidden]{display:none!important}
+#genome-browser{margin-top:18px}
+#genome-browser .gb-intro{margin:0 0 17px;align-items:start}
+#genome-browser .gb-overview{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px 28px;padding:16px 0 0;align-items:start}
+#genome-browser .gb-introcopy{margin:.45em 0;max-width:66ch;color:#344b42;font-size:14px;line-height:1.5}
+#genome-browser .gb-intro{display:block}
+#genome-browser .gb-title-line h2{font:normal clamp(24px,2.8vw,37px)/1.1 var(--serif,Georgia,serif);letter-spacing:-.04em}
+#genome-browser .gb-introcopy a{color:#21664f;text-underline-offset:2px;font-weight:560}
+#genome-browser .gb-chromstats{display:flex;gap:8px 22px;flex-wrap:wrap;margin:0 0 10px}
+#genome-browser .gb-chromstats div{display:flex;flex-direction:column-reverse;gap:2px}
+#genome-browser .gb-chromstats dt{font-size:11.5px;color:#526258}
+#genome-browser .gb-chromstats dd{margin:0;font-size:19px;font-weight:650;line-height:1;font-variant-numeric:tabular-nums}
+#genome-browser .gb-countnote{font-size:11.5px;line-height:1.4;color:#51655b;margin:4px 0 0}
+#genome-browser .gb-cites{margin:4px 0 0}#genome-browser .gb-cites p{margin:4px 0}
+#genome-browser .gb-src a,#genome-browser .gb-jump{color:#285f4f}
+#genome-browser .gb-jump{text-underline-offset:2px}
+#genome-browser .gb-list a{display:block;text-decoration:none}
+#genome-browser .gb-list a:hover,#genome-browser .gb-list a:focus-visible{border-color:#617d6b;background:#edf3ec}
+#genome-browser .gb-card.gb-unselected{display:grid;align-content:center}
+#genome-browser .gb-card.gb-unselected h3{font-size:19px}
+#genome-browser .gb-card p:empty,#genome-browser .gb-links:empty{display:none}
+#genome-browser .gb-bins{height:39px}
+@media(max-width:720px){#genome-browser .gb-overview{grid-template-columns:1fr;gap:10px}#genome-browser .gb-toolbar,#genome-browser .gb-find,#genome-browser .gb-card,#genome-browser .gb-graph{padding-left:12px;padding-right:12px}}
+@media(max-width:560px){#genome-browser .gb-bottom{grid-template-columns:1fr}#genome-browser .gb-card{border:0;border-top:1px solid var(--gb-rule)}#genome-browser .gb-type-key span{font-size:10.5px}#genome-browser .gb-chart-title{gap:4px}#genome-browser .gb-chromstats{gap:8px 16px}}
+
+#genome-browser .gb-chromosome-reference>summary{display:none}
+#genome-browser[data-combined=true] .gb-chromosome-reference{margin-top:12px}
+#genome-browser[data-combined=true] .gb-chromosome-reference>summary{display:list-item;cursor:pointer;color:#285f4f;font-size:13px;font-weight:600}
+#genome-browser[data-combined=true] .gb-chromosome-reference[open] .gb-intro{margin:10px 0}
+#genome-browser .gb-combined-heading{margin:0 0 10px}
+#genome-browser .gb-combined-heading h2{font:normal clamp(24px,2.8vw,36px)/1.12 var(--serif,Georgia,serif);letter-spacing:-.04em}
+#genome-browser .gb-combined-heading p{margin:5px 0 0;color:var(--gb-mute);font-size:13px}
+#genome-browser #gb-refine>summary{display:none}
+#genome-browser[data-combined=true] #gb-refine{border-top:1px solid var(--gb-rule)}
+#genome-browser[data-combined=true] #gb-refine>summary{display:list-item;cursor:pointer;padding:10px 16px;font-size:12px;font-weight:650;color:#275c4b}
+#genome-browser[data-combined=true] .gb-graph{border-bottom:0}
+#genome-browser[data-has-gene=false] .gb-bottom{grid-template-columns:1fr}
+#genome-browser[data-combined=true] .gb-find{padding:12px 16px 14px}
+#genome-browser[data-combined=true] .gb-pageline span{font-size:13px;font-weight:650;color:#2a5545}
+#genome-browser[data-combined=true] .gb-list{display:grid;grid-template-columns:1fr;gap:0}
+#genome-browser[data-combined=true] .gb-list a{display:grid;grid-template-columns:minmax(5em,.42fr) minmax(0,1fr) max-content;align-items:center;gap:8px 14px;padding:8px;border-radius:0;border-width:0 0 1px;background:transparent;font-size:13px;line-height:1.3}
+#genome-browser[data-combined=true] .gb-list a:first-child{border-top-width:1px}
+#genome-browser[data-combined=true] .gb-list a:hover,#genome-browser[data-combined=true] .gb-list a:focus-visible,#genome-browser[data-combined=true] .gb-list a[aria-current=true]{background:#e8f2ea}
+#genome-browser .gb-gene-symbol,#genome-browser .gb-gene-name{min-width:0;overflow:hidden;text-overflow:ellipsis}
+#genome-browser .gb-gene-symbol{color:#225f48}
+#genome-browser .gb-gene-name{font-weight:450;color:#4f6257}
+#genome-browser .gb-gene-value{font-size:12px;color:#265c49;font-variant-numeric:tabular-nums;text-align:right}
+@media(max-width:600px){#genome-browser[data-combined=true] .gb-list a{grid-template-columns:minmax(0,1fr) max-content;gap:1px 8px}#genome-browser .gb-gene-name{grid-column:1;grid-row:2;font-size:11.5px}#genome-browser .gb-gene-value{grid-column:2;grid-row:1 / span 2}}
+</style>
+<style>__GENE_DETAIL_CSS__</style>
+<section id="genome-browser" aria-labelledby="gb-chr-name">
+<details id="gb-chromosome-reference" class="gb-chromosome-reference" open>
+<summary id="gb-reference-title">About this chromosome</summary>
+<div class="gb-intro" id="gb-intro">
+  <div class="gb-title-line"><h2 id="gb-chr-name"></h2></div>
+  <div class="gb-overview">
+    <div><p class="gb-introcopy" id="gb-overview-text"></p>
+      <details class="gb-cites gb-src" id="gb-cites"><summary>Sources for this overview</summary><p id="gb-overview-sources"></p></details>
+    </div>
+    <div><dl class="gb-chromstats"><div><dt>All gene locations</dt><dd id="gb-total"></dd></div><div><dt>Protein-coding genes</dt><dd id="gb-coding"></dd></div><div><dt>DNA length</dt><dd id="gb-length"></dd></div><div><dt id="gb-rank-label">Size rank</dt><dd id="gb-rank"></dd></div></dl>
+      <div class="gb-types" id="gb-types" aria-hidden="true"></div><div class="gb-type-key" id="gb-type-key" aria-label="Gene type counts"></div><p class="gb-countnote">The total includes RNA genes, pseudogenes and other annotated locations.</p>
+    </div>
+  </div>
+</div>
+</details>
+<div class="gb-combined-heading" id="gb-combined-heading" hidden>
+  <h2 id="gb-combined-title"></h2>
+  <p id="gb-combined-note"></p>
+</div>
+<div class="gb-work"><details id="gb-refine" open><summary id="gb-refine-title">Filter by chromosome region or protein job</summary><div class="gb-toolbar">
+<details class="gb-roles"><summary id="gb-role-title">Explore protein jobs</summary><div class="gb-rolelist" id="gb-roles"></div><p class="gb-rolenote" id="gb-role-info"></p></details></div>
+<div class="gb-graph" id="gb-graph"><div class="gb-chart-title"><strong id="gb-chart-title"></strong><span id="gb-chart-note"></span><button class="gb-binreset" id="gb-binreset" type="button" hidden>Clear region ×</button></div>
+<div class="gb-bins" id="gb-bins" role="group" aria-label="Gene counts by chromosome region. Use arrow keys to move between regions."></div>
+<div class="gb-trackwrap"><i class="gb-axis" id="gb-axis"></i><i class="gb-marker" id="gb-marker" hidden></i></div><div class="gb-chrange"><span id="gb-axis-start"></span><span id="gb-axis-end"></span></div></div>
+</details><div class="gb-candidates" id="gb-candidates" hidden></div><div class="gb-bottom" id="gb-bottom"><div class="gb-find"><label for="gb-query" id="gb-qlabel">Find a gene</label><div class="gb-searchline"><input id="gb-query" type="search" autocomplete="off" spellcheck="false" placeholder="Search by symbol, name or ID"></div><div class="gb-pageline"><span id="gb-matches" aria-live="polite"></span><div class="gb-step"><button id="gb-prev" type="button" aria-label="Previous genes">‹</button><button id="gb-next" type="button" aria-label="Next genes">›</button></div></div><div id="gb-results" class="gb-list" role="group" aria-label="Matching genes"></div><p id="gb-empty" class="gb-empty" hidden></p></div>
+<div class="gb-card" id="gb-card" aria-label="Selected gene" hidden><h3 id="gb-symbol"></h3><p class="gb-name" id="gb-gname"></p><p id="gb-address"></p><button type="button" id="gb-view-maps" aria-controls="g7-map">View on both maps</button><p id="gb-featured-match" hidden></p><div id="gd-details">
+  <div class="gd-tabs" role="tablist" aria-label="Gene details">
+    <button type="button" role="tab" id="gd-tab-overview" aria-selected="true" aria-controls="gd-overview">Overview</button>
+    <button type="button" role="tab" id="gd-tab-alleles" aria-selected="false" tabindex="-1" aria-controls="gd-alleles">Alleles &amp; health</button>
+  </div>
+  <div class="gd-panel" id="gd-overview" role="tabpanel" tabindex="0" aria-labelledby="gd-tab-overview"></div>
+  <div class="gd-panel" id="gd-alleles" role="tabpanel" tabindex="0" aria-labelledby="gd-tab-alleles" hidden></div>
+</div>
+<aside id="gb-tissue-context" class="gb-tissue-context" hidden>
+  <h4>Heart and developing brain</h4>
+  <p>Heart muscle measured 0.1 nTPM, below the atlas cutoff of 1. This reading alone cannot establish a heart function. Researchers found ARHGAP11B RNA in cells that produce neurons in the developing human cortex.</p>
+  <p><a href="https://v25.proteinatlas.org/ENSG00000285077-ARHGAP11B/tissue/heart+muscle" target="_blank" rel="noopener">Heart RNA measurement</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25721503/" target="_blank" rel="noopener">Developing cortex study</a></p>
+</aside>
+<div id="genome-species-slot"></div><p class="gb-cardrole" id="gb-job"></p><details class="gb-tissue-values" id="gb-rna"><summary id="gb-rna-title">Tissue RNA measurements</summary><dl id="gb-readings"></dl><p>The Human Protein Atlas tissues use nTPM. Cervical vagus nerve values are median TPM from a separate study. Each filter uses a cutoff of 1 on its own scale. The samples mix cell types. A low reading can miss RNA in rare cells or at another stage of life. Showing what a gene does in an organ takes separate evidence.</p><p><a id="gb-hpa-source" href="https://v25.proteinatlas.org/humanproteome/tissue/data" target="_blank" rel="noopener">Human Protein Atlas v25.1 tissue data</a> · <a id="gb-vagus-source" target="_blank" rel="noopener">Vagus nerve RNA study</a></p></details><div class="gb-links" id="gb-links"></div></div>
+
+</div></div>
+<details class="gb-src" id="gb-chart-sources"><summary>Reading the chart and data sources</summary>
+<p>Each bar counts genes by their midpoint in one of 42 equal stretches of this chromosome. Choose a bar to see its genes. The orange mark shows the gene you open.</p>
+<p>Protein-coding genes give cells instructions for building proteins. RNA genes make RNAs that have their own jobs. Pseudogenes resemble other genes. Other entries include immune gene segments and provisional annotations.</p>
+<p>The tissue filter uses the RNA cutoff for the selected dataset. Genes with missing readings stay outside the filter. Each highlighted chromosome region contains at least one matching gene.</p>
+<p id="gb-sources"></p></details></section>
+<script>__GENE_DETAIL_JS__</script>
+<script>
+(()=>{
+'use strict';
+const payload=document.getElementById('genome-data');
+if(!payload)return;
+const data=window.atlasGenomeData||(window.atlasGenomeData=JSON.parse(payload.textContent));
+if(!window.atlasTissueExplorer&&window.createTissueExplorer)window.atlasTissueExplorer=window.createTissueExplorer(data);
+const chromosomes=data.chromosomes, tissues=data.tissues||[], roles=data.roles||[];
+if(!Array.isArray(chromosomes)||!chromosomes.length)return;
+const bands={"1":[[2300000,0],[5300000,1],[7100000,0],[9100000,1],[12500000,0],[15900000,2],[20100000,0],[23600000,1],[27600000,0],[29900000,1],[32300000,0],[34300000,1],[39600000,0],[43700000,1],[46300000,0],[50200000,3],[55600000,0],[58500000,2],[60800000,0],[68500000,2],[69300000,0],[84400000,4],[87900000,0],[91500000,3],[94300000,0],[99300000,3],[101800000,0],[106700000,4],[111200000,0],[115500000,2],[117200000,0],[120400000,2],[121700000,0],[123400000,5],[125100000,5],[143200000,7],[147500000,0],[150600000,2],[155100000,0],[156600000,2],[159100000,0],[160500000,2],[165500000,0],[167200000,2],[170900000,0],[173000000,3],[176100000,0],[180300000,2],[185800000,0],[190800000,4],[193800000,0],[198700000,4],[207100000,0],[211300000,1],[214400000,0],[223900000,4],[224400000,0],[226800000,1],[230500000,0],[234600000,2],[236400000,0],[243500000,3],[248956422,0]],"10":[[3000000,0],[3800000,1],[6600000,0],[12200000,3],[17300000,0],[18300000,3],[18400000,0],[22300000,3],[24300000,0],[29300000,2],[31100000,0],[34200000,1],[38000000,0],[39800000,5],[41600000,5],[45500000,0],[48600000,1],[51100000,0],[59400000,4],[62800000,0],[68800000,4],[73100000,0],[75900000,2],[80300000,0],[86100000,4],[87700000,0],[91100000,3],[92300000,0],[95300000,2],[97500000,0],[100100000,2],[101200000,0],[103100000,1],[104000000,0],[110100000,4],[113100000,0],[117300000,3],[119900000,0],[121400000,2],[125700000,0],[128800000,2],[133797422,0]],"11":[[2800000,0],[11700000,2],[13800000,0],[16900000,2],[22000000,0],[26200000,4],[27200000,0],[31000000,3],[36400000,0],[43400000,4],[48800000,0],[51000000,3],[53400000,5],[55800000,5],[60100000,3],[61900000,0],[63600000,1],[66100000,0],[68700000,1],[70500000,0],[75500000,2],[77400000,0],[85900000,4],[88600000,0],[93000000,4],[97400000,0],[102300000,4],[103000000,0],[110600000,4],[112700000,0],[114600000,2],[121300000,0],[124000000,2],[127900000,0],[130900000,2],[135086622,0]],"12":[[3200000,0],[5300000,1],[10000000,0],[12600000,3],[14600000,0],[19800000,4],[21100000,0],[26300000,4],[27600000,0],[30500000,2],[33200000,0],[35500000,5],[37800000,5],[46000000,4],[48700000,0],[51100000,1],[54500000,0],[56200000,1],[57700000,0],[62700000,3],[64700000,0],[67300000,2],[71100000,0],[75300000,3],[79900000,0],[86300000,4],[88600000,0],[92200000,4],[95800000,0],[101200000,3],[103500000,0],[108600000,2],[111300000,0],[111900000,1],[113900000,0],[116400000,2],[117700000,0],[120300000,2],[125400000,0],[128700000,2],[133275309,0]],"13":[[4600000,7],[10100000,6],[16500000,7],[17700000,5],[18900000,5],[22600000,0],[24900000,1],[27200000,0],[28300000,1],[31600000,0],[33400000,2],[34900000,0],[39500000,3],[44600000,0],[45200000,1],[46700000,0],[50300000,2],[54700000,0],[59000000,4],[61800000,0],[65200000,3],[68100000,0],[72800000,4],[74900000,0],[76700000,2],[78500000,0],[87100000,4],[89400000,0],[94400000,4],[97500000,0],[98700000,1],[101100000,0],[104200000,4],[106400000,0],[109600000,4],[114364328,0]],"14":[[3600000,7],[8000000,6],[16100000,7],[17200000,5],[18200000,5],[24100000,0],[32900000,4],[34800000,0],[36100000,2],[37400000,0],[43000000,4],[46700000,0],[50400000,4],[53600000,0],[55000000,1],[57600000,0],[61600000,3],[64300000,0],[67400000,2],[69800000,0],[73300000,2],[78800000,0],[83100000,4],[84400000,0],[89300000,4],[91400000,0],[94200000,1],[95800000,0],[100900000,2],[102700000,0],[103500000,2],[107043718,0]],"15":[[4200000,7],[9700000,6],[17500000,7],[19000000,5],[20500000,5],[25500000,0],[27800000,2],[30000000,0],[30900000,2],[33400000,0],[39800000,3],[42500000,0],[43300000,1],[44500000,0],[49200000,3],[52600000,0],[58800000,3],[59000000,0],[63400000,1],[66900000,0],[67000000,1],[67200000,0],[72400000,1],[74900000,0],[76300000,1],[78000000,0],[81400000,2],[84700000,0],[88500000,2],[93800000,0],[98000000,2],[101991189,0]],"16":[[7800000,0],[10400000,2],[12500000,0],[14700000,2],[16700000,0],[21200000,2],[24200000,0],[28500000,2],[35300000,0],[36800000,5],[38400000,5],[47000000,7],[52600000,0],[56000000,2],[57300000,0],[66600000,4],[70800000,0],[72800000,2],[74100000,0],[79200000,3],[81600000,0],[84100000,2],[87000000,0],[88700000,1],[90338345,0]],"17":[[3400000,0],[6500000,2],[10800000,0],[16100000,3],[22700000,0],[25100000,5],[27400000,5],[33500000,0],[39800000,2],[40200000,0],[42800000,1],[46800000,0],[49300000,1],[52100000,0],[59500000,3],[60200000,0],[63100000,3],[64600000,0],[66200000,2],[69100000,0],[72900000,3],[76800000,0],[77200000,1],[83257441,0]],"18":[[2900000,0],[7200000,2],[8500000,0],[10900000,1],[15400000,0],[18500000,5],[21500000,5],[27500000,0],[35100000,4],[39500000,0],[45900000,3],[50700000,0],[56200000,3],[58600000,0],[61300000,2],[63900000,0],[69100000,4],[71000000,0],[75400000,1],[80373285,0]],"19":[[6900000,0],[12600000,1],[13800000,0],[16100000,1],[19900000,0],[24200000,7],[26200000,5],[28100000,5],[31900000,7],[35100000,0],[37800000,1],[38200000,0],[42900000,1],[44700000,0],[47500000,1],[50900000,0],[53100000,1],[55800000,0],[58617616,1]],"2":[[4400000,0],[6900000,2],[12000000,0],[16500000,3],[19000000,0],[23800000,3],[27700000,0],[29800000,1],[31800000,0],[36300000,3],[38300000,0],[41500000,2],[47500000,0],[52600000,4],[54700000,0],[61000000,4],[63900000,0],[68400000,2],[71300000,0],[73300000,2],[74800000,0],[83100000,4],[91800000,0],[93900000,5],[96000000,5],[102100000,0],[105300000,2],[106700000,0],[108700000,1],[112200000,0],[118100000,2],[121600000,0],[129100000,2],[131700000,0],[134300000,1],[136100000,0],[141500000,4],[143400000,0],[147900000,4],[149000000,0],[149600000,1],[154000000,0],[158900000,3],[162900000,0],[168900000,3],[177100000,0],[179700000,2],[182100000,0],[188500000,3],[191100000,0],[196600000,3],[202500000,0],[204100000,2],[208200000,0],[214500000,4],[220700000,0],[224300000,3],[225200000,0],[230100000,4],[234700000,0],[236400000,2],[242193529,0]],"20":[[5100000,0],[9200000,3],[12000000,0],[17900000,3],[21300000,0],[22300000,1],[25700000,0],[28100000,5],[30400000,5],[33500000,0],[35800000,1],[39000000,0],[43100000,3],[43500000,0],[47800000,1],[51200000,0],[56400000,3],[57800000,0],[59700000,2],[64444167,0]],"21":[[3100000,7],[7000000,6],[10900000,7],[12000000,5],[13000000,5],[15000000,0],[22600000,4],[25500000,0],[30200000,3],[34400000,0],[36400000,2],[38300000,0],[41200000,2],[46709983,0]],"22":[[4300000,7],[9400000,6],[13700000,7],[15000000,5],[17400000,5],[21700000,0],[23100000,1],[25500000,0],[29200000,2],[31800000,0],[37200000,2],[40600000,0],[43800000,2],[48100000,0],[49100000,2],[50818468,0]],"3":[[2800000,2],[4000000,0],[8100000,2],[11600000,0],[13200000,1],[16300000,0],[23800000,4],[26300000,0],[30800000,3],[32000000,0],[36400000,2],[39300000,0],[43600000,3],[44100000,0],[44200000,2],[50600000,0],[52300000,1],[54400000,0],[58600000,2],[63800000,0],[69700000,2],[74100000,0],[79800000,3],[83500000,0],[87100000,3],[87800000,0],[90900000,5],[94000000,5],[98600000,7],[100300000,0],[101200000,1],[103100000,0],[106500000,3],[108200000,0],[111600000,2],[113700000,0],[117600000,3],[119300000,0],[122200000,3],[124100000,0],[126100000,1],[129500000,0],[134000000,1],[136000000,0],[139000000,1],[143100000,0],[149200000,4],[152300000,0],[155300000,2],[157300000,0],[159300000,2],[161000000,0],[167900000,4],[171200000,0],[176000000,3],[179300000,0],[183000000,3],[184800000,0],[186300000,1],[188200000,0],[192600000,3],[198295559,0]],"4":[[4500000,0],[6000000,1],[11300000,0],[15000000,2],[17700000,0],[21300000,3],[27700000,0],[35800000,4],[41200000,0],[44600000,2],[48200000,0],[50000000,5],[51800000,5],[58500000,0],[65500000,4],[69400000,0],[75300000,3],[78000000,0],[81500000,2],[83200000,0],[86000000,1],[87100000,0],[92800000,3],[94200000,0],[97900000,3],[100100000,0],[106700000,2],[113200000,0],[119900000,3],[122800000,0],[127900000,2],[130100000,0],[138500000,4],[140600000,0],[145900000,1],[147500000,0],[150200000,1],[154600000,0],[160800000,4],[163600000,0],[169200000,4],[171000000,0],[175400000,3],[176600000,0],[182300000,4],[186200000,0],[190214555,1]],"5":[[4400000,0],[6300000,1],[9900000,0],[15000000,2],[18400000,0],[23300000,4],[24600000,0],[28900000,4],[33800000,0],[38400000,1],[42500000,0],[46100000,2],[48800000,5],[51400000,5],[59600000,0],[63600000,3],[63900000,0],[67400000,3],[69100000,0],[74000000,2],[77600000,0],[82100000,2],[83500000,0],[93000000,4],[98900000,0],[103400000,4],[105100000,0],[110200000,4],[112200000,0],[113800000,2],[115900000,0],[122100000,4],[127900000,0],[131200000,4],[136900000,0],[140100000,1],[145100000,0],[150400000,3],[153300000,0],[156300000,2],[160500000,0],[169000000,4],[173300000,0],[177100000,1],[181538259,0]],"6":[[2300000,0],[4200000,1],[7100000,0],[10600000,2],[11600000,0],[13400000,1],[15200000,0],[25200000,3],[27100000,0],[30500000,2],[32100000,0],[33500000,1],[36600000,0],[40500000,1],[46200000,0],[51800000,4],[53000000,0],[57200000,4],[58500000,0],[59800000,5],[62600000,5],[62700000,0],[69200000,4],[75200000,0],[83200000,2],[84200000,0],[87300000,2],[92500000,0],[98900000,4],[100000000,0],[105000000,4],[114200000,0],[117900000,3],[118100000,0],[125800000,4],[126800000,0],[130000000,3],[130900000,0],[134700000,2],[138300000,0],[142200000,3],[145100000,0],[148500000,3],[152100000,0],[155200000,2],[160600000,0],[164100000,2],[170805979,0]],"7":[[2800000,0],[4500000,1],[7200000,0],[13700000,4],[16500000,0],[20900000,4],[25500000,0],[27900000,2],[28800000,0],[34900000,3],[37100000,0],[43300000,3],[45400000,0],[49000000,3],[50500000,0],[53900000,3],[58100000,0],[60100000,5],[62100000,5],[67500000,0],[72700000,2],[77900000,0],[86700000,4],[88500000,0],[91500000,3],[93300000,0],[98400000,3],[104200000,0],[104900000,2],[107800000,0],[115000000,3],[117700000,0],[121400000,3],[124100000,0],[127500000,3],[129600000,0],[130800000,1],[132900000,0],[138500000,2],[143400000,0],[148200000,3],[152800000,0],[155200000,1],[159345973,0]],"8":[[2300000,0],[6300000,3],[12800000,0],[19200000,4],[23500000,0],[27500000,2],[29000000,0],[36700000,3],[38500000,0],[39900000,1],[43200000,0],[45200000,5],[47200000,5],[51300000,0],[51700000,3],[54600000,0],[60600000,2],[61300000,0],[65100000,2],[67100000,0],[69600000,2],[72000000,0],[74600000,4],[74700000,0],[83500000,3],[85900000,0],[92300000,4],[97900000,0],[100500000,1],[105100000,0],[109500000,3],[111100000,0],[116700000,4],[118300000,0],[121500000,2],[126300000,0],[130400000,2],[135400000,0],[138900000,3],[145138636,0]],"9":[[2200000,0],[4600000,1],[9000000,0],[14200000,3],[16600000,0],[18500000,1],[19900000,0],[25600000,4],[28000000,0],[33200000,4],[36300000,0],[37900000,1],[39000000,0],[40000000,2],[42200000,0],[43000000,5],[45500000,5],[61500000,7],[65000000,0],[69300000,1],[71300000,0],[76600000,2],[78500000,0],[81500000,2],[84300000,0],[87800000,2],[89200000,0],[91200000,1],[93900000,0],[96500000,1],[99800000,0],[105400000,4],[108500000,0],[112100000,1],[114900000,0],[119800000,3],[123100000,0],[127500000,1],[130600000,0],[131100000,1],[133100000,0],[134500000,1],[138394717,0]],"X":[[4400000,0],[6100000,2],[9600000,0],[17400000,2],[19200000,0],[21900000,2],[24900000,0],[29300000,4],[31500000,0],[37800000,4],[42500000,0],[47600000,3],[50100000,0],[54800000,1],[58100000,0],[61000000,5],[63800000,5],[65400000,0],[68500000,2],[73000000,0],[74700000,2],[76800000,0],[85400000,4],[87000000,0],[92700000,4],[94300000,0],[99100000,3],[103300000,0],[104500000,2],[109400000,0],[117400000,3],[121800000,0],[129500000,4],[131300000,0],[134500000,1],[138900000,0],[141200000,3],[143000000,0],[148000000,4],[156040895,0]],"Y":[[300000,0],[600000,2],[10300000,0],[10400000,5],[10600000,5],[12400000,0],[17100000,2],[19600000,0],[23800000,2],[26600000,0],[57227415,7]]};
+const stain=['#ebe5f3','#c2b3d6','#a493bd','#8875a5','#685981','#bb8ba8','#b4b1c4','#d5c7da'];
+const byId=id=>document.getElementById(id);
+const num=n=>Number(n).toLocaleString('en-US');
+const showLength=bp=>bp>=1e6?(bp/1e6).toFixed(1)+' Mb':num(bp)+' bp';
+const elt=(tag,c,txt)=>{const n=document.createElement(tag);if(c)n.className=c;if(txt!==undefined)n.textContent=txt;return n};
+function button(t,c){const b=elt('button',c,t);b.type='button';return b}
+function link(t,url,local=false){const a=elt('a','',t);a.href=url;if(!local){a.target='_blank';a.rel='noopener'}return a}
+const BAND_COUNT=42, PAGE=6;
+const types=[{name:'Protein-coding',color:'#6f5b9c'},{name:'RNA genes',color:'#2d917f'},{name:'Pseudogenes',color:'#c47845'},{name:'Other',color:'#afb5ad'}];
+const tc={};
+function typeIndex(b){
+ if(Object.prototype.hasOwnProperty.call(tc,b))return tc[b];
+ return tc[b]=b==='protein_coding'?0:/pseudogene/i.test(b)?2:/rna|ribozyme/i.test(b)?1:3;
+}
+function bandPaint(c){
+ const b=bands[c.id];if(!b?.length)return '';
+ let left=0;
+ const stops=b.map(([end,k])=>{const right=Math.min(100,end*100/c.length);const gradient=stain[k]+' '+left.toFixed(3)+'% '+right.toFixed(3)+'%';left=right;return gradient;});
+ return 'linear-gradient(to right,'+stops.join(',')+')';
+}
+window.atlasBandPaint=bandPaint;
+const byChrom=new Map(chromosomes.map(c=>[c.id,c]));
+const geneLocations=new Map(), exactSymbols=new Map();
+const alphabetic=new Intl.Collator('en',{sensitivity:'base',numeric:true});
+for(const c of chromosomes){
+ for(const g of c.genes){geneLocations.set(g[0],[c,g]);if(!exactSymbols.has(g[1].toUpperCase()))exactSymbols.set(g[1].toUpperCase(),[c,g]);}
+}
+window.atlasFindGene=id=>geneLocations.get(id)??null;
+const firstChr=byChrom.get('2')||chromosomes[0];
+let chr=firstChr,current=null,tissue=null,species='all',group=null,topic=null,role=null,region=null,page=0,filtered=[],base=[],ordered=[];
+let comparisonCount=0;
+let geneScope=null,focusedProtein=null,focusedGene=null;
+const allGenes=chromosomes.flatMap(c=>c.genes);
+const bins=byId('gb-bins'),results=byId('gb-results'),search=byId('gb-query');
+const sourceName=data.annotation?.name||'GENCODE';
+const spanId=c=>c.id==='MT'?'Mitochondrial DNA':'Chromosome '+c.id;
+const bucket=(g,n)=>Math.min(BAND_COUNT-1,Math.max(0,Math.floor((Math.floor((g[2]+g[3])/2)-1)*BAND_COUNT/n)));
+function roleHas(g,r){return g[10]!=null&&(g[10]&r.bit)!==0}
+
+const pageLength=()=>geneScope?geneScope.ids.size:PAGE;
+
+const nuclearByLength=chromosomes.filter(c=>c.id!=='MT').sort((a,b)=>b.length-a.length);
+const wrapper=byId('genome'), browser=byId('genome-browser');
+const refine=byId('gb-refine'), bottom=byId('gb-bottom');
+let contextMeasured=0;
+function tissueValue(row){return window.atlasTissueExplorer.measuredValue(row,tissue.key)}
+function cutoff(t){const m=window.atlasTissueExplorer.measure(t.key);return m.threshold+' '+m.unit;}
+function inTissue(row){return window.atlasTissueExplorer.isActive(row,tissue.key)}
+function byName(a,b){return alphabetic.compare(a[1],b[1])||a[2]-b[2]||a[0].localeCompare(b[0])}
+
+function geneRoute(id){
+ const path='#gene/'+encodeURIComponent(id)+(tissue?'/'+encodeURIComponent(tissue.key):'');
+ const protein=!focusedGene && geneScope?.ids.has(id)?id:null;
+ return window.atlasSpecies.withFilter(path,species,group,topic,protein,focusedGene===id?id:null,chr?.id);
+}
+function updateSpecies(){
+ const detail={id:current?.[0]||null, orthologs:current?.[11]||null, species,
+  evidence:current?window.atlasSpecies.evidence(current):null};
+ document.dispatchEvent(new CustomEvent('atlas-gene-select',{detail}));
+}
+function isCandidateLanding(){return species==='human-lineage'&&!chr&&!tissue}
+function setContextDisplay(){
+ const landing=isCandidateLanding();
+ bottom.hidden=landing;
+ refine.hidden=landing;
+ byId('gb-candidates').hidden=!landing;
+ const restricted=Boolean(tissue)||species!=='all';
+ browser.dataset.combined=String(restricted);
+ browser.setAttribute('aria-labelledby',restricted?'gb-combined-title':'gb-chr-name');
+ const reference=byId('gb-chromosome-reference');
+ reference.hidden=!chr;
+ reference.open=!restricted;
+ if(chr)byId('gb-reference-title').textContent='About '+(chr.id==='MT'?'mitochondrial DNA':'chromosome '+chr.id)+' · all genes';
+ if(restricted)browser.insertBefore(reference,byId('gb-chart-sources'));
+ else browser.insertBefore(reference,byId('gb-combined-heading'));
+ byId('gb-combined-heading').hidden=!restricted;
+ byId('gb-chart-sources').hidden=!chr;
+ byId('gb-graph').hidden=!chr;
+ byId('gb-refine-title').textContent=chr?'Filter by chromosome region or protein job':'Filter by protein job';
+ refine.open=!restricted;
+ const host=bottom.parentNode;
+ if(restricted){
+  host.append(refine);
+  const locus=chr?(chr.id==='MT'?'on mitochondrial DNA':'on chromosome '+chr.id):'across all chromosomes';
+  const place=tissue?.key==='brain'?'the brain (cerebral cortex)':tissue?.key==='heart'?'heart muscle':tissue?'the '+tissue.sample:null;
+  const title=byId('gb-combined-title'),note=byId('gb-combined-note');
+  if(geneScope){
+   title.textContent=focusedGene?geneScope.label+(tissue?' in '+place:''):(focusedProtein?'Gene for ':'Featured genes · ')+geneScope.label;
+   const location=chr?spanId(chr):'All chromosomes';
+   note.textContent=focusedGene?location:tissue?location+' · RNA at or above '+cutoff(tissue)+' in '+place+'.':location;
+   if(focusedGene){
+    const back=window.atlasSpecies.withFilter('#chromosome/'+chr.id+(tissue?'/'+tissue.key:''),species,group,topic);
+    note.append(document.createTextNode(' · '),link('See all matching genes on this chromosome',back,true));
+   }
+  }else{
+   const label=species==='all'?'Genes':window.atlasSpecies.label(species);
+   title.textContent=landing?'Explore the genes':label+' '+locus+(tissue?' active in '+place:'');
+   note.textContent=tissue ? 'At least '+cutoff(tissue)+(tissue.sourceGroup==='human-vagus'?' (median across cervical vagus nerve samples).':' in the HPA tissue data.')+' Highest readings appear first.' :
+     !landing && species === 'human-lineage' && ordered.some(row => window.atlasSpecies.evidence(row).candidate?.family === 'miR-941') ? 'MIR941-1 through MIR941-5 are five locations for the same small RNA family.' : '';
+  }
+  byId('gb-qlabel').textContent='Search these genes';
+ }else{
+  host.insertBefore(refine,bottom);
+  byId('gb-qlabel').textContent=chr.id==='MT'?'Find a mitochondrial gene':'Find a gene on chromosome '+chr.id;
+ }
+ if(chr){
+  byId('gb-axis').style.background=bandPaint(chr)||'#d3ccdd';
+  byId('gb-axis-start').textContent='1 bp';byId('gb-axis-end').textContent=showLength(chr.length);
+ }
+}
+function summary(){
+ const mt=chr.id==='MT';
+ byId('gb-chr-name').textContent=spanId(chr);
+ const counts=[0,0,0,0];for(const g of chr.genes)counts[typeIndex(g[5])]++;
+ byId('gb-total').textContent=num(chr.genes.length);
+ byId('gb-coding').textContent=num(counts[0]);
+ byId('gb-length').textContent=showLength(chr.length);
+ byId('gb-length').title=num(chr.length)+' base pairs · '+data.assembly;
+ byId('gb-rank').textContent=mt?'Smallest':String(nuclearByLength.indexOf(chr)+1)+' / '+nuclearByLength.length;
+ byId('gb-rank-label').textContent=mt?'Compared with nuclear DNA':'Nuclear size rank';
+ const overview=window.atlasChromosomeOverviews?.[chr.id];
+ const prose=byId('gb-overview-text');prose.replaceChildren();
+ const text=overview?.summary||'';
+ let start=0;
+ for(const match of text.matchAll(/\b[A-Z][A-Z0-9]+(?:-[A-Z0-9]+)*\b/g)){
+  const row=chr.genes.find(g=>g[1]===match[0]);
+  if(!row || !window.atlasSpecies.matches(row,species) || (geneScope && !geneScope.ids.has(row[0])) || (tissue && !inTissue(row)))continue;
+  prose.append(document.createTextNode(text.slice(start,match.index)),link(match[0],geneRoute(row[0]),true));
+  start=match.index+match[0].length;
+ }
+ prose.append(document.createTextNode(text.slice(start)));
+ const sources=byId('gb-overview-sources');sources.replaceChildren();
+ for(const item of overview?.sources||[]){
+  if(sources.childNodes.length)sources.append(document.createTextNode(' · '));
+  sources.append(link(item.label,item.url));
+ }
+ byId('gb-cites').hidden=!sources.childNodes.length;
+ const strip=byId('gb-types'),key=byId('gb-type-key');strip.replaceChildren();key.replaceChildren();
+ types.forEach((t,i)=>{
+  if(!counts[i])return;
+  const part=elt('i');part.style.background=t.color;part.style.width=(100*counts[i]/chr.genes.length)+'%';strip.append(part);
+  const leg=elt('span'),dot=elt('i');dot.style.background=t.color;leg.append(dot,document.createTextNode(t.name+' '+num(counts[i])));key.append(leg);
+ });
+
+}
+function renderRoles(){
+ const group=byId('gb-roles'),details=group.closest('details');details.hidden=!roles.length;
+ group.replaceChildren();
+ 
+ for(const r of roles){
+  const count=ordered.reduce((total,g)=>total+Number(roleHas(g,r)),0);
+  
+  const b=button(r.label+' '+num(count));b.dataset.role=r.key;b.title=r.description||r.label;
+  b.setAttribute('aria-pressed',String(role?.key===r.key));if(!count)b.disabled=true;
+  b.addEventListener('click',()=>{clearSelection();role=role?.key===r.key?null:r;region=null;refresh();});
+  group.append(b);
+ }
+ byId('gb-role-title').textContent=role?'Filter by protein job · '+role.label:'Filter by protein job';
+ byId('gb-role-info').textContent=(role?.description?role.description+' ':'')+'Counts use the current gene list. A gene can belong to several Human Protein Atlas classes.';
+}
+
+function changeContext(newChr,newTissue,newSpecies=species){
+ chr=newChr;tissue=newTissue;species=newSpecies;search.value='';region=null;role=null;page=0;current=null;
+ let candidates;
+ if(geneScope){
+  candidates=[];
+  for(const id of geneScope.ids){
+   const location=geneLocations.get(id);
+   if(location&&(!chr||location[0]===chr))candidates.push(location[1]);
+  }
+ }else{
+  const rows=chr?chr.genes:allGenes;
+  candidates=species==='all'?[...rows]:rows.filter(g=>window.atlasSpecies.matches(g,species));
+ }
+ comparisonCount=candidates.length;
+ contextMeasured=tissue?candidates.filter(g=>tissueValue(g)!==null).length:0;
+ ordered=tissue?candidates.filter(inTissue).sort((a,b)=>tissueValue(b)-tissueValue(a)||byName(a,b)):candidates.sort(byName);
+ setContextDisplay();
+ if(chr)summary();
+ refresh();
+}
+function clearSelection(){
+ // Local filters refine the topic list independently of the open featured record.
+ if(!current||browser.dataset.featuredRecord==='true')return;
+ current=null;
+ document.dispatchEvent(new CustomEvent('atlas-explore-clear-gene',{detail:{chr:chr?.id||null,tissue:tissue?.key||null}}));
+}
+function highlightPoint(){
+ const marker=byId('gb-marker');marker.hidden=!current||!chr;
+ if(current&&chr){marker.style.left=(100*((current[2]+current[3])/2-1)/chr.length)+'%';marker.title=current[1]+' · '+num(current[2])+'–'+num(current[3])+' bp';}
+}
+function graph(counts){
+ bins.replaceChildren();bins.style.gridTemplateColumns='repeat('+BAND_COUNT+', minmax(0,1fr))';bins.dataset.filtered=String(Boolean(tissue||role)||species!=='all');
+ const max=Math.max(1,...counts);
+ const title=byId('gb-chart-title');
+ const sampleLabel=tissue?tissue.sample.charAt(0).toUpperCase()+tissue.sample.slice(1):'';
+ title.textContent=tissue?sampleLabel+' · '+num(base.length)+' genes at ≥'+cutoff(tissue):num(base.length)+(role||species!=='all'?' matching genes':' gene locations')+' along '+(chr.id==='MT'?'mtDNA':'chromosome '+chr.id);
+ byId('gb-chart-note').textContent='Taller bars mean more genes. Select a bar to explore.';
+ byId('gb-binreset').hidden=region===null;
+ counts.forEach((n,i)=>{
+  const a=Math.ceil(i*chr.length/BAND_COUNT)+1, z=Math.ceil((i+1)*chr.length/BAND_COUNT);
+  const b=button('','gb-bin');b.dataset.bin=String(i);
+  const text=num(a)+'–'+num(z)+' bp · '+num(n)+(n===1?' gene':' genes');
+  b.setAttribute('aria-label',text);b.title=text;b.tabIndex=i===(region??0)?0:-1;b.setAttribute('aria-pressed',String(region===i));
+  const bar=elt('i');bar.style.height=n>0?Math.max(8,100*n/max)+'%':'0';b.append(bar);
+  b.addEventListener('click',()=>{clearSelection();region=region===i?null:i;refresh();const target=bins.children[i];if(target)target.focus({preventScroll:true});});
+  b.addEventListener('keydown',e=>{
+   let k=i;if(e.key==='ArrowRight')k=Math.min(BAND_COUNT-1,i+1);else if(e.key==='ArrowLeft')k=Math.max(0,i-1);else if(e.key==='Home')k=0;else if(e.key==='End')k=BAND_COUNT-1;else return;
+   e.preventDefault();b.tabIndex=-1;bins.children[k].tabIndex=0;bins.children[k].focus();
+  });bins.append(b);
+ });
+ highlightPoint();
+}
+function refresh(){
+ base=role?ordered.filter(g=>roleHas(g,role)):ordered;
+ if(chr){
+  const counts=Array(BAND_COUNT).fill(0);
+  for(const g of base)counts[bucket(g,chr.length)]++;
+  graph(counts);
+ }
+ renderRoles();findMatches();
+}
+function findMatches(){
+ const q=search.value.trim().toLowerCase();
+ filtered=base.filter(g=>{
+  if(region!==null&&bucket(g,chr.length)!==region)return false;
+  if(!q)return true;
+  const names=[g[1],g[8],g[0]];
+  if(geneScope)names.push(window.atlasSpecies.featuredByGene.get(g[0])?.protein.name);
+  return names.some(name=>name&&name.toLowerCase().includes(q));
+ });
+
+ page=0;
+ drawResults();
+}
+function drawResults(){
+ renderList();renderCard();highlightPoint();updateSpecies();
+}
+function renderCandidates(){
+ const container=byId('gb-candidates');
+ const groups=[
+  {id:'origin',label:'New genes and gene copies',families:new Map()},
+  {id:'shared',label:'Changes to shared genes',families:new Map()}
+ ];
+ for(const row of filtered){
+  const evidence=window.atlasSpecies.evidence(row);
+  const record=evidence.candidate||evidence.sharedChange;
+  if(!record)continue;
+  const families=(evidence.candidate?groups[0]:groups[1]).families;
+  const key=record.family||row[0];
+  if(!families.has(key))families.set(key,[]);
+  families.get(key).push(row);
+ }
+ container.replaceChildren();
+ for(const {id,label,families} of groups){
+  if(!families.size)continue;
+  const section=elt('section','gb-candidate-group');
+  section.dataset.group=id;
+  const heading=elt('h3','',label);
+  heading.id='gb-group-'+id;
+  section.setAttribute('aria-labelledby',heading.id);
+  heading.append(document.createTextNode(' '),elt('small','',num(families.size)+(families.size===1?' entry':' entries')));
+  const list=elt('ul');
+  for(const members of families.values())list.append(candidateItem(members));
+  section.append(heading,list);
+  container.append(section);
+ }
+}
+function candidateItem(members){
+  const first=members[0],record=window.atlasSpecies.entryFor(first,species);
+  const name=record.family||first[1];
+  const caption=record.shortLabel||first[8]||'';
+  const locations=[...new Set(members.map(g=>geneLocations.get(g[0])[0]))];
+  const place=locations.length===1?spanId(locations[0]):'Chromosomes '+locations.map(c=>c.id).join(', ');
+  const item=elt('li','gb-candidate');
+  item.dataset.candidate=name;
+  const primary=link('',geneRoute(first[0]),true);
+  primary.className='gb-candidate-link';
+  primary.dataset.gene=first[0];
+  primary.append(elt('strong','',name),elt('span','gb-candidate-caption',caption),elt('span','gb-candidate-place',place));
+  if(record.category)primary.firstElementChild.append(document.createTextNode(' '),elt('small','gb-candidate-type',record.category));
+  item.append(primary);
+  if(members.length>1){
+   const details=elt('details','gb-candidate-loci');
+   const links=elt('div');
+   for(const g of members){
+    const a=link(g[1],geneRoute(g[0]),true);
+    a.dataset.gene=g[0];
+    links.append(a);
+   }
+   details.append(elt('summary','',num(members.length)+' gene locations'),links);
+   item.append(details);
+  }
+  return item;
+}
+function renderList(){
+ if(isCandidateLanding()){renderCandidates();return;}
+ const pageSize=pageLength();
+ const start=page*pageSize,end=Math.min(filtered.length,start+pageSize);results.replaceChildren();
+ byId('gb-prev').disabled=page===0;byId('gb-next').disabled=end>=filtered.length;
+ const total=filtered.length;
+ byId('gb-prev').parentElement.hidden=total<=pageSize;
+ if(geneScope)byId('gb-matches').textContent=num(total)+(total===1?' matching gene':' matching genes');
+ else byId('gb-matches').textContent=total?(tissue||species!=='all'?num(total)+(total===1?' match':' matches')+' · '+num(start+1)+'–'+num(end):'Showing '+num(start+1)+'–'+num(end)+' of '+num(total)):'0 matches';
+ const visible=filtered.slice(start,end);
+ for(const g of visible){
+
+  const b=link('',geneRoute(g[0]),true);
+  const name=(geneScope&&window.atlasSpecies.featuredByGene.get(g[0])?.protein.name)||window.atlasSpecies.entryFor(g,species)?.shortLabel||g[8]||g[0];
+  b.dataset.gene=g[0];b.title=g[1]+' · '+name+' · '+num(g[2])+' bp';
+  if(tissue){
+   const value=tissueValue(g);
+   const reading=window.atlasTissueExplorer.formatValue(value,tissue.key)+' '+window.atlasTissueExplorer.measure(tissue.key).unit;
+   b.dataset.value=String(value);
+   b.append(elt('span','gb-gene-symbol',g[1]),elt('span','gb-gene-name',name),elt('span','gb-gene-value',reading));
+   b.title+=' · '+reading;
+  }else if(species!=='all'){
+   const locus=spanId(geneLocations.get(g[0])[0]);
+   b.append(elt('span','gb-gene-symbol',g[1]),elt('span','gb-gene-name',name),elt('span','gb-gene-value',locus));
+   b.title+=' · '+locus;
+  }else{
+   b.textContent=g[1];
+   if(visible.some(other=>other!==g&&other[1]===g[1]))b.append(elt('small','','bp '+num(g[2])));
+  }
+  if(species==='human-lineage'){
+   const record=window.atlasSpecies.entryFor(g,species);
+   const sourceGroup=window.atlasSpecies.evidence(g).sharedChange?'Shared gene':'Human-lineage origin';
+   const type=record?.category?sourceGroup+' · '+record.category:sourceGroup;
+   b.querySelector('.gb-gene-name').append(document.createTextNode(' '),elt('small','gb-row-category',type));
+   b.title+=' · '+type;
+  }
+  b.setAttribute('aria-label',b.title);
+  b.setAttribute('aria-controls','gb-card');
+  if(g===current)b.setAttribute('aria-current','true');
+  results.append(b);
+ }
+ const info=byId('gb-empty');info.hidden=Boolean(filtered.length);info.replaceChildren();
+ if(!filtered.length){
+  const query=search.value.trim();
+  const lookup=!tissue&&species==='all'&&(geneLocations.get(query.toUpperCase())||exactSymbols.get(query.toUpperCase()));
+  let emptyText='No genes match these filters.';
+  if(geneScope&&chr&&!comparisonCount){
+   emptyText='This chromosome has no genes in the '+geneScope.label+' selection.';
+  }else if(species==='human-lineage'&&!comparisonCount){
+   emptyText=chr?'The curated list has no genes on this chromosome.':'No curated genes match this selection.';
+  }else if(tissue&&!ordered.length){
+   if(focusedGene){
+    const value=tissueValue(geneLocations.get(focusedGene)[1]);
+    emptyText=value===null?'No RNA measurement for '+geneScope.label+' in this tissue.':
+      geneScope.label+' falls below the '+cutoff(tissue)+' cutoff here ('+window.atlasTissueExplorer.formatValue(value,tissue.key)+' '+window.atlasTissueExplorer.measure(tissue.key).unit+').';
+   }else{
+    emptyText=contextMeasured?'No measured gene here reaches '+cutoff(tissue)+' in this tissue.':'No tissue RNA measurements are available for these genes.';
+   }
+  }
+  info.append(document.createTextNode(emptyText+' '));
+
+  if(lookup){const [c,g]=lookup;const jump=link('Open '+g[1]+' on '+(c.id==='MT'?'mtDNA':'chromosome '+c.id),geneRoute(g[0]),true);jump.className='gb-jump';info.append(jump);}
+  else if(role||region!==null||query){const b=button('Clear search and local filters','gb-jump');b.addEventListener('click',()=>{search.value='';role=null;region=null;refresh();});info.append(b);}
+  else if(geneScope&&chr&&!focusedGene){
+   const path=tissue?'#tissue/'+encodeURIComponent(tissue.key):'#genome';
+   const jump=link('See this selection across chromosomes',window.atlasSpecies.withFilter(path,species,group,topic,focusedProtein),true);
+   jump.className='gb-jump';info.append(jump);
+  }
+ }
+}
+function renderCard(){
+ byId('gb-card').hidden=!current;browser.dataset.hasGene=String(Boolean(current));
+ byId('gb-symbol').textContent=current?current[1]:'';
+ const out=byId('gb-links'),dl=byId('gb-readings');out.replaceChildren();dl.replaceChildren();
+ byId('gb-tissue-context').hidden=current?.[0]!=='ENSG00000285077';
+ byId('gb-rna').hidden=!current;byId('gb-gname').textContent='';byId('gb-address').textContent='';byId('gb-job').textContent='';
+ byId('gb-card').classList.toggle('gb-unselected',!current);
+ const featured=current&&window.atlasSpecies.featuredByGene.get(current[0]),match=byId('gb-featured-match');
+ match.hidden=!featured;match.replaceChildren();
+ if(featured){
+  const {protein,group:collection}=featured;
+  const related=collection.topics.filter(item=>item.cards.some(card=>card.symbol===protein.symbol));
+  const selected=group===collection.id?related.find(item=>item.id===topic):null;
+  const task=selected||(related.length===1?related[0]:null);
+  const allSelected=group===collection.id&&topic==='all';
+  const role=task?.cards.find(card=>card.symbol===protein.symbol)?.role||protein.role;
+  match.append(elt('strong','',protein.name),document.createTextNode(' · '+role+' '),link('Source',protein.url));
+  const destinations=allSelected?[{id:'all',label:collection.title}]:task?[task]:related;
+  for(const item of destinations){
+   match.append(document.createTextNode(' · '),link(item.label,window.atlasSpecies.withFilter('#genome','protein-coding',collection.id,item.id),true));
+  }
+ }
+ const geneChr=current ? geneLocations.get(current[0])[0] : null;
+ window.atlasRenderGeneDetails(current,geneChr?.id);
+ if(!current)return;
+ const g=current,full=g[8],reader=window.atlasTissueExplorer;
+ byId('gb-gname').textContent=(full?full+' · ':'')+(g[5]==='protein_coding'?'protein-coding gene':g[5].replaceAll('_',' '));
+ byId('gb-address').textContent=(geneChr.id==='MT'?'mtDNA':'Chr '+geneChr.id)+' · '+num(g[2])+'–'+num(g[3])+' bp · '+sourceName;
+ const jobs=roles.filter(r=>roleHas(g,r));
+ const bits=[];
+ if(jobs.length)bits.push('Protein classes include '+jobs.map(r=>r.label.toLowerCase()).join(', ')+'.');
+ byId('gb-rna-title').textContent=g[1]+' RNA by tissue';
+ const hasReadings=tissues.some(t=>reader.measuredValue(g,t.key)!==null);
+ if(tissue)bits.push(tissue.sample+' · '+reader.readingLabel(reader.measuredValue(g,tissue.key),tissue.key)+'.');
+ else if(!hasReadings)bits.push('No matching tissue RNA measurement in this dataset.');
+ byId('gb-job').textContent=bits.join(' ');
+ for(const t of tissues){
+  const value=reader.measuredValue(g,t.key);
+  const sample=t.sample.charAt(0).toUpperCase()+t.sample.slice(1);
+  dl.append(elt('dt','',sample),elt('dd','',reader.readingLabel(value,t.key)));
+ }
+ const tissueSource=byId('gb-hpa-source');
+ const hpaReadings=tissues.some(t=>reader.measure(t.key).sourceGroup==='hpa-consensus'&&reader.measuredValue(g,t.key)!==null);
+ tissueSource.href=hpaReadings?'https://v25.proteinatlas.org/'+encodeURIComponent(g[0])+'/tissue':data.expression.url;
+ tissueSource.textContent=hpaReadings?g[1]+' tissue record · Human Protein Atlas v25.1':'Human Protein Atlas v25.1 tissue dataset';
+ const nerveSource=byId('gb-vagus-source');
+ const nerve=tissues.find(t=>t.sourceGroup==='human-vagus');
+ nerveSource.hidden=!nerve;
+ if(nerve)nerveSource.href=nerve.sourceUrl;
+ if(g[1]==='GAD1'&&geneChr.id==='2')out.append(link('Open the GAD1 guide →','#overview',true));
+ const stable=g[0].replace(/_PAR_Y$/,'');
+ out.append(link('Ensembl gene record ↗','https://www.ensembl.org/Homo_sapiens/Gene/Summary?g='+encodeURIComponent(stable)));
+}
+byId('gb-prev').addEventListener('click',()=>{if(page>0){clearSelection();page--;drawResults();}});
+byId('gb-next').addEventListener('click',()=>{if((page+1)*pageLength()<filtered.length){clearSelection();page++;drawResults();}});
+byId('gb-binreset').addEventListener('click',()=>{clearSelection();region=null;refresh();});
+search.addEventListener('input',()=>{clearSelection();findMatches();});
+
+function applyExplore(event){
+ const selection=event.detail||{};
+ const topicScope=window.atlasSpecies.proteinSelection({...selection,protein:null});
+ const readingFeatured=Boolean(selection.gene && topicScope);
+ const nextChr=byChrom.get(readingFeatured ? selection.listChr : selection.chr)||null;
+ const nextTissue=tissues.find(t=>t.key===selection.tissue)||null;
+ const nextScope=readingFeatured ? topicScope : window.atlasSpecies.geneSelection(selection);
+ const nextGroup=selection.group||null,nextTopic=selection.topic||null;
+ const nextProtein=readingFeatured ? null : selection.protein||null;
+ const nextFocus=selection.focus||null;
+ const scopeChanged=nextGroup!==group||nextTopic!==topic||nextProtein!==focusedProtein||nextFocus!==focusedGene;
+ group=nextGroup;topic=nextTopic;focusedProtein=nextProtein;focusedGene=nextFocus;geneScope=nextScope;
+ const nextSpecies=selection.species||'all';
+ if(!selection.chr&&(nextTissue||nextSpecies==='all')){
+  wrapper.hidden=true;current=null;renderCard();updateSpecies();return;
+ }
+ const previous=current;
+ const contextChanged=wrapper.hidden||nextChr!==chr||nextTissue!==tissue||nextSpecies!==species||scopeChanged;
+ wrapper.hidden=false;
+ if(contextChanged)changeContext(nextChr,nextTissue,nextSpecies);
+ const found=selection.gene?geneLocations.get(selection.gene):null;
+ current=found&&(!chr||found[0]===chr)&&window.atlasSpecies.matches(found[1],species)&&(!geneScope||geneScope.ids.has(found[1][0]))&&(!tissue||inTissue(found[1]))?found[1]:null;
+ browser.dataset.featuredRecord=String(readingFeatured);
+ if(current){
+  if(current!==previous&&!filtered.includes(current)&&(role||region!==null||search.value.trim())){
+   role=null;region=null;search.value='';refresh();
+  }
+  const i=filtered.indexOf(current);if(i>=0)page=Math.floor(i/pageLength());
+ }
+ drawResults();
+}
+document.addEventListener('atlas-explore-change',applyExplore);
+window.addEventListener('atlas-explore-change',event=>{if(event.target===window)applyExplore(event);});
+const notes=byId('gb-sources');
+if(data.annotation?.url)notes.append(link(sourceName,data.annotation.url),document.createTextNode(' · '));
+if(data.expression?.url)notes.append(link('HPA v25.1 tissue RNA',data.expression.url),document.createTextNode(' · '));
+const nerve=tissues.find(t=>t.sourceGroup==='human-vagus');
+if(nerve)notes.append(link('Human cervical vagus nerve RNA · GSE233732',nerve.sourceUrl),document.createTextNode(' · '));
+notes.append(link('HPA data license (CC BY 4.0)','https://v25.proteinatlas.org/about/licence'),document.createTextNode(' · '));
+notes.append(link('UCSC hg38 chromosome bands','https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/cytoBandIdeo.txt.gz'));
+changeContext(firstChr,null);
+})();
+</script>
+</div>
