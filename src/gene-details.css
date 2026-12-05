@@ -1,0 +1,56 @@
+#gd-details{scroll-margin-top:4rem}
+#genome-browser .gd-tabs{display:flex;gap:1rem;margin:.75rem 0 .85rem;border-bottom:1px solid #ccd9ce}
+#genome-browser .gd-tabs button{margin:0 0 -1px;padding:.4rem 0 .45rem;border:0;border-bottom:3px solid transparent;border-radius:0;background:transparent;color:#51665a;font:600 .9rem/1.25 var(--sans,system-ui);cursor:pointer}
+#genome-browser .gd-tabs button[aria-selected=true]{color:#1b5947;border-bottom-color:#238165}
+#genome-browser .gd-panel{min-width:0}
+#genome-browser .gd-panel p{font-size:.94rem;line-height:1.48;color:#2e493d;margin:0 0 .6rem}
+#genome-browser .gd-panel h4{margin:0 0 .35rem;font:650 .92rem/1.35 var(--sans,system-ui);color:#244c3a}
+#genome-browser .gd-product{background:#eaf2e9;border:1px solid #c6d9ca;border-radius:7px;margin:.55rem 0 .4rem;padding:.6rem .75rem}
+#genome-browser .gd-product h4,#genome-browser .gd-panel label,#genome-browser .gd-choice-label{font:650 .82rem/1.4 var(--sans,system-ui);color:#3e594c;margin:0 0 .22rem}
+#genome-browser .gd-product p{font-size:.96rem;margin:0 0 .2rem;font-weight:620;color:#254936}
+#genome-browser .gd-panel .gd-meta{color:#526659;font-size:.81rem;line-height:1.42;margin:.13rem 0 .45rem}
+#genome-browser .gd-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:.4rem 0}
+#genome-browser .gd-panel a{color:#255e49;font-weight:600;text-decoration:underline;text-underline-offset:2px;font-size:.83rem}
+#genome-browser .gd-panel details{margin:.45rem 0;font-size:.86rem;line-height:1.45}
+#genome-browser .gd-panel summary{color:#335c49;cursor:pointer;font-weight:600}
+#genome-browser .gd-panel select{width:100%;max-width:100%;margin:0 0 .55rem;color:#294538;background-color:#fffef9;border:1px solid #abbeb0;border-radius:6px;padding:.5rem 1.8rem .5rem .55rem;appearance:none;background-image:linear-gradient(45deg,transparent 50%,#466e59 50%),linear-gradient(135deg,#466e59 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px;background-repeat:no-repeat;font:550 .88rem/1.3 var(--sans,system-ui)}
+#genome-browser .gd-choices{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .5rem}
+#genome-browser .gd-choice{display:flex;align-items:center;gap:.4rem;min-height:2.2rem;border:1px solid #aebfaf;border-radius:6px;padding:.35rem .65rem;background:#fffef8;color:#32583f;cursor:pointer;font:650 1rem/1.2 var(--sans,system-ui);max-width:100%;word-break:break-all}
+#genome-browser .gd-choice small{font-size:.73rem;font-weight:500}
+#genome-browser .gd-choice[aria-pressed=true]{background:#285d49;color:#fff;border-color:#285d49}
+#genome-browser .gd-report{padding:.65rem .75rem;background:#f3f0f7;border-left:3px solid #8c709e;border-radius:0 6px 6px 0;margin:.55rem 0}
+#genome-browser .gd-report h4{color:#4c3a58}
+#genome-browser .gd-report p:last-child,#genome-browser .gd-product p:last-child{margin-bottom:0}
+#genome-browser .gd-classification{color:#523f60;font-weight:650}
+#genome-browser .gd-record+.gd-record{border-top:1px solid #d7cfdd;padding-top:.45rem;margin-top:.5rem}
+#genome-browser .gd-report details{margin-bottom:0}
+#genome-browser .gd-links+.gd-meta{margin-top:.6rem}
+#genome-browser .gd-tabs button:focus-visible,#genome-browser .gd-choice:focus-visible,#genome-browser .gd-panel select:focus-visible{outline:2px solid #955b2e;outline-offset:2px}
+@media(forced-colors:active){#genome-browser .gd-panel select{appearance:auto;background-image:none}#genome-browser .gd-choice[aria-pressed=true]{outline:2px solid Highlight}}
+@media(min-width:760px){#genome-browser[data-has-gene=true] .gb-bottom{grid-template-columns:minmax(0,.9fr) minmax(0,1.15fr)}}
+
+#genome-browser[data-featured-record=true] .gb-list a[aria-current=true] {
+  box-shadow: inset 3px 0 #247255;
+}
+@media (max-width: 759px) {
+  #genome-browser[data-featured-record=true] .gb-bottom { grid-template-columns: minmax(0, 1fr); }
+  #genome-browser[data-featured-record=true] .gb-card { border-left: 0; border-top: 1px solid var(--gb-rule); }
+  #genome-browser[data-featured-record=true] .gb-list {
+    grid-template-columns: repeat(auto-fit, minmax(min(8.25rem, 100%), 1fr));
+    gap: .35rem;
+  }
+  #genome-browser[data-featured-record=true] .gb-list a {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: .12rem;
+    border: 1px solid #cbd9cf;
+    border-radius: .4rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  #genome-browser[data-featured-record=true] .gb-gene-symbol { font-size: .95rem; }
+  #genome-browser[data-featured-record=true] .gb-gene-name,
+  #genome-browser[data-featured-record=true] .gb-gene-value { font-size: .78rem; text-align: left; }
+}
