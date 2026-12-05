@@ -1,0 +1,34 @@
+<style>
+#protein-search{max-width:48rem;margin:.85rem 0 1rem;color:var(--ink)}
+#protein-search label{display:block;margin:0 0 .25rem;font-size:.94rem;font-weight:700}
+#protein-search .ps-input-row{display:flex;align-items:center;gap:.5rem}
+#protein-search input{min-width:0;flex:1;padding:.65rem .8rem;border:1px solid #81978b;border-radius:.55rem;background:var(--white);font:inherit;color:var(--ink)}
+#protein-search input:focus-visible{outline:3px solid #ab531f;outline-offset:2px}
+#protein-search button{min-height:2.35rem;padding:.32rem .75rem;border:1px solid var(--line);border-radius:.5rem;background:var(--white);color:var(--pine)}
+#protein-search button:disabled{opacity:.45;cursor:default}
+#protein-search-panel{margin-top:.4rem;padding:.7rem .85rem;border:1px solid var(--line);border-radius:.55rem;background:var(--white)}
+#protein-search-status{margin:0;color:var(--mute);font-size:.9rem}
+#protein-search-results{list-style:none;margin:.3rem 0 0;padding:0}
+#protein-search-results a{display:grid;grid-template-columns:minmax(5.5rem,auto) 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem .12rem;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+#protein-search-results a:is(:hover,:focus-visible){background:#edf4ee}
+#protein-search-results .ps-name{color:var(--text);overflow-wrap:anywhere}
+#protein-search-results .ps-location{font-size:.85rem;color:var(--mute);white-space:nowrap}
+#protein-search-page{display:flex;justify-content:flex-end;gap:.4rem;margin:.5rem 0 0}
+@media(max-width:570px){#protein-search-results a{grid-template-columns:1fr auto;gap:.05rem .5rem}#protein-search-results .ps-name{grid-row:2;grid-column:1/-1}#protein-search-results .ps-location{grid-column:2;grid-row:1}}
+</style>
+<form id="protein-search" role="search" aria-label="Full atlas">
+  <label for="protein-search-input">Search all genes and proteins</label>
+  <div class="ps-input-row">
+    <input id="protein-search-input" type="search" placeholder="Try insulin, GAD67 or a gene symbol" autocomplete="off" spellcheck="false" aria-controls="protein-search-results">
+    <button type="button" id="protein-search-clear" hidden>Clear</button>
+  </div>
+  <div id="protein-search-panel" hidden>
+    <p id="protein-search-status" role="status" aria-live="polite" aria-atomic="true"></p>
+    <ul id="protein-search-results" aria-label="Matching genes"></ul>
+    <div id="protein-search-page" hidden>
+      <button type="button" id="protein-search-prev" aria-label="Previous search results">Previous</button>
+      <button type="button" id="protein-search-next" aria-label="Next search results">Next</button>
+    </div>
+  </div>
+</form>
+<script type="application/json" id="protein-search-index">__PROTEIN_SEARCH_INDEX__</script>

@@ -1,0 +1,156 @@
+[
+  {
+    "code": "A",
+    "three": "Ala",
+    "name": "Alanine",
+    "role": "Your liver can turn alanine released by muscles into glucose for fuel.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/5411169/"
+  },
+  {
+    "code": "C",
+    "three": "Cys",
+    "name": "Cysteine",
+    "role": "Two cysteines can form a chemical bridge that helps a protein hold its shape.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK9843/"
+  },
+  {
+    "code": "D",
+    "three": "Asp",
+    "name": "Aspartate",
+    "role": "Cells use atoms from aspartate to build some of the letters in DNA and RNA.",
+    "url": "https://www.reactome.org/content/detail/R-HSA-500753"
+  },
+  {
+    "code": "E",
+    "three": "Glu",
+    "name": "Glutamate",
+    "role": "Some brain cells turn glutamate into GABA, a chemical messenger that usually quiets other neurons.",
+    "url": "https://reactome.org/content/detail/R-HSA-888572"
+  },
+  {
+    "code": "F",
+    "three": "Phe",
+    "name": "Phenylalanine",
+    "role": "Your body can turn phenylalanine into another amino acid called tyrosine.",
+    "url": "https://medlineplus.gov/genetics/gene/pah/"
+  },
+  {
+    "code": "G",
+    "three": "Gly",
+    "name": "Glycine",
+    "role": "Glycine is small enough to let the three strands of collagen twist tightly together.",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK507709/"
+  },
+  {
+    "code": "H",
+    "three": "His",
+    "name": "Histidine",
+    "role": "Your body uses histidine to make histamine, a signal released during allergic reactions.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK557790/"
+  },
+  {
+    "code": "I",
+    "three": "Ile",
+    "name": "Isoleucine",
+    "role": "Working muscles can break down isoleucine for a small part of their energy supply.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16365095/"
+  },
+  {
+    "code": "K",
+    "three": "Lys",
+    "name": "Lysine",
+    "role": "A modified form of lysine helps link collagen molecules into strong fibers.",
+    "url": "https://medlineplus.gov/genetics/gene/plod1/"
+  },
+  {
+    "code": "L",
+    "three": "Leu",
+    "name": "Leucine",
+    "role": "Cells can sense leucine and use it as a signal to grow.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26449471/"
+  },
+  {
+    "code": "M",
+    "three": "Met",
+    "name": "Methionine",
+    "role": "Human cells usually start a new protein chain with methionine.",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK26829/"
+  },
+  {
+    "code": "N",
+    "three": "Asn",
+    "name": "Asparagine",
+    "role": "Asparagine gives cells a place to attach a sugar chain to some proteins.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK579964/"
+  },
+  {
+    "code": "P",
+    "three": "Pro",
+    "name": "Proline",
+    "role": "Proline can put a bend in a coiled section of a protein.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2269352/"
+  },
+  {
+    "code": "Q",
+    "three": "Gln",
+    "name": "Glutamine",
+    "role": "Glutamine carries nitrogen through the blood from one tissue to another.",
+    "url": "https://www.ncbi.nlm.nih.gov/mesh/68005973"
+  },
+  {
+    "code": "R",
+    "three": "Arg",
+    "name": "Arginine",
+    "role": "Cells use arginine to make nitric oxide, a signal that helps blood vessels widen.",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK9924/"
+  },
+  {
+    "code": "S",
+    "three": "Ser",
+    "name": "Serine",
+    "role": "Adding a phosphate to serine can switch a protein on or off.",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK26813/"
+  },
+  {
+    "code": "T",
+    "three": "Thr",
+    "name": "Threonine",
+    "role": "In mucus, sugar chains can attach to threonine on proteins called mucins.",
+    "url": "https://reactome.org/content/detail/R-HSA-913709"
+  },
+  {
+    "code": "V",
+    "three": "Val",
+    "name": "Valine",
+    "role": "Valine tends to tuck away from water, helping many proteins fold into shape.",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK470269/?report=classic"
+  },
+  {
+    "code": "W",
+    "three": "Trp",
+    "name": "Tryptophan",
+    "role": "Your body uses tryptophan to make serotonin, a chemical messenger.",
+    "url": "https://medlineplus.gov/ency/article/002332.htm"
+  },
+  {
+    "code": "Y",
+    "three": "Tyr",
+    "name": "Tyrosine",
+    "role": "Nerve cells use tyrosine to make dopamine, a chemical messenger involved in movement.",
+    "url": "https://medlineplus.gov/genetics/gene/th/"
+  },
+  {
+    "code": "U",
+    "three": "Sec",
+    "name": "Selenocysteine",
+    "role": "Selenocysteine helps certain human enzymes protect cells from chemical damage.",
+    "url": "https://ods.od.nih.gov/factsheets/selenium-HealthProfessional/"
+  },
+  {
+    "code": "O",
+    "three": "Pyl",
+    "name": "Pyrrolysine",
+    "role": "Only certain microbes build pyrrolysine into proteins, including enzymes that help them use compounds called methylamines.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11764691/"
+  }
+]

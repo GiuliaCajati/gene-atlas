@@ -65,6 +65,51 @@ For TH (tyrosine hydroxylase), the cerebral cortex just reaches the cutoff at 1.
 
 Other brain regions can give a very different reading. In a separate GTEx series, TH RNA averaged 129.8 nTPM across 183 human samples from the substantia nigra, a region in the midbrain. That region is outside the map’s tissue panel. [GTEx substantia nigra measurements](https://v25.proteinatlas.org/ENSG00000180176-TH/brain/midbrain)
 
+## How to explore featured proteins
+
+Choose **Protein Coding Genes** to explore 118 proteins across 13 body processes. Humans have roughly 20,000 protein-coding genes. The full-atlas search covers all 78,724 gene locations in this edition, including 20,092 labeled protein-coding by GENCODE v47. That count includes 659 readthrough locations. Search by a gene symbol such as GAD1 or a protein name such as insulin. [GENCODE release 47 counts](https://www.gencodegenes.org/human/stats_47.html)
+
+Each example links a protein to the gene that encodes it and to evidence for its role. A protein can work in several processes. Some proteins can also come from more than one gene. For example, HBA1 and HBA2 both encode alpha-globin. [Alpha-globin](https://medlineplus.gov/genetics/gene/hba1/)
+
+Choosing Protein Coding Genes with a tissue or chromosome already selected starts with every matching coding gene. To explore a featured protein, choose a body process, then a signal or task. A sentence below the description gives an example of what other proteins do in that process. It stays visible when you focus on one protein. The chromosome map shows where the genes for those protein cards sit in the genome. The body lights up where their RNA reaches the cutoff. Tap a chromosome, a tissue or both to narrow the gene list. In the **Featured genes** list below the maps, opening a gene keeps its neighbors from the same topic available. For example, open GCK in **Release insulin** to read about glucokinase on chromosome 7, then choose ABCC8 or KCNJ11 directly from that list. Both are on chromosome 11. If you select chromosome 11 yourself, the list shows only those two.
+
+Try **How neurons send messages** and select **Dopamine**. Dopamine helps control movement and helps us learn from rewards. TH on chromosome 11 and DDC on chromosome 7 encode the two enzymes that turn tyrosine into dopamine. Select **Dopamine transporter** and the map focuses on SLC6A3 on chromosome 5. Its protein carries released dopamine back into a nerve cell. **What’s missing** explains other jobs, such as storing dopamine or receiving its signal. [Dopamine’s role](https://pmc.ncbi.nlm.nih.gov/articles/PMC6358212/) · [TH](https://medlineplus.gov/genetics/gene/th/) · [DDC](https://medlineplus.gov/genetics/gene/ddc/) · [Dopamine transporter](https://medlineplus.gov/genetics/gene/slc6a3/) · [Dopamine signaling](https://pmc.ncbi.nlm.nih.gov/articles/PMC11346439/)
+
+In How neurons send messages, **Show all chemicals** shows the featured proteins for all four messengers, counting shared proteins once. Other groups have the same option for their senses, signals or tasks. **All protein-coding genes** opens the full set of 20,092 coding locations. You can also use the full-atlas search at any time to find other genes.
+
+## Break down a meal
+
+Choose **Protein Coding Genes → Mitochondria, food and ATP → Break down a meal**. AMY2A, LCT, PNLIP and SI stay on screen while you switch between them. Opening a card focuses the chromosome and RNA maps on that gene. **All 4 genes** restores the group view.
+
+| Gene | Where cells make the enzyme | What the enzyme does in the small intestine |
+| --- | --- | --- |
+| AMY2A · chr 1 | Pancreas | Pancreatic amylase mixes with the meal and cuts starch into shorter chains. Other enzymes release glucose from the pieces. [NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/279) |
+| LCT · chr 2 | Small-intestinal lining | Lactase stays on the cell surface facing the meal. It splits lactose into glucose and galactose. [MedlinePlus Genetics](https://medlineplus.gov/genetics/gene/lct/) |
+| PNLIP · chr 10 | Pancreas | Pancreatic lipase works on fat droplets. It typically releases two fatty acids and one monoglyceride from a triglyceride. [UniProt](https://www.uniprot.org/uniprotkb/P16233/entry) |
+| SI · chr 3 | Small-intestinal lining | Sucrase-isomaltase has two working parts on the cell surface. They split table sugar into glucose and fructose and can release glucose from starch fragments. [UniProt](https://www.uniprot.org/uniprotkb/P14410/entry) |
+
+**How to read the body map.** The shading tells you where researchers measured a gene’s RNA. Pancreatic cells can make an enzyme and send it down a duct to work on food in the small intestine. The map measures neither the amount of enzyme in that meal nor how efficiently a person digests it. Other enzymes help digest a meal, including enzymes that break down protein. [NIDDK guide to digestion](https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works)
+
+**How to read the DNA examples.** For these four genes we checked the gene locations, reviewed protein identities, all 44 tissue readings, eight population examples and seven selected clinical records against the archived sources. The single-letter examples under AMY2A cannot tell how many copies of the gene someone carries. For LCT, an important switch for keeping lactase active after childhood lies inside the neighboring MCM6 gene. The PNLIP variant shown, p.Asn229Ser, has uncertain clinical significance. These four teaching cards cover a small part of digestion. [Amylase copy-number study](https://www.nature.com/articles/s41586-024-07911-1) · [MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/lactose-intolerance/) · [PNLIP ClinVar record](https://www.ncbi.nlm.nih.gov/clinvar/RCV003135057/)
+
+## Energy, exercise, memory, sleep and stress
+
+In **Protein Coding Genes**, choose a body process. Selecting one protein shows the chromosome that carries its gene and the RNA measurements available for it. The examples below distinguish where genes are measured from what scientists learned about their proteins in experiments.
+
+| What you want to explore | What to look for |
+| --- | --- |
+| How mitochondria make ATP | ATP synthase uses the flow of hydrogen ions to make ATP from ADP and phosphate. Select MT-ATP6 to see one part encoded by mitochondrial DNA. Select ATP5F1B to see another part encoded on chromosome 12. Both proteins work in the same molecular machine. [ATP synthase](https://medlineplus.gov/genetics/gene/mt-atp6/) · [ATP5F1B](https://www.uniprot.org/uniprotkb/P06576/entry) |
+| What changes during exercise | CKM helps a working muscle replenish ATP quickly. Exercise can also change which messages muscle cells produce. Human muscle biopsies showed a temporary rise in PPARGC1A RNA after exercise. The study measured the response to a workout. The body map shows reference tissues and has no skeletal muscle sample. [Human exercise study](https://pubmed.ncbi.nlm.nih.gov/12563009/) |
+| How a connection can change with learning | BDNF is a signal and TrkB, encoded by NTRK2, is its receptor. In rodent brain slices, scientists watched this signal act at a single activated connection. The map shows human RNA. The experiment helps explain how connections change, while individual memory ability depends on many factors. [Single-synapse experiment](https://pubmed.ncbi.nlm.nih.gov/27680698/) |
+| Why sleep timing and staying awake differ | CRY1 helps keep time inside cells. A particular variant was linked to unusually late sleep in some families. Orexin is a separate signal that helps sustain wakefulness. Cells that make it are in the hypothalamus, while the main brain shape represents cerebral cortex. [Human CRY1 study](https://pubmed.ncbi.nlm.nih.gov/28388406/) · [HCRT in human hypothalamus](https://v25.proteinatlas.org/ENSG00000161610-HCRT/brain/hypothalamus) |
+| How a stress signal reaches cells | PNMT helps adrenal cells make adrenaline. A different set of proteins helps the body produce and respond to cortisol. Choosing the adrenal glands on the map shows which of these genes reached the RNA cutoff there. The readings cannot tell how stressed a person feels. [Adrenal hormones](https://www.endocrine.org/patient-engagement/endocrine-library/hormones-and-endocrine-function/adrenal-hormones) |
+
+**What goes into a protein?** Human cells build proteins from 20 standard amino acids. For a small group of proteins, they also use selenocysteine. Pyrrolysine, sometimes called the 22nd amino acid, occurs naturally in proteins made by certain microbes and is outside the human genetic code. [Human selenoproteins](https://pubmed.ncbi.nlm.nih.gov/16231092/) · [Pyrrolysine in microbes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11107668/)
+
+**How many different protein forms are there?** One gene can make several. A cell can join different pieces of its RNA or add chemical tags to the finished protein. Some estimates run into the millions of human protein forms. The exact total is still unknown. [Human Proteoform Project](https://proteoforms.org/initiatives/the-human-proteoform-project/) · [How estimates vary](https://pmc.ncbi.nlm.nih.gov/articles/PMC10564616/)
+
+**How much do we know?** In its 2025 report, the Human Proteome Project found evidence of detection for 93.6% of its 19,435 reference proteins. The project evaluates evidence for each protein’s job separately. [Human Proteome Project report](https://pubmed.ncbi.nlm.nih.gov/41490290/)
+
 ## Where each part of a gene card comes from
 
 | Question | Source and interpretation |
