@@ -226,7 +226,7 @@ def render_genome(template, genome, payload):
     total = sum(len(chromosome["genes"]) for chromosome in genome["chromosomes"])
     fallback = (
         "<style>#genome-browser,#g7-map,#atlas-organ-results,#atlas-empty,#species-tools,"
-        ".bar,.footer,#body .selwrap,#body label[for='organ-select']{display:none!important}"
+        ".bar,#export,#body .selwrap,#body label[for='organ-select']{display:none!important}"
         "#static-reference,.static-evidence{max-width:72ch;margin:1rem 0 2rem}"
         ".static-evidence details{border-top:1px solid #cedbd3;padding:.65rem 0}"
         ".static-evidence p{line-height:1.5;margin:.5rem 0}</style>"

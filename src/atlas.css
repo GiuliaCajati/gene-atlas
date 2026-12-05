@@ -185,3 +185,10 @@ section#location.chr3{scroll-margin-top:60px}
 }
 
 #gb-view-maps{display:inline-block;margin:3px 0 7px;padding:3px 0;border:0;background:none;color:var(--pine);text-decoration:underline;text-underline-offset:3px;font:650 13px/1.4 var(--sans)}
+
+.project-credit{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 14px;min-width:0}
+.project-about{min-width:0}
+.project-about>summary{display:flex;align-items:center;gap:7px;width:fit-content;padding:6px 2px;color:var(--pine);font-size:13px;font-weight:650}
+.project-about>summary::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.project-about[open]>summary::after{transform:rotate(225deg)}
+.project-about>p{max-width:62ch;padding-bottom:4px;color:var(--text);font-size:14px;line-height:1.5}
