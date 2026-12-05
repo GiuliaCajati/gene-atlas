@@ -85,6 +85,7 @@
 #atlas-studies .study-implication { margin: 1rem 0 0; padding: .72rem .9rem; background: #e7efdf; border-radius: .5rem; }
 #atlas-studies .study-implication h3 { color: var(--study-green); font: 650 1rem/1.4 var(--body); }
 #atlas-studies .study-implication p { margin-top: .12rem; line-height: 1.45; }
+#atlas-studies .study-implication p + p { margin-top: .5rem; }
 #atlas-studies .study-limit { margin-top: 1rem; padding: .05rem 0 .05rem .8rem; border-left: 3px solid #b4bea3; }
 #atlas-studies .study-limit h3, .study-genes h3 { font: 650 1rem/1.4 var(--body); }
 .study-limit p { color: #455b4e; line-height: 1.45; }

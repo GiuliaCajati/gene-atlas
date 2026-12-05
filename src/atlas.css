@@ -185,3 +185,78 @@ section#location.chr3{scroll-margin-top:60px}
 }
 
 #gb-view-maps{display:inline-block;margin:3px 0 7px;padding:3px 0;border:0;background:none;color:var(--pine);text-decoration:underline;text-underline-offset:3px;font:650 13px/1.4 var(--sans)}
+
+.project-credit{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 14px;min-width:0}
+.project-about{min-width:0}
+.project-about>summary{display:flex;align-items:center;gap:7px;width:fit-content;padding:6px 2px;color:var(--pine);font-size:13px;font-weight:650}
+.project-about>summary::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.project-about[open]>summary::after{transform:rotate(225deg)}
+.project-about>p{max-width:62ch;padding-bottom:4px;color:var(--text);font-size:14px;line-height:1.5}
+
+.atlas-welcome{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  gap:20px;
+  margin:20px 0;
+  padding:clamp(16px,3vw,32px);
+  border-radius:16px;
+  background:radial-gradient(ellipse at 90% 0%,#316252,transparent 65%),#173c35;
+  color:var(--white);
+}
+.welcome-title{font:normal clamp(30px,4.3vw,54px)/1.05 var(--serif);letter-spacing:-.045em}
+.welcome-credit{margin:6px 0 12px;color:#d5e7dc;font-size:14px}
+.welcome-actions{display:flex;flex-wrap:wrap;align-items:start;gap:6px 16px}
+.welcome-actions button{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 14px;
+  border:1px solid transparent;
+  border-radius:7px;
+  background:#e1eee0;
+  color:var(--ink);
+  font-size:13px;
+  font-weight:680;
+}
+.welcome-actions button:hover{background:var(--white)}
+.welcome-actions .project-about>summary{padding-block:9px;color:var(--white)}
+.welcome-actions .project-about>p{color:#d5e7dc}
+.welcome-actions :focus-visible{outline-color:#cde6d4}
+.welcome-ideograms{display:flex;align-items:center;gap:clamp(10px,1.6vw,21px);padding-inline:clamp(4px,2.3vw,34px)}
+.welcome-ideograms span{display:grid;grid-template-rows:2fr 3fr;gap:2px;width:clamp(10px,1.6vw,21px);height:var(--length,85px)}
+.welcome-ideograms span:nth-child(1){--length:102px;--delay:70ms}
+.welcome-ideograms span:nth-child(2){--length:92px;--delay:115ms}
+.welcome-ideograms span:nth-child(3){--length:76px;--delay:160ms}
+.welcome-ideograms span:nth-child(4){--length:65px;--delay:205ms}
+.welcome-ideograms span:nth-child(5){--length:51px;--delay:250ms}
+.welcome-ideograms span::before,.welcome-ideograms span::after{
+  content:"";
+  border-radius:20px;
+  background:linear-gradient(#b8dbc9 0 22%,#79ad97 22% 35%,#dcebd9 35% 64%,#93bfa8 64% 82%,#c6e0cd 82%);
+}
+.welcome-ideograms span::after{background:linear-gradient(#97bdac 0 16%,#cde3d0 16% 50%,#77a994 50% 65%,#b8dbc9 65% 79%,#dcebd9 79%)}
+@media(max-width:570px){
+  .atlas-welcome{grid-template-columns:minmax(0,1fr);margin-block:12px;border-radius:12px}
+  .welcome-ideograms{display:none}
+}
+@media(prefers-reduced-motion:no-preference){
+  .atlas-arriving .atlas-welcome,
+  .atlas-arriving .welcome-ideograms span,
+  .atlas-arriving #explorer-title,
+  .atlas-arriving #species-tools,
+  .atlas-arriving #g7-map .g7-pair>div,
+  .atlas-arriving #genome-browser{
+    animation:atlas-settle 470ms cubic-bezier(.22,.75,.25,1) var(--delay,0ms) backwards;
+  }
+  .atlas-arriving #explorer-title{--delay:65ms}
+  .atlas-arriving #species-tools{--delay:105ms}
+  .atlas-arriving #g7-map .g7-body{--delay:140ms}
+  .atlas-arriving #g7-map .g7-dna{--delay:195ms}
+  .atlas-arriving #genome-browser{--delay:240ms}
+  @keyframes atlas-settle{
+    from{opacity:.55;transform:translateY(-15px)}
+    72%{opacity:1;transform:translateY(2px)}
+    to{opacity:1;transform:translateY(0)}
+  }
+}

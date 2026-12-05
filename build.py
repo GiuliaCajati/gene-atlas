@@ -226,7 +226,7 @@ def render_genome(template, genome, payload):
     total = sum(len(chromosome["genes"]) for chromosome in genome["chromosomes"])
     fallback = (
         "<style>#genome-browser,#g7-map,#atlas-organ-results,#atlas-empty,#species-tools,"
-        ".bar,.footer,#body .selwrap,#body label[for='organ-select']{display:none!important}"
+        ".bar,#export,#body .selwrap,#body label[for='organ-select']{display:none!important}"
         "#static-reference,.static-evidence{max-width:72ch;margin:1rem 0 2rem}"
         ".static-evidence details{border-top:1px solid #cedbd3;padding:.65rem 0}"
         ".static-evidence p{line-height:1.5;margin:.5rem 0}</style>"
@@ -373,7 +373,10 @@ def build(record_path, output_path, sources_output=None, split_gene_data=False):
         if sources_output is not None:
             sources_output.parent.mkdir(parents=True, exist_ok=True)
             sources_output.write_text(source_markdown(groups), encoding="utf-8")
+        project_about = read("project-about.html").strip()
         components = {
+            "__WELCOME_ABOUT__": project_about,
+            "__FOOTER_ABOUT__": project_about,
             "__READING_GUIDE__": render_guide(root / "Gene-Atlas-README.md"),
             "__STUDIES_MARKUP__": render_studies(root, genome, output_path, split_gene_data),
             "__SOURCE_DIRECTORY__": "".join(source_group_html(group) for group in groups),

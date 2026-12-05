@@ -21,7 +21,8 @@
 
   // Index just the study text. Image data and paper URLs can be very large offline.
   const searchText = new Map(studies.map(study => [study.id, normalize([
-    study.title, study.subtitle, study.finding, study.implication, study.kind, study.species, study.sample, study.tissue, study.measurement,
+    study.title, study.subtitle, study.finding, study.implication, study.implicationContext,
+    study.kind, study.species, study.sample, study.tissue, study.measurement,
     ...study.genes, ...(study.keywords || []), ...(study.topics || ['Movement']), ...(study.wormGenes || []).map(gene => gene.symbol),
     ...(study.evidence || []).flatMap(row => [row.label, row.text]),
     ...[study.reference, ...(study.references || [])].map(paper => paper.title)
@@ -370,7 +371,8 @@
     meaning.append(el('h2', null, 'What researchers found'), el('p', 'study-finding', study.finding));
     if (study.implication) {
       const implication = el('div', 'study-implication');
-      implication.append(el('h3', null, 'Why it might matter'), el('p', null, study.implication));
+      implication.append(el('h3', null, 'Why it might matter'),
+        el('p', null, study.implication), el('p', null, study.implicationContext));
       meaning.append(implication);
     }
     if (study.limit) {
