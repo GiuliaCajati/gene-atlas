@@ -185,12 +185,12 @@ def check_carousel(page, base):
 def check_implications(page, base):
     studies = page.locator("#atlas-studies")
     cases = page.locator("#study-records").evaluate("""element =>
-        JSON.parse(element.textContent).studies.map(study => [study.id, study.implication])""")
-    for slug, line in cases:
-        assert line and line.strip(), f"Missing implication for {slug}"
+        JSON.parse(element.textContent).studies.map(study =>
+            [study.id, study.implication, study.implicationContext])""")
+    for slug, preview, context in cases:
         page.goto(base + "#studies/" + slug)
         expect(studies.get_by_role("heading", name="Why it might matter", exact=True)).to_be_visible()
-        expect(studies.get_by_text(line, exact=True)).to_be_visible()
+        expect(studies.locator(".study-implication p")).to_have_text([preview, context])
 
 
 if __name__ == "__main__":

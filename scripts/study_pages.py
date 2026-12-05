@@ -36,7 +36,7 @@ def render_studies(root, genome, output_path, split_assets):
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) or slug in seen:
             raise ValueError(f"Invalid or repeated study ID: {slug}")
         seen.add(slug)
-        if not study.get("implication", "").strip():
+        if not (study.get("implication", "").strip() and study.get("implicationContext", "").strip()):
             raise ValueError(f"Missing plain-language implication for {slug}")
         papers = [study["reference"], *study.get("references", [])]
         if len({paper["url"] for paper in papers}) != len(papers):
@@ -78,6 +78,7 @@ def render_studies(root, genome, output_path, split_assets):
         articles.append(f'<li><details><summary>{escape(study["title"])}</summary>'
                         f'<p>{escape(study["subtitle"])}</p><p>{escape(study["finding"])}</p>'
                         f'<p><strong>Why it might matter</strong> {escape(study["implication"])}</p>'
+                        f'<p>{escape(study["implicationContext"])}</p>'
                         f'<p><strong>What’s still open</strong> {escape(study["limit"])}</p>'
                         f'<p>{links}</p></details></li>')
     fallback = '<noscript><section id="static-studies"><h2>DNA and RNA studies</h2><ul>' + "".join(articles) + '</ul></section></noscript>'
