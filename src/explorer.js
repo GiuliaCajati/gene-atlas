@@ -9,6 +9,7 @@
     chromosomes, tissues, window.atlasFindGene, window.atlasTissueExplorer.isActive, window.atlasSpecies
   );
   const examples = JSON.parse(byId('organ-examples').textContent);
+  const welcome = byId('atlas-welcome');
   const guide = byId('curated-gene');
   const explorer = byId('atlas-page');
   const organResults = byId('atlas-organ-results');
@@ -443,8 +444,14 @@
     return hash === '#studies' || hash.startsWith('#studies/');
   }
 
+  function hideWelcome() {
+    welcome.hidden = true;
+    document.body.classList.remove('atlas-arriving');
+  }
+
   function render(hash) {
     if (hash === '#main') return;
+    if (hash && hash !== '#home') hideWelcome();
     if (hash === '#atlas-sources' || isStudyRoute(hash)) {
       mapLink.setAttribute('href', currentState ? toHash(currentState) : '#home');
       if (hash === '#atlas-sources') {
@@ -605,7 +612,16 @@
   showPanel('overview');
   // URL fragment navigation and browser back/forward both fire hashchange.
   window.addEventListener('hashchange', () => render(window.location.hash));
-  render(window.location.hash === '#main' ? '' : window.location.hash);
+  const initialHash = window.location.hash;
+  render(initialHash === '#main' ? '' : initialHash);
+  if (!initialHash || initialHash === '#home') {
+    welcome.hidden = false;
+    document.body.classList.add('atlas-arriving');
+  }
+  byId('welcome-explore').addEventListener('click', () => {
+    hideWelcome();
+    focusMap();
+  });
   if (window.location.hash.startsWith('#gene/') && currentState?.gene) {
     if (currentState.view === 'alleles') requestAnimationFrame(() => byId('gd-details').scrollIntoView({block:'start'}));
     else if (isMealTopic(comparison.proteinSelection(currentState))) {

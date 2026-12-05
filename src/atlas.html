@@ -15,6 +15,17 @@ __STATIC_COLORS__
 <script type="application/json" id="atlas-data">__ATLAS_JSON__</script>
 <header class="bar"><div class="shell top"><a class="brand" href="#home" aria-label="Gene Atlas home"><svg aria-hidden="true" viewBox="0 0 28 30" fill="none" stroke="#255847" stroke-width="2" stroke-linecap="round"><path d="M6 2c0 10 16 13 16 25M22 2C22 12 6 16 6 28M7 5h14M9 9h10M10 21h8M7 25h14"/></svg>Gene Atlas</a><nav class="ga-mode" aria-label="Atlas sections"><a id="to-genome" href="#home">Genome explorer</a><a id="to-studies" href="#studies">Studies</a><a id="to-atlas-sources" href="#atlas-sources">Sources</a></nav></div></header>
 <main class="shell" id="main">
+<section class="atlas-welcome" id="atlas-welcome" aria-labelledby="welcome-title" hidden>
+  <div class="welcome-copy">
+    <p class="welcome-title" id="welcome-title">Welcome to Gene Atlas</p>
+    <p class="welcome-credit">Created by Giulia with help from AI.</p>
+    <div class="welcome-actions">
+      <button type="button" id="welcome-explore">Explore the maps <span aria-hidden="true">↓</span></button>
+      __WELCOME_ABOUT__
+    </div>
+  </div>
+  <div class="welcome-ideograms" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+</section>
 <script type="application/json" id="genome-data">__GENOME_JSON__</script>
 <script type="application/json" id="ape-comparison-data">__APE_COMPARISON__</script>
 <script type="application/json" id="human-specific-data">__HUMAN_SPECIFIC__</script>
@@ -113,10 +124,7 @@ __STUDIES_MARKUP__
 <footer class="shell footer">
   <div class="project-credit">
     <span>Gene Atlas · Created by Giulia with help from AI.</span>
-    <details class="project-about">
-      <summary>About this project</summary>
-      <p>Gene Atlas is a personal project for the fun of figuring out how the body works. I used AI to help build the site and write the explanations. The science comes from the databases and studies linked throughout. I’ve aimed for accuracy, but mistakes can slip through, and a short summary can miss details that matter. If something surprises you, open the source and see what the researchers actually found. For personal health decisions, talk with a qualified healthcare professional.</p>
-    </details>
+    __FOOTER_ABOUT__
   </div>
   <button id="export" class="subtle" type="button">Download GAD1 data ↓</button>
 </footer>

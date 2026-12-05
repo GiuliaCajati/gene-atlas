@@ -373,7 +373,10 @@ def build(record_path, output_path, sources_output=None, split_gene_data=False):
         if sources_output is not None:
             sources_output.parent.mkdir(parents=True, exist_ok=True)
             sources_output.write_text(source_markdown(groups), encoding="utf-8")
+        project_about = read("project-about.html").strip()
         components = {
+            "__WELCOME_ABOUT__": project_about,
+            "__FOOTER_ABOUT__": project_about,
             "__READING_GUIDE__": render_guide(root / "Gene-Atlas-README.md"),
             "__STUDIES_MARKUP__": render_studies(root, genome, output_path, split_gene_data),
             "__SOURCE_DIRECTORY__": "".join(source_group_html(group) for group in groups),
