@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+/dist/
+/Gene-Atlas-GAD1.html
