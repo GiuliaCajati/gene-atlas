@@ -92,6 +92,20 @@ Choose **Protein Coding Genes → Mitochondria, food and ATP → Break down a me
 
 **How to read the DNA examples.** For these four genes we checked the gene locations, reviewed protein identities, all 44 tissue readings, eight population examples and seven selected clinical records against the archived sources. The single-letter examples under AMY2A cannot tell how many copies of the gene someone carries. For LCT, an important switch for keeping lactase active after childhood lies inside the neighboring MCM6 gene. The PNLIP variant shown, p.Asn229Ser, has uncertain clinical significance. These four teaching cards cover a small part of digestion. [Amylase copy-number study](https://www.nature.com/articles/s41586-024-07911-1) · [MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/lactose-intolerance/) · [PNLIP ClinVar record](https://www.ncbi.nlm.nih.gov/clinvar/RCV003135057/)
 
+## How to read a DNA or RNA study
+
+**Studies** opens with a carousel. Swipe, use the previous and next buttons, or focus the cards and press the left and right arrow keys. Search for a gene such as GAD1 or an exposure such as sauna. **Why it might matter** connects a finding to an everyday question where the evidence allows. Open the card for what researchers measured, what remains uncertain and the original paper. Illustrations show the setting. Charts use the researchers’ values.
+
+The sunlight and sauna stories measure different things. Scientists counted acquired DNA changes in normal-looking skin from usually exposed and covered areas of the same donors. A separate team measured a short-term RNA response in white blood cells after dry sauna bathing. The sunlight counts describe patches of skin, while the sauna result describes copies of an RNA message at the time blood was taken. [Skin DNA, Figure 1](https://www.science.org/doi/10.1126/sciadv.abd7703) · [Sauna and HSPB1 RNA, Figure 1](https://pubmed.ncbi.nlm.nih.gov/28378983/)
+
+Study links match both the gene symbol and its NCBI Gene ID to an Ensembl record. For example, two chromosome 9 records in this genome release carry the symbol KYAT1. The enzyme in the exercise study corresponds to NCBI Gene 883 and Ensembl ENSG00000171097. [KYAT1 gene record](https://www.ncbi.nlm.nih.gov/gene/883)
+
+The muscle–brain story follows a molecule called kynurenine. A human training study measured RNA in muscle and chemicals in blood. A separate mouse experiment tested how changing the pathway affected behavior under stress. Whether this mechanism explains mood changes in people remains open. [Human training study, Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6457098/) · [Mouse experiment](https://pubmed.ncbi.nlm.nih.gov/25259918/)
+
+In the same-ride cycling experiment, each RNA bar compares a four-hour thigh-muscle biopsy with the resting sample from **that day’s ride**. Heart rate came from the fixed ride and VO₂peak from a separate fitness test. The body map draws on different reference tissue datasets. [Cycling study, Tables 2–4](https://www.mdpi.com/1660-4601/19/9/5554)
+
+Across these studies, acute RNA responses, inherited DNA variants, and DNA methylation answer different questions. The altitude study compared people who carried particular HBB variants. The worm experiment directly tested two worm genes. Its links to human genes identify related machinery, and the effect on human training remains an open question. [Hemoglobin study, Figure 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC7325343/) · [Worm study, Figures 1–2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9926278/)
+
 ## Energy, exercise, memory, sleep and stress
 
 In **Protein Coding Genes**, choose a body process. Selecting one protein shows the chromosome that carries its gene and the RNA measurements available for it. The examples below distinguish where genes are measured from what scientists learned about their proteins in experiments.
